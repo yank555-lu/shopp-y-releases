@@ -1,6 +1,6 @@
 # Benotzerhandbuch fir Shopp-y
 
-Shopp-y hält deng Produkter, d'Butteker wou et se gëtt, an eng Akaafslëscht, a seet dir Bescheed, wann s de no bei engem Buttek bass, wou s de eppes kafe kanns. Alles bleift op dengem Handy an op de Backup-Plazen, déi s de dir eraussichs.
+Shopp-y hält deng Produkter, d'Butteker wou et se gëtt, an eng Akaafslëscht, a seet dir Bescheed, wann's de no bei engem Buttek bass, wou's de eppes kafe kanns. Alles bleift op dengem Handy an op de Backup-Plazen, déi's de dir eraussichs.
 
 Aner Sproochen: [English](manual.en.md) · [Deutsch](manual.de.md) · [Français](manual.fr.md) · [Italiano](manual.it.md)
 
@@ -10,7 +10,7 @@ Aner Sproochen: [English](manual.en.md) · [Deutsch](manual.de.md) · [Français
 
 Shopp-y ass net am Play Store. Installéier d'APK vun der leschter Versioun vun der [Release-Säit](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android freet eemol, ob Appen aus där Quell installéiert däerfen ginn.
 
-Duerno updatet d'App sech eleng. Se kuckt no enger neier Versioun, wann s de se opmaachs (héchstens all 3 Stonnen), an eemol am Dag. Fir all nei Versioun kënnt eemol eng Benoriichtegung; wann s de drop tipps, geet **Astellungen > Updaten** op, wou s de se eroflueds an installéiers. Do kanns de och selwer kucken oder d'Sich ausschalten.
+Duerno updatet d'App sech eleng. Se kuckt no enger neier Versioun, wann's de se opmaachs (héchstens all 3 Stonnen), an eemol am Dag. Fir all nei Versioun kënnt eemol eng Benoriichtegung; wann's de drop tipps, geet **Astellungen > Updaten** op, wou's de se eroflueds an installéiers. Do kanns de och selwer kucken oder d'Sich ausschalten.
 
 ### Den éischte Start
 
@@ -20,17 +20,17 @@ E kuerze Rondgang (7 Säiten) erkläert dat Wichtegst: Butteker, Produkter, d'L�
 
 | Tab | Fir wat |
 | --- | --- |
-| Lëscht | Wat s de kafe muss, ofgehaakt beim Akafen |
-| Produkter | Alles wat s de kéefs, mat Foto, Eenheet, Kategorie, Butteker, Barcode an automateschem Kaf |
-| Butteker | Wou s de akeefs, mat Standuert a Beräich fir d'Benoriichtegungen |
+| Lëscht | Wat's de kafe muss, ofgehaakt beim Akafen |
+| Produkter | Alles wat's de kéefs, mat Foto, Eenheet, Kategorie, Butteker, Barcode an automateschem Kaf |
+| Butteker | Wou's de akeefs, mat Standuert a Beräich fir d'Benoriichtegungen |
 | Astellungen | Ausgesinn, wéi d'Lëscht sech verhält, Benoriichtegungen, Katalog, Backupen, Updaten |
 
 ### Rechter
 
 | Recht | Fir wat | Ouni |
 | --- | --- | --- |
-| Standuert (beim Benotzen) | De Buttek erkennen, an deem s de bass, Distanzen, „Butteker an der Géigend" | D'Lëschte weisen all d'Butteker, keng Distanzen |
-| Standuert (ëmmer) | Butteks-Benoriichtegungen a Läschen, wann s de e Buttek verléiss | Keng Butteks-Benoriichtegungen |
+| Standuert (beim Benotzen) | De Buttek erkennen, an deem's de bass, Distanzen, „Butteker an der Géigend" | D'Lëschte weisen all d'Butteker, keng Distanzen |
+| Standuert (ëmmer) | Butteks-Benoriichtegungen a Läschen, wann's de e Buttek verléiss | Keng Butteks-Benoriichtegungen |
 | Benoriichtegungen | Butteks-Benoriichtegungen, Update-Hiweiser | Keng Benoriichtegungen |
 | Onbekannt Appen installéieren | Updaten direkt aus der App installéieren | Nei Versioune mat der Hand installéieren |
 
@@ -38,7 +38,7 @@ Fir Fotoen ze maachen a Barcoden ze scannen brauch d'App kee Kamera-Recht: Deng 
 
 ## Akaafslëscht
 
-Den Tab Lëscht weist just Produkter, déi s de als néideg markéiert hues, all mat der Quantitéit, déi s de wëlls. Wat nach ze kafen ass, steet uewen; geholl Saachen rutschen, méi blass, an en Deel ënnendrënner, bis se geläscht ginn.
+Den Tab Lëscht weist just Produkter, déi's de als néideg markéiert hues, all mat der Quantitéit, déi's de wëlls. Wat nach ze kafen ass, steet uewen; geholl Saachen rutschen, méi blass, an en Deel ënnendrënner, bis se geläscht ginn.
 
 ### E Buttek auswielen
 
@@ -48,14 +48,14 @@ D'Feld **Buttek** uewen filtert d'Lëscht:
 - **Butteker am Ëmkrees vun xx km** weist just Saachen aus Butteker bannent der Distanz aus den Astellungen (1 bis 200 km, Standard 10). Gëtt just gewisen, wann den Handy weess, wou e grad ass.
 - **Een eenzege Buttek** (deen nooste fir d'éischt, mat senger Distanz) weist just dat, wat et do gëtt.
 
-Wann d'Lëscht opgeet, hëlt se de Buttek, an deem säi Beräich s de grad bass. Soss hëlt se „Butteker am Ëmkrees vun xx km", wann däi Standuert bekannt ass, an „All d'Butteker", wann net. Wann s de d'Lëscht iwwer eng Butteks-Benoriichtegung opmaachs, weist se dee Buttek. Produkter ouni Buttek stinn just ënner „All d'Butteker".
+Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bass. Soss hëlt se „Butteker am Ëmkrees vun xx km", wann däi Standuert bekannt ass, an „All d'Butteker", wann net. Wann's de d'Lëscht iwwer eng Butteks-Benoriichtegung opmaachs, weist se dee Buttek. Produkter ouni Buttek stinn just ënner „All d'Butteker".
 
 ### Ofhaken
 
-- **Tipp** op eng Saach (oder säi Käschtchen), fir se als geholl ze markéieren. Wann der nach méi do sinn, freet Shopp-y, wéi vill s de geholl hues, mat dem Käschtchen „Déi aner op der Lëscht loossen" (standardméisseg un).
+- **Tipp** op eng Saach (oder säi Käschtchen), fir se als geholl ze markéieren. Wann der nach méi do sinn, freet Shopp-y, wéi vill's de geholl hues, mat dem Käschtchen „Déi aner op der Lëscht loossen" (standardméisseg un).
 - **Tipp op eng geholl Saach**, fir se erëm op „ze kafen" ze setzen.
 - **Laang drécken** mécht de Produit op.
-- E Produit, deen s de an engem Buttek hëls, ass iwwerall geholl.
+- E Produit, deen's de an engem Buttek hëls, ass iwwerall geholl.
 - De Link-Knäppchen riets mécht de Weblink vum Produit op, wann en een huet.
 
 ### Scanne fir ofzehaken
@@ -64,26 +64,26 @@ De Scan-Knäppchen (ënnen riets) liest e Barcode mat der Kamera. E sicht an der
 
 | Du scanns | Wat geschitt |
 | --- | --- |
-| E Produit op der Lëscht | Ofgehaakt, wéi wann s de drop tipps |
+| E Produit op der Lëscht | Ofgehaakt, wéi wann's de drop tipps |
 | E Produit, deen schonn geholl ass | E kuerze Message seet et |
-| E Produit, deen s de hues, deen awer net op der Lëscht ass | Eng Fënster freet, wéi vill s de geholl hues, a setzt en schonn ofgehaakt derbäi. Wann s de am Beräich vun engem Buttek bass, deen en nach net huet, gëtt „Och ze kréien am (Buttek)" ugebueden (ugehaakt) |
-| En onbekannte Barcode | Bitt un, en neie Produit unzeleeën: Barcode schonn agedroen, an Open Food Facts nogekuckt an de Buttek, an deem s de bass, schonn ugehaakt |
+| E Produit, deen's de hues, deen awer net op der Lëscht ass | Eng Fënster freet, wéi vill's de geholl hues, a setzt en schonn ofgehaakt derbäi. Wann's de am Beräich vun engem Buttek bass, deen en nach net huet, gëtt „Och ze kréien am (Buttek)" ugebueden (ugehaakt) |
+| En onbekannte Barcode | Bitt un, en neie Produit unzeleeën: Barcode schonn agedroen, an Open Food Facts nogekuckt an de Buttek, an deem's de bass, schonn ugehaakt |
 
 ### Sortéieren a gruppéieren
 
-De Sortéier-Knäppchen bitt **Kategorie**, **No Kategorie gruppéiert** an **Numm** un. Gruppéiert weist Kategorie-Iwwerschrëften, déi een zouklappe kann, mat der Zuel dobäi; an deem Modus kënnt uewen de Knäppchen „All zouklappen / opklappen". Mat wat all Tab ufänkt, stells de ënner **Astellungen > Standard-Sortéierung** an; wat s de am Tab wiels, gëllt, bis d'App zougemaach gëtt.
+De Sortéier-Knäppchen bitt **Kategorie**, **No Kategorie gruppéiert** an **Numm** un. Gruppéiert weist Kategorie-Iwwerschrëften, déi een zouklappe kann, mat der Zuel dobäi; an deem Modus kënnt uewen de Knäppchen „All zouklappen / opklappen". Mat wat all Tab ufänkt, stells de ënner **Astellungen > Standard-Sortéierung** an; wat's de am Tab wiels, gëllt, bis d'App zougemaach gëtt.
 
 ### Geholl Saachen läschen
 
 Geholl Saachen verschwannen vun der Lëscht (d'Produkter bleiwen am Katalog):
 
 - all Dag zu enger fixer Zäit (Astellungen, Standard 04:00),
-- wann s de de Beräich vun engem Buttek verléiss (Astellungen, brauch de Standuert ëmmer),
+- wann's de de Beräich vun engem Buttek verléiss (Astellungen, brauch de Standuert ëmmer),
 - oder direkt mam Läsch-Knäppchen uewen.
 
 ## Produkter
 
-Den Tab Produkter ass däi Katalog: alles wat s de iergendwann kéefs, egal ob et op der Lëscht steet oder net.
+Den Tab Produkter ass däi Katalog: alles wat's de iergendwann kéefs, egal ob et op der Lëscht steet oder net.
 
 ### D'Produktlëscht
 
@@ -95,7 +95,7 @@ Den Tab Produkter ass däi Katalog: alles wat s de iergendwann kéefs, egal ob e
 
 ### D'Säit vun engem Produit
 
-Wann s de op e Produit tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et e gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op.
+Wann's de op e Produit tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et e gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op.
 
 ### Derbäisetzen an änneren
 
@@ -108,7 +108,7 @@ Mam **+** setz de e Produit derbäi. Felder:
 | Numm | Muss ausgefëllt ginn |
 | Kategorie | Deng eege Kategorien, all mat engem Symbol |
 | Eenheet | Fläsch, Paak, kg ... deng eege Lëscht |
-| Weblink | Fir Produkter, déi s de online kéefs |
+| Weblink | Fir Produkter, déi's de online kéefs |
 | Ze kréien bei | All Buttek uhaken, wou et e gëtt |
 | Automatesch kaafen | Kuck hei ënnendrënner |
 
@@ -121,13 +121,13 @@ Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou 
 Automatesch kaafen setzt e Produit no engem Plang op d'Lëscht, zum Beispill e Sensor all 15 Deeg.
 
 - Stell **All** (eng Zuel), den **Zäitraum** (Deeg, Wochen, Méint, Joer), d'**Quantitéit all Kéier** an den **nächsten Ankaaf** an.
-- Op deem Dag kënnt de Produit op d'Lëscht. Den Datum duerno ass dee virdrun plus den Zäitraum, egal wéini s de e wierklech kaf hues.
+- Op deem Dag kënnt de Produit op d'Lëscht. Den Datum duerno ass dee virdrun plus den Zäitraum, egal wéini's de e wierklech kaf hues.
 - Wann en um nächsten Datum nach ëmmer op der Lëscht steet, gëtt d'Quantitéit derbäigerechent.
-- Änner den nächsten Datum, fir de Plang nei auszeriichten, zum Beispill wann s de eppes méi fréi ersat hues.
+- Änner den nächsten Datum, fir de Plang nei auszeriichten, zum Beispill wann's de eppes méi fréi ersat hues.
 
 ## Butteker
 
-E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De Beräich ass fir d'Benoriichtegungen, fir ze wëssen, an wéi engem Buttek s de bass, a fir d'Läschen, wann s de erausgees.
+E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De Beräich ass fir d'Benoriichtegungen, fir ze wëssen, a wéi engem Buttek's de bass, a fir d'Läschen, wann's de erausgees.
 
 ### D'Butteker-Lëscht
 
@@ -138,29 +138,29 @@ E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De
 ### E Buttek derbäisetzen an änneren
 
 1. Tipp op **+** (oder op de Bläistëft op der Säit vun engem Buttek).
-2. Benotz **Buttek fannen** op OpenStreetMap: Tipp en Numm an, fir ronderëm dech ze sichen, oder tipp op de Standuert-Knäppchen fir Butteker no bei dir. Wann s de e Resultat auswiels, gi Numm, Adress a Standuert ausgefëllt.
+2. Benotz **Buttek fannen** op OpenStreetMap: Tipp en Numm an, fir ronderëm dech ze sichen, oder tipp op de Standuert-Knäppchen fir Butteker no bei dir. Wann's de e Resultat auswiels, gi Numm, Adress a Standuert ausgefëllt.
 3. Oder fëll alles mat der Hand aus: d'Adress antippen, dann de Mëttelpunkt op der Kaart op d'Entrée zéien.
 4. De Beräich astellen: de Radius-Grëff op der Kaart zéien oder de Schiibregler benotzen (30 bis 2000 m, Standard 150 m).
-5. Wann s de wëlls, eng Foto derbäisetzen (maachen oder eraussichen) an d'**Benoriichtegungen** ausschalte fir Butteker, vun deenen s de keng wëlls.
+5. Wann's de wëlls, eng Foto derbäisetzen (maachen oder eraussichen) an d'**Benoriichtegungen** ausschalte fir Butteker, vun deenen's de keng wëlls.
 6. Mam Haken späicheren.
 
 D'Kaart huet e Knäppchen fir de ganze Schierm. D'Dreckskëscht läscht de Buttek a bréngt dech zeréck op d'Lëscht; d'Produkter bleiwen, si verléieren just dee Buttek.
 
 ### D'Säit vun engem Buttek
 
-Wann s de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaart (tipp drop, fir mat iergendenger Kaarten-App dohinner ze navigéieren), an ob d'Benoriichtegungen un sinn, mat der Gréisst vum Beräich.
+Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaart (tipp drop, fir mat iergendenger Kaarten-App dohinner ze navigéieren), an ob d'Benoriichtegungen un sinn, mat der Gréisst vum Beräich.
 
 **Produkter an dësem Buttek** weist alles, wat et do gëtt, no Kategorie gruppéiert wéi am Tab Produkter, mat + / - Knäppercher. Sou fëlls de d'Lëscht schonn doheem.
 
 ## Butteks-Benoriichtegungen
 
-Wann s de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lëscht gëtt, weist Shopp-y „x Saachen ze kafen". Wann s de drop tipps, geet d'Lëscht fir dee Buttek op.
+Wann's de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lëscht gëtt, weist Shopp-y „x Saachen ze kafen". Wann's de drop tipps, geet d'Lëscht fir dee Buttek op.
 
 - D'Benoriichtegunge brauchen de Standuert **ëmmer** an erlaabt Benoriichtegungen. **Astellungen > Butteks-Benoriichtegungen** weist allebéid a bréngt dech op déi richteg Android-Säit.
 - All Buttek huet säin eegene Benoriichtegungskanal, sou kanns de Toun a Wichtegkeet am Android astellen (**Astellungen > Butteks-Benoriichtegungen > Toun a Wichtegkeet pro Buttek**).
 - E Buttek mat ausgeschalte **Benoriichtegungen** mellt sech ni.
-- **Benoriichtegung just am Beräich weisen** (standardméisseg un) hëlt d'Benoriichtegung ewech, wann s de gees, oder wann do näischt méi ze kafen ass. Aus: Se bleift, bis du se ewechwëschs.
-- **Löschen, beim verloosen vum Buttek** läscht déi geholl Saache vun deem Buttek, wann s de erausgees.
+- **Benoriichtegung just am Beräich weisen** (standardméisseg un) hëlt d'Benoriichtegung ewech, wann's de gees, oder wann do näischt méi ze kafen ass. Aus: Se bleift, bis du se ewechwëschs.
+- **Löschen, beim verloosen vum Buttek** läscht déi geholl Saache vun deem Buttek, wann's de erausgees.
 
 D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem Buttek e Beräich vu mindestens 100 bis 150 m.
 
@@ -173,7 +173,7 @@ D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem 
 | Design | Ausriichtung: automatesch dréinen, Héichformat, Queeschformat 90°, Queeschformat 270° | Automatesch dréinen |
 | Design | Faarwen vum Hannergrondbild (Android 12+) | Aus |
 | Sprooch | Englesch, Franséisch, Däitsch, Lëtzebuergesch, Italieenesch oder System verfollegen (Android 13+) | System verfollegen |
-| Akaafslëscht | Duerchgestrachen Saachen all Dag löschen, zu enger Zäit, déi s de wiels (op d'Zeil tippen) | Un, 04:00 |
+| Akaafslëscht | Duerchgestrachen Saachen all Dag löschen, zu enger Zäit, déi's de wiels (op d'Zeil tippen) | Un, 04:00 |
 | Akaafslëscht | Löschen, beim verloosen vum Buttek | Un |
 | Akaafslëscht | Butteker an der Géigend: d'Distanz fir „Butteker am Ëmkrees vun xx km" | 10 km |
 | Standard-Sortéierung | Mat wéi enger Sortéierung d'Tabs Lëscht, Produkter a Butteker ufänken | Kategorie, Kategorie, Distanz |
@@ -192,22 +192,22 @@ All Backup ass eng Zip-Datei mam Numm `shoppy-JJJJMMDD-HHMMSS.zip`. Dran ass eng
 
 ### Späicherplazen
 
-Setz der esou vill derbäi wéi s de wëlls, ënner **Astellungen > Backupen > Späicherplaz derbäisetzen**; all Backup geet op all Plaz.
+Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > Späicherplaz derbäisetzen**; all Backup geet op all Plaz.
 
-| Aart | Wat s de agëss |
+| Aart | Wat's de agëss |
 | --- | --- |
 | Dossier op dësem Handy | En Dossier eraussichen (Handy, SD-Kaart, oder en Dossier, deen eng aner App synchroniséiert, z. B. Syncthing) |
-| Nextcloud / WebDAV | Server-Adress, Benotzernumm, e Passwuert fir d'App (Nextcloud: Astellungen > Sécherheet), wann s de wëlls en Dossier |
-| Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann s de wëlls en Dossier, Benotzernumm, Passwuert, wann néideg en Domain |
-| SFTP-Server | Server, Port (22), wann s de wëlls en Dossier, Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier iwwerholl an duerno gepréift |
+| Nextcloud / WebDAV | Server-Adress, Benotzernumm, e Passwuert fir d'App (Nextcloud: Astellungen > Sécherheet), wann's de wëlls en Dossier |
+| Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann's de wëlls en Dossier, Benotzernumm, Passwuert, wann néideg en Domain |
+| SFTP-Server | Server, Port (22), wann's de wëlls en Dossier, Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier iwwerholl an duerno gepréift |
 
-**Verbindung testen** préift eng Späicherplaz, ier s de dech drop verléiss. D'Passwierder si mam séchere Späicher vum Handy verschlësselt a sinn net am Backup; op engem neien Handy riichts de d'Späicherplaze nei an.
+**Verbindung testen** préift eng Späicherplaz, ier's de dech drop verléiss. D'Passwierder si mam séchere Späicher vum Handy verschlësselt a sinn net am Backup; op engem neien Handy riichts de d'Späicherplaze nei an.
 
 ### Wéini e Backup gemaach gëtt
 
-- **All Dag e Backup** zu enger Zäit, déi s de wiels (Standard 03:00).
-- **No Ännerungen sécheren**: e puer Minutten nodeems s de eppes geännert hues (standardméisseg un).
-- **Elo sécheren** wéini s de wëlls.
+- **All Dag e Backup** zu enger Zäit, déi's de wiels (Standard 03:00).
+- **No Ännerungen sécheren**: e puer Minutten nodeems's de eppes geännert hues (standardméisseg un).
+- **Elo sécheren** wéini's de wëlls.
 - **Wéivill Backupen halen** (Standard 10): déi méi al gi op all Späicherplaz geläscht.
 
 All Späicherplaz weist, wéini de leschte Backup geklappt huet, oder firwat net.
@@ -220,7 +220,7 @@ All Späicherplaz weist, wéini de leschte Backup geklappt huet, oder firwat net
 
 - **D'Lëscht doheem fëllen** iwwer d'Säit vun engem Buttek (**Produkter an dësem Buttek**) oder am Tab Produkter mat de + Knäppercher.
 - **Butteker wäit ewech** (zum Beispill am Ausland) stéieren am Alldag net: D'Lëscht fänkt mat „Butteker am Ëmkrees vun xx km" un. Wiel **All d'Butteker**, fir se trotzdeem ze gesinn.
-- **Neie Produit am Buttek:** am Tab Lëscht scannen. Shopp-y leet en mam Barcode, den Infoen aus Open Food Facts an dem Buttek, an deem s de bass, un.
-- **Net geplangten Ankaf:** am Tab Lëscht scannen; e gëtt schonn ofgehaakt derbäigesat, an d'App bitt un, de Buttek ze verlinken, an deem s de bass.
+- **Neie Produit am Buttek:** am Tab Lëscht scannen. Shopp-y leet en mam Barcode, den Infoen aus Open Food Facts an dem Buttek, an deem's de bass, un.
+- **Net geplangten Ankaf:** am Tab Lëscht scannen; e gëtt schonn ofgehaakt derbäigesat, an d'App bitt un, de Buttek ze verlinken, an deem's de bass.
 - **Produkter fannen, wou eppes feelt**, un der rouder Zeil **Feelt** am Tab Produkter, oder se sichen.
 - **Neien Handy:** Shopp-y installéieren, de leschte Backup mat **Enger Datei...** zerécksetzen, dann d'Späicherplazen nei ariichten.
