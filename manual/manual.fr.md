@@ -1,0 +1,226 @@
+# Mode d'emploi de Shopp-y
+
+Shopp-y garde vos produits, les magasins qui les vendent et une liste de courses, et vous prévient quand vous êtes près d'un magasin où vous avez quelque chose à acheter. Tout reste sur votre téléphone et dans les emplacements de sauvegarde que vous choisissez.
+
+Autres langues : [English](manual.en.md) · [Deutsch](manual.de.md) · [Italiano](manual.it.md) · [Lëtzebuergesch](manual.lb.md)
+
+## Premiers pas
+
+### Installation et mises à jour
+
+Shopp-y n'est pas sur le Play Store. Installez l'APK de la dernière version depuis la [page des versions](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android demande une fois d'autoriser l'installation d'applications depuis cette source.
+
+Ensuite, l'application se met à jour elle-même. Elle cherche une nouvelle version à l'ouverture (au plus toutes les 3 heures) et une fois par jour. Une notification apparaît une fois par nouvelle version ; la toucher ouvre **Paramètres > Mises à jour**, où vous la téléchargez et l'installez. Vous pouvez aussi y vérifier vous-même, ou désactiver la recherche.
+
+### Premier démarrage
+
+Une courte visite guidée (7 pages) présente l'essentiel : magasins, produits, liste, achat automatique, alertes et sauvegardes. Vous pouvez la revoir à tout moment via **Paramètres > À propos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > À propos > Mode d'emploi**.
+
+### Les quatre onglets
+
+| Onglet | À quoi il sert |
+| --- | --- |
+| Liste | Ce qu'il faut acheter, coché au fur et à mesure |
+| Produits | Tout ce que vous achetez, avec photo, unité, catégorie, magasins, code-barres et achat automatique |
+| Magasins | Où vous achetez, avec position et zone d'alerte |
+| Paramètres | Apparence, comportement de la liste, alertes, catalogue, sauvegardes, mises à jour |
+
+### Autorisations
+
+| Autorisation | Pourquoi | Sans elle |
+| --- | --- | --- |
+| Localisation (pendant l'utilisation) | Reconnaître le magasin où vous êtes, distances, « magasins à proximité » | Les listes montrent tous les magasins, sans distances |
+| Localisation (en permanence) | Alertes de magasin et effacement en quittant un magasin | Pas d'alertes de magasin |
+| Notifications | Alertes de magasin, avis de mise à jour | Pas de notifications |
+| Installer des applis inconnues | Installer les mises à jour depuis l'application | Installer les nouvelles versions à la main |
+
+Prendre des photos et scanner des codes-barres ne demande aucune autorisation d'appareil photo : votre appli photo et les services Google Play font le travail et ne renvoient que le résultat.
+
+## Liste de courses
+
+L'onglet Liste ne montre que les produits marqués comme nécessaires, chacun avec la quantité voulue. Ce qui reste à acheter est en haut ; les articles pris passent, estompés, dans une partie en dessous jusqu'à leur effacement.
+
+### Choisir un magasin
+
+Le champ **Magasin** en haut filtre la liste :
+
+- **Tous les magasins** montre tout.
+- **Magasins à moins de xx km** montre seulement les articles vendus dans un magasin à la distance réglée dans les Paramètres (1 à 200 km, 10 par défaut). Visible seulement si le téléphone connaît sa position.
+- **Un seul magasin** (le plus proche d'abord, avec sa distance) montre seulement ce qu'il vend.
+
+À l'ouverture, la liste choisit le magasin dans la zone duquel vous vous trouvez. Sinon, elle choisit « Magasins à moins de xx km » si votre position est connue, et « Tous les magasins » sinon. Ouverte depuis une alerte de magasin, elle montre ce magasin. Les produits sans magasin n'apparaissent que sous « Tous les magasins ».
+
+### Cocher
+
+- **Touchez** un article (ou sa case) pour le marquer comme pris. S'il en reste plusieurs, Shopp-y demande combien vous en avez pris, avec la case « Garder les restants sur la liste » (cochée par défaut).
+- **Touchez un article pris** pour le remettre dans ce qu'il reste à acheter.
+- **Un appui long** ouvre le produit.
+- Un produit pris dans un magasin est pris partout.
+- Le bouton lien à droite ouvre le lien web du produit, s'il en a un.
+
+### Scanner pour cocher
+
+Le bouton de scan (en bas à droite) lit un code-barres avec l'appareil photo. Il cherche dans toute la liste, quel que soit le magasin choisi.
+
+| Vous scannez | Ce qui se passe |
+| --- | --- |
+| Un produit de la liste | Coché, comme en le touchant |
+| Un produit déjà pris | Un court message le dit |
+| Un produit connu, absent de la liste | Une fenêtre demande combien vous en avez pris et l'ajoute déjà coché. Si vous êtes dans la zone d'un magasin qui ne le vend pas encore, « Aussi vendu chez (magasin) » est proposé (coché) |
+| Un code-barres inconnu | Propose de créer un nouveau produit : code-barres rempli, recherché dans Open Food Facts, et le magasin où vous êtes déjà coché |
+
+### Trier et regrouper
+
+Le bouton de tri propose **Catégorie**, **Groupé par catégorie** et **Nom**. Groupé affiche des en-têtes de catégorie repliables avec un nombre ; dans ce mode, le bouton « Tout replier / déplier » apparaît en haut. Le choix de départ se règle dans **Paramètres > Tri par défaut** ; un choix fait dans l'onglet vaut jusqu'à la fermeture de l'application.
+
+### Effacer les articles pris
+
+Les articles pris sont retirés de la liste (les produits restent dans le catalogue) :
+
+- chaque jour à une heure fixe (Paramètres, 04:00 par défaut),
+- quand vous quittez la zone d'un magasin (Paramètres, localisation en permanence requise),
+- ou tout de suite avec le bouton d'effacement en haut.
+
+## Produits
+
+L'onglet Produits est votre catalogue : tout ce que vous achetez, sur la liste ou non.
+
+### La liste des produits
+
+- Chaque ligne montre la photo (ou l'icône de catégorie), l'unité (« par paquet ») et, si l'achat automatique est actif, son rythme (« 1 paquet tous les 15 jours »).
+- Les boutons **+ / -** à droite mettent un produit sur la liste de courses et règlent la quantité.
+- Une ligne rouge **Manque : ...** signale les produits sans magasin, unité ou catégorie.
+- **Trier** par catégorie (en-têtes repliables avec un nombre, plus « Tout replier / déplier ») ou par nom.
+- **Rechercher** (loupe) trouve le nom, le code-barres, la catégorie, l'unité et les noms de magasins, sans tenir compte des majuscules ni des accents. Plusieurs mots affinent : « cactus lait » trouve le lait vendu chez Cactus.
+
+### La page d'un produit
+
+Toucher un produit ouvre sa page en lecture : photo, un compteur « Sur la liste de courses », catégorie, unité, code-barres, les magasins qui le vendent, le rythme d'achat automatique avec la prochaine date, et un bouton **Ouvrir le lien**. Le crayon ouvre la modification.
+
+### Ajouter et modifier
+
+Le bouton **+** ajoute un produit. Champs :
+
+| Champ | Remarques |
+| --- | --- |
+| Code-barres (EAN) | Scannez-le ou tapez-le, puis **Rechercher** dans Open Food Facts (et ses bases sœurs pour cosmétiques, nourriture pour animaux et autres produits) |
+| Photo | **Prendre une photo** avec l'appareil, ou en choisir une sur le téléphone |
+| Nom | Obligatoire |
+| Catégorie | Vos propres catégories, chacune avec une icône |
+| Unité | Bouteille, paquet, kg ... votre propre liste |
+| Lien web | Pour les produits achetés en ligne |
+| Disponible chez | Cochez chaque magasin qui le vend |
+| Achat automatique | Voir ci-dessous |
+
+La recherche remplit tout de suite les champs vides. Si le nom, la photo ou le lien contiennent déjà quelque chose, une fenêtre demande lesquels remplacer (tous cochés par défaut). Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé.
+
+Les photos sont réduites à 1024 pixels maximum et enregistrées en JPEG, pour prendre peu de place. Rien n'est enregistré avant de toucher la coche. La corbeille supprime le produit et vous ramène à la liste.
+
+### Achat automatique
+
+L'achat automatique met un produit sur la liste selon un rythme, par exemple un capteur tous les 15 jours.
+
+- Réglez **Tous les** (un nombre), la **période** (jours, semaines, mois, années), la **quantité à chaque fois** et la date du **prochain achat**.
+- À cette date, le produit va sur la liste. La date suivante est la précédente plus la période, quel que soit le jour où vous l'avez vraiment acheté.
+- S'il est encore sur la liste à la date suivante, les quantités s'additionnent.
+- Changez la prochaine date pour recaler le rythme, par exemple après avoir remplacé quelque chose plus tôt.
+
+## Magasins
+
+Un magasin a un nom, une adresse, une position sur la carte et une zone autour. La zone sert aux alertes, à reconnaître le magasin où vous êtes et à l'effacement en partant.
+
+### La liste des magasins
+
+- Chaque ligne montre l'adresse et la distance du magasin (à vol d'oiseau). Une épingle barrée signifie que le magasin n'a pas encore de position.
+- **Trier** par distance (par défaut), nom ou adresse.
+- **Rechercher** trouve le nom et l'adresse.
+
+### Ajouter et modifier un magasin
+
+1. Touchez **+** (ou le crayon sur la page d'un magasin).
+2. Utilisez **Trouver un magasin** sur OpenStreetMap : tapez un nom pour chercher autour de vous, ou touchez le bouton de localisation pour les magasins autour de vous. Choisir un résultat remplit nom, adresse et position.
+3. Ou remplissez à la main : tapez l'adresse, puis faites glisser le point central de la carte sur l'entrée.
+4. Réglez la zone : faites glisser la poignée du rayon sur la carte ou utilisez le curseur (30 à 2000 m, 150 m par défaut).
+5. Ajoutez si vous voulez une photo (prise ou choisie) et désactivez les **Notifications** pour les magasins dont vous ne voulez pas d'alertes.
+6. Touchez la coche pour enregistrer.
+
+La carte a un bouton plein écran. La corbeille supprime le magasin et vous ramène à la liste ; les produits restent, ils perdent seulement ce magasin.
+
+### La page d'un magasin
+
+Toucher un magasin ouvre sa page : photo, adresse, distance, une carte (touchez-la pour y aller avec n'importe quelle appli de cartes), et si les alertes sont actives, avec la taille de la zone.
+
+**Produits de ce magasin** liste tout ce qu'il vend, groupé par catégorie comme l'onglet Produits, avec des boutons + / -. Utilisez-le à la maison pour remplir la liste avant d'y aller.
+
+## Alertes de magasin
+
+Quand vous entrez dans la zone d'un magasin qui vend quelque chose de votre liste, Shopp-y affiche « x articles à acheter ». Toucher l'alerte ouvre la liste sur ce magasin.
+
+- Les alertes demandent la localisation **en permanence** et les notifications autorisées. **Paramètres > Alertes de magasin** montre les deux et mène au bon écran d'Android.
+- Chaque magasin a son propre canal de notification : réglez son son et son importance dans Android (**Paramètres > Alertes de magasin > Son et importance par magasin**).
+- Un magasin dont les **Notifications** sont désactivées n'alerte jamais.
+- **Alerte seulement dans la zone** (actif par défaut) retire l'alerte quand vous partez, ou quand il n'y a plus rien à acheter là. Désactivé : l'alerte reste jusqu'à ce que vous la balayiez.
+- **Effacer en quittant un magasin** retire les articles pris de ce magasin quand vous sortez.
+
+Les alertes ne sont pas plus précises que la position du téléphone : donnez à un magasin une zone d'au moins 100 à 150 m.
+
+## Paramètres
+
+| Section | Réglage | Par défaut |
+| --- | --- | --- |
+| Thème | Clair, sombre, noir, ou suivre le système | Suivre le système |
+| Thème | Quand le système est en mode sombre, utiliser : sombre ou noir (seulement avec suivre le système) | Sombre |
+| Thème | Orientation : rotation automatique, portrait, paysage 90°, paysage 270° | Rotation automatique |
+| Thème | Couleurs du fond d'écran (Android 12+) | Désactivé |
+| Langue | Anglais, français, allemand, luxembourgeois, italien, ou suivre le système (Android 13+) | Suivre le système |
+| Liste de courses | Effacer les articles barrés chaque jour, à l'heure choisie (touchez la ligne) | Actif, 04:00 |
+| Liste de courses | Effacer en quittant un magasin | Actif |
+| Liste de courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
+| Tri par défaut | Tri de départ des onglets Liste, Produits et Magasins | Catégorie, Catégorie, Distance |
+| Alertes de magasin | Autorisations de localisation et de notification, son et importance par magasin | |
+| Alertes de magasin | Alerte seulement dans la zone | Actif |
+| Catalogue | Catégories (nom + icône) et Unités | |
+| Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
+| Mises à jour | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
+| À propos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
+
+Tous les réglages sont sauvegardés, sauf les destinations de sauvegarde elles-mêmes.
+
+## Sauvegardes et restauration
+
+Chaque sauvegarde est un fichier zip nommé `shoppy-AAAAMMJJ-HHMMSS.zip`. Il contient un fichier YAML lisible (`shoppy.yaml`) avec tous les produits, magasins, catégories, unités, l'état de la liste, les achats automatiques et les réglages (y compris la langue et le réglage des mises à jour), plus un dossier `images/` avec toutes les photos.
+
+### Destinations
+
+Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une destination** ; chaque sauvegarde va vers toutes.
+
+| Type | Ce que vous saisissez |
+| --- | --- |
+| Dossier sur ce téléphone | Choisir un dossier (téléphone, carte SD, ou dossier synchronisé par une autre appli, p. ex. Syncthing) |
+| Nextcloud / WebDAV | Adresse du serveur, nom d'utilisateur, un mot de passe d'application (Nextcloud : Paramètres > Sécurité), dossier facultatif |
+| Partage réseau (SMB) | Nom ou IP du serveur, partage, dossier facultatif, nom d'utilisateur, mot de passe, domaine facultatif |
+| Serveur SFTP | Serveur, port (22), dossier facultatif, nom d'utilisateur, mot de passe. L'empreinte du serveur est acceptée la première fois puis vérifiée |
+
+**Tester la connexion** vérifie une destination avant de compter dessus. Les mots de passe sont chiffrés avec le stockage sécurisé du téléphone et ne font pas partie de la sauvegarde ; sur un nouveau téléphone, vous recréez les destinations.
+
+### Quand les sauvegardes ont lieu
+
+- **Sauvegarde quotidienne** à l'heure choisie (03:00 par défaut).
+- **Sauvegarder après les modifications** : quelques minutes après un changement (actif par défaut).
+- **Sauvegarder maintenant** à tout moment.
+- **Sauvegardes à conserver** (10 par défaut) : les plus anciennes sont supprimées dans chaque destination.
+
+Chaque destination indique quand sa dernière sauvegarde a réussi, ou pourquoi elle a échoué.
+
+### Restaurer
+
+**Restaurer** liste les sauvegardes trouvées dans une destination, ou permet de choisir **Un fichier...** n'importe où sur le téléphone. La sauvegarde est d'abord vérifiée ; ensuite elle remplace tous les produits, magasins, catégories, unités, photos et réglages actuels. Les destinations de sauvegarde restent telles quelles.
+
+## Astuces
+
+- **Remplir la liste à la maison** depuis la page d'un magasin (**Produits de ce magasin**) ou depuis l'onglet Produits avec les boutons +.
+- **Les magasins lointains** (à l'étranger par exemple) restent hors de la vue quotidienne : la liste démarre sur « Magasins à moins de xx km ». Choisissez **Tous les magasins** pour les voir quand même.
+- **Nouveau produit en magasin :** scannez-le depuis l'onglet Liste. Shopp-y le crée avec le code-barres, les infos d'Open Food Facts et le magasin où vous êtes.
+- **Achat imprévu :** scannez-le depuis l'onglet Liste ; il est ajouté déjà coché, avec l'offre de le lier au magasin où vous êtes.
+- **Trouver les produits incomplets** grâce à la ligne rouge **Manque** dans l'onglet Produits, ou en les cherchant.
+- **Nouveau téléphone :** installez Shopp-y, restaurez la dernière sauvegarde avec **Un fichier...**, puis recréez vos destinations de sauvegarde.
