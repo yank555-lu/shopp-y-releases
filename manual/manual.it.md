@@ -1,0 +1,226 @@
+# Manuale d'uso di Shopp-y
+
+Shopp-y tiene i tuoi prodotti, i negozi che li vendono e una lista della spesa, e ti avvisa quando sei vicino a un negozio dove hai qualcosa da comprare. Tutto resta sul telefono e nelle destinazioni di backup che scegli.
+
+Altre lingue: [English](manual.en.md) · [Deutsch](manual.de.md) · [Français](manual.fr.md) · [Lëtzebuergesch](manual.lb.md)
+
+## Per iniziare
+
+### Installazione e aggiornamenti
+
+Shopp-y non è sul Play Store. Installa l'APK dell'ultima versione dalla [pagina delle versioni](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android chiede una volta di permettere l'installazione di app da quella fonte.
+
+Poi l'app si aggiorna da sola. Cerca una nuova versione quando la apri (al massimo ogni 3 ore) e una volta al giorno. Per ogni nuova versione compare una notifica una sola volta; toccandola si apre **Impostazioni > Aggiornamenti**, dove la scarichi e la installi. Lì puoi anche controllare a mano o disattivare la ricerca.
+
+### Primo avvio
+
+Una breve visita guidata (7 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, avvisi e backup. Puoi rivederla quando vuoi da **Impostazioni > Informazioni > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Informazioni > Manuale d'uso**.
+
+### Le quattro schede
+
+| Scheda | A cosa serve |
+| --- | --- |
+| Lista | Cosa comprare, spuntato mentre fai la spesa |
+| Prodotti | Tutto ciò che compri, con foto, unità, categoria, negozi, codice a barre e acquisto automatico |
+| Negozi | Dove compri, con posizione e zona di avviso |
+| Impostazioni | Aspetto, comportamento della lista, avvisi, catalogo, backup, aggiornamenti |
+
+### Permessi
+
+| Permesso | Perché | Senza |
+| --- | --- | --- |
+| Posizione (durante l'uso) | Riconoscere il negozio in cui sei, distanze, "negozi vicini" | Le liste mostrano tutti i negozi, senza distanze |
+| Posizione (sempre) | Avvisi dei negozi e rimozione quando esci da un negozio | Nessun avviso dei negozi |
+| Notifiche | Avvisi dei negozi, avvisi di aggiornamento | Nessuna notifica |
+| Installa app sconosciute | Installare gli aggiornamenti dall'app | Installare le nuove versioni a mano |
+
+Scattare foto e scansionare codici a barre non richiede il permesso della fotocamera: l'app della fotocamera e Google Play Services fanno il lavoro e restituiscono solo il risultato.
+
+## Lista della spesa
+
+La scheda Lista mostra solo i prodotti segnati come necessari, ognuno con la quantità voluta. Quello che resta da comprare è in alto; gli articoli presi scendono, sbiaditi, in una parte sotto finché non vengono rimossi.
+
+### Scegliere un negozio
+
+Il campo **Negozio** in alto filtra la lista:
+
+- **Tutti i negozi** mostra tutto.
+- **Negozi entro xx km** mostra solo gli articoli venduti in un negozio entro la distanza impostata (da 1 a 200 km, predefinito 10). Compare solo se il telefono conosce la sua posizione.
+- **Un solo negozio** (il più vicino per primo, con la distanza) mostra solo quello che vende.
+
+All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sceglie "Negozi entro xx km" se la posizione è nota, e "Tutti i negozi" se non lo è. Aperta da un avviso di negozio, mostra quel negozio. I prodotti senza negozio compaiono solo sotto "Tutti i negozi".
+
+### Spuntare
+
+- **Tocca** un articolo (o la sua casella) per segnarlo come preso. Se ne restano più di uno, Shopp-y chiede quanti ne hai presi, con la casella "Lascia gli altri nella lista" (attiva di default).
+- **Tocca un articolo preso** per rimetterlo tra quelli da comprare.
+- **Tieni premuto** un articolo per aprire il prodotto.
+- Un prodotto preso in un negozio è preso ovunque.
+- Il pulsante link a destra apre il link web del prodotto, se ne ha uno.
+
+### Scansionare per spuntare
+
+Il pulsante di scansione (in basso a destra) legge un codice a barre con la fotocamera. Cerca in tutta la lista, qualunque negozio sia scelto.
+
+| Scansioni | Cosa succede |
+| --- | --- |
+| Un prodotto nella lista | Spuntato, come toccandolo |
+| Un prodotto già preso | Un breve messaggio lo dice |
+| Un prodotto che hai, non nella lista | Una finestra chiede quanti ne hai presi e lo aggiunge già spuntato. Se sei nella zona di un negozio che non lo vende ancora, viene proposto "Venduto anche da (negozio)" (spuntato) |
+| Un codice a barre sconosciuto | Propone di creare un nuovo prodotto con il codice già inserito, cercato su Open Food Facts, e il negozio in cui sei già spuntato |
+
+### Ordinare e raggruppare
+
+Il pulsante di ordinamento offre **Categoria**, **Raggruppato per categoria** e **Nome**. Raggruppato mostra intestazioni di categoria comprimibili con un conteggio; in questa modalità compare in alto il pulsante "Comprimi / espandi tutto". La scelta iniziale si imposta in **Impostazioni > Ordinamento predefinito**; una scelta fatta nella scheda vale finché l'app non viene chiusa.
+
+### Rimuovere gli articoli presi
+
+Gli articoli presi vengono tolti dalla lista (i prodotti restano nel catalogo):
+
+- ogni giorno a un'ora fissa (Impostazioni, predefinito 04:00),
+- quando esci dalla zona di un negozio (Impostazioni, serve la posizione sempre),
+- o subito con il pulsante di rimozione in alto.
+
+## Prodotti
+
+La scheda Prodotti è il tuo catalogo: tutto ciò che compri, nella lista o no.
+
+### L'elenco dei prodotti
+
+- Ogni riga mostra la foto (o l'icona della categoria), l'unità ("per confezione") e, se l'acquisto automatico è attivo, la cadenza ("1 confezione ogni 15 giorni").
+- I pulsanti **+ / -** a destra mettono un prodotto nella lista della spesa e ne impostano la quantità.
+- Una riga rossa **Manca: ...** segnala i prodotti senza negozio, unità o categoria.
+- **Ordina** per categoria (intestazioni comprimibili con conteggio, più "Comprimi / espandi tutto") o per nome.
+- **Cerca** (lente) trova nome, codice a barre, categoria, unità e nomi dei negozi, senza badare a maiuscole o accenti. Più parole restringono: "cactus latte" trova il latte venduto da Cactus.
+
+### La pagina del prodotto
+
+Toccando un prodotto si apre la sua pagina in lettura: foto, un contatore "Nella lista della spesa", categoria, unità, codice a barre, i negozi che lo vendono, la cadenza dell'acquisto automatico con la prossima data e un pulsante **Apri link**. La matita apre la modifica.
+
+### Aggiungere e modificare
+
+Il pulsante **+** aggiunge un prodotto. Campi:
+
+| Campo | Note |
+| --- | --- |
+| Codice a barre (EAN) | Scansionalo o scrivilo, poi **Cerca** su Open Food Facts (e le banche dati sorelle per cosmetici, cibo per animali e altri prodotti) |
+| Foto | **Scatta foto** con la fotocamera, o scegline una dal telefono |
+| Nome | Obbligatorio |
+| Categoria | Le tue categorie, ognuna con un'icona |
+| Unità | Bottiglia, confezione, kg ... la tua lista |
+| Link web | Per i prodotti comprati online |
+| Disponibile presso | Spunta ogni negozio che lo vende |
+| Acquisto automatico | Vedi sotto |
+
+La ricerca riempie subito i campi vuoti. Se nome, foto o link contengono già qualcosa, una finestra chiede cosa sovrascrivere (tutto spuntato di default). Annulla mantiene i tuoi valori; il codice a barre viene sempre mantenuto.
+
+Le foto vengono ridotte a massimo 1024 pixel e salvate in JPEG, così occupano poco spazio. Niente viene salvato finché non tocchi la spunta. Il cestino elimina il prodotto e torna all'elenco.
+
+### Acquisto automatico
+
+L'acquisto automatico mette un prodotto nella lista a cadenza fissa, per esempio un sensore ogni 15 giorni.
+
+- Imposta **Ogni** (un numero), il **periodo** (giorni, settimane, mesi, anni), la **quantità ogni volta** e la data del **prossimo acquisto**.
+- In quella data il prodotto va nella lista. La data seguente è la precedente più il periodo, indipendentemente da quando l'hai comprato davvero.
+- Se è ancora nella lista alla data seguente, la quantità si somma.
+- Cambia la prossima data per riallineare la cadenza, per esempio dopo aver sostituito qualcosa in anticipo.
+
+## Negozi
+
+Un negozio ha un nome, un indirizzo, una posizione sulla mappa e una zona intorno. La zona serve agli avvisi, a riconoscere il negozio in cui sei e alla rimozione quando esci.
+
+### L'elenco dei negozi
+
+- Ogni riga mostra l'indirizzo e quanto dista il negozio (in linea d'aria). Uno spillo barrato vuol dire che il negozio non ha ancora una posizione.
+- **Ordina** per distanza (predefinito), nome o indirizzo.
+- **Cerca** trova nome e indirizzo.
+
+### Aggiungere e modificare un negozio
+
+1. Tocca **+** (o la matita nella pagina di un negozio).
+2. Usa **Trova negozio** su OpenStreetMap: scrivi un nome per cercare intorno a te, o tocca il pulsante della posizione per i negozi vicini. Scegliendo un risultato si compilano nome, indirizzo e posizione.
+3. Oppure compila a mano: scrivi l'indirizzo, poi trascina il punto centrale della mappa sull'ingresso.
+4. Imposta la zona: trascina la maniglia del raggio sulla mappa o usa il cursore (da 30 a 2000 m, predefinito 150 m).
+5. Se vuoi, aggiungi una foto (scattata o scelta) e disattiva le **Notifiche** per i negozi da cui non vuoi avvisi.
+6. Tocca la spunta per salvare.
+
+La mappa ha un pulsante a schermo intero. Il cestino elimina il negozio e torna all'elenco; i prodotti restano, perdono solo quel negozio.
+
+### La pagina del negozio
+
+Toccando un negozio si apre la sua pagina: foto, indirizzo, distanza, una mappa (toccala per andarci con qualsiasi app di mappe) e se gli avvisi sono attivi, con la grandezza della zona.
+
+**Prodotti di questo negozio** elenca tutto quello che vende, raggruppato per categoria come la scheda Prodotti, con pulsanti + / -. Usalo a casa per riempire la lista prima di andarci.
+
+## Avvisi dei negozi
+
+Quando entri nella zona di un negozio che vende qualcosa della tua lista, Shopp-y mostra "x articoli da comprare". Toccando l'avviso si apre la lista su quel negozio.
+
+- Gli avvisi richiedono la posizione **sempre** e le notifiche permesse. **Impostazioni > Avvisi dei negozi** mostra entrambe e porta alla schermata giusta di Android.
+- Ogni negozio ha il suo canale di notifica, così puoi impostarne suono e importanza in Android (**Impostazioni > Avvisi dei negozi > Suono e importanza per negozio**).
+- Un negozio con le **Notifiche** disattivate non avvisa mai.
+- **Avviso solo nella zona** (attivo di default) toglie l'avviso quando esci, o quando lì non c'è più niente da comprare. Disattivato: l'avviso resta finché non lo scorri via.
+- **Rimuovi quando lascio un negozio** toglie gli articoli presi di quel negozio quando esci.
+
+Gli avvisi sono precisi quanto la posizione del telefono: dai a un negozio una zona di almeno 100-150 m.
+
+## Impostazioni
+
+| Sezione | Impostazione | Predefinito |
+| --- | --- | --- |
+| Tema | Chiaro, scuro, nero o segui il sistema | Segui il sistema |
+| Tema | Quando il sistema è scuro, usa: scuro o nero (solo con segui il sistema) | Scuro |
+| Tema | Orientamento: rotazione automatica, verticale, orizzontale 90°, orizzontale 270° | Rotazione automatica |
+| Tema | Colori dallo sfondo (Android 12+) | Disattivato |
+| Lingua | Inglese, francese, tedesco, lussemburghese, italiano o segui il sistema (Android 13+) | Segui il sistema |
+| Lista della spesa | Rimuovi gli articoli barrati ogni giorno, all'ora scelta (tocca la riga) | Attivo, 04:00 |
+| Lista della spesa | Rimuovi quando lascio un negozio | Attivo |
+| Lista della spesa | Negozi vicini: la distanza di "Negozi entro xx km" | 10 km |
+| Ordinamento predefinito | Ordinamento iniziale delle schede Lista, Prodotti e Negozi | Categoria, Categoria, Distanza |
+| Avvisi dei negozi | Permessi di posizione e notifiche, suono e importanza per negozio | |
+| Avvisi dei negozi | Avviso solo nella zona | Attivo |
+| Catalogo | Categorie (nome + icona) e Unità | |
+| Backup | Destinazioni, orari, ripristino (vedi Backup) | |
+| Aggiornamenti | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
+| Informazioni | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
+
+Tutte le impostazioni finiscono nel backup, tranne le destinazioni di backup stesse.
+
+## Backup e ripristino
+
+Ogni backup è un file zip chiamato `shoppy-AAAAMMGG-HHMMSS.zip`. Contiene un file YAML leggibile (`shoppy.yaml`) con tutti i prodotti, negozi, categorie, unità, lo stato della lista, gli acquisti automatici e le impostazioni (compresi lingua e controllo aggiornamenti), più una cartella `images/` con tutte le foto.
+
+### Destinazioni
+
+Aggiungine quante vuoi in **Impostazioni > Backup > Aggiungi destinazione**; ogni backup va a tutte.
+
+| Tipo | Cosa inserisci |
+| --- | --- |
+| Cartella su questo telefono | Scegli una cartella (telefono, scheda SD o una cartella sincronizzata da un'altra app, es. Syncthing) |
+| Nextcloud / WebDAV | Indirizzo del server, nome utente, una password per app (Nextcloud: Impostazioni > Sicurezza), cartella facoltativa |
+| Cartella di rete (SMB) | Nome o IP del server, condivisione, cartella facoltativa, nome utente, password, dominio facoltativo |
+| Server SFTP | Server, porta (22), cartella facoltativa, nome utente, password. L'impronta del server viene accettata la prima volta e poi verificata |
+
+**Prova connessione** controlla una destinazione prima di fidarti. Le password sono cifrate con l'archivio sicuro del telefono e non fanno parte del backup; su un nuovo telefono reimposti le destinazioni.
+
+### Quando si fanno i backup
+
+- **Backup giornaliero** all'ora scelta (predefinito 03:00).
+- **Backup dopo le modifiche**: qualche minuto dopo un cambiamento (attivo di default).
+- **Esegui backup ora** quando vuoi.
+- **Backup da conservare** (predefinito 10): i più vecchi vengono eliminati in ogni destinazione.
+
+Ogni destinazione mostra quando l'ultimo backup è riuscito, o perché è fallito.
+
+### Ripristinare
+
+**Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni di backup restano come sono.
+
+## Consigli
+
+- **Riempi la lista a casa** dalla pagina di un negozio (**Prodotti di questo negozio**) o dalla scheda Prodotti con i pulsanti +.
+- **I negozi lontani** (per esempio all'estero) restano fuori dalla vista di tutti i giorni: la lista parte da "Negozi entro xx km". Scegli **Tutti i negozi** per vederli comunque.
+- **Nuovo prodotto in negozio:** scansionalo dalla scheda Lista. Shopp-y lo crea con codice a barre, dati di Open Food Facts e il negozio in cui sei.
+- **Acquisto imprevisto:** scansionalo dalla scheda Lista; viene aggiunto già spuntato, con la proposta di collegarlo al negozio in cui sei.
+- **Trova i prodotti incompleti** dalla riga rossa **Manca** nella scheda Prodotti, o cercandoli.
+- **Nuovo telefono:** installa Shopp-y, ripristina l'ultimo backup con **Un file...**, poi reimposta le destinazioni di backup.
