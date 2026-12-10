@@ -231,7 +231,7 @@ Tutte le impostazioni finiscono nel backup, tranne le destinazioni di backup ste
 
 ## Backup e ripristino
 
-Ogni backup è un file zip chiamato `shoppy-AAAAMMGG-HHMMSS.zip`. Contiene un file YAML leggibile (`shoppy.yaml`) con tutti i prodotti, negozi, categorie, unità, lo stato della lista, gli acquisti automatici e le impostazioni (compresi lingua e controllo aggiornamenti), più una cartella `images/` con tutte le foto.
+Ogni backup è un file zip chiamato `shoppy-AAAAMMGG-HHMMSS.zip` (`shoppy-auto-AAAAMMGG-HHMMSS.zip` quando è fatto dopo una modifica). Contiene un file YAML leggibile (`shoppy.yaml`) con tutti i prodotti, negozi, categorie, unità, lo stato della lista, gli acquisti automatici e le impostazioni (compresi lingua e controllo aggiornamenti), più una cartella `images/` con tutte le foto.
 
 ### Destinazioni
 
