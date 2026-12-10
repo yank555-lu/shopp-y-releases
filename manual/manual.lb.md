@@ -251,7 +251,9 @@ Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > S
 - **All Dag e Backup** zu enger Zäit, déi's de wiels (Standard 03:00).
 - **No Ännerungen sécheren**: e puer Minutten nodeems's de eppes geännert hues (standardméisseg un).
 - **Elo sécheren** wéini's de wëlls.
-- **Wéivill Backupen halen** (Standard 10): déi méi al gi op all Späicherplaz geläscht.
+- **Wéivill deeglech Backupen halen** (Standard 10) a **Wéivill Backupen no Ännerungen halen** (Standard 5): all Zort gëtt fir sech gezielt, sou dass en Dag mat vill Ännerungen ni deng deeglech Backupen verdränkt. Déi méi al gi op all Späicherplaz geläscht. „Elo sécheren" zielt als deeglechen Backup.
+
+An der Lëscht fir zeréckzesetzen sinn d'Backupen no enger Ännerung mat „(no enger Ännerung)" markéiert.
 
 All Späicherplaz weist, wéini de leschte Backup geklappt huet, oder firwat net.
 
