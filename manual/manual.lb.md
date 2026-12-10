@@ -10,11 +10,11 @@ Aner Sproochen: [English](manual.en.md) · [Deutsch](manual.de.md) · [Français
 
 Shopp-y ass net am Play Store. Installéier d'APK vun der leschter Versioun vun der [Release-Säit](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android freet eemol, ob Appen aus där Quell installéiert däerfen ginn.
 
-Duerno updatet d'App sech eleng. Se kuckt no enger neier Versioun, wann's de se opmaachs (héchstens all 3 Stonnen), an eemol am Dag. Fir all nei Versioun kënnt eemol eng Benoriichtegung; wann's de drop tipps, geet **Astellungen > Updaten** op, wou's de se eroflueds an installéiers. Do kanns de och selwer kucken oder d'Sich ausschalten.
+Duerno updatet d'App sech eleng. Se kuckt no enger neier Versioun, wann's de se opmaachs (héchstens all 3 Stonnen), an eemol am Dag. Fir all nei Versioun kënnt eemol eng Benoriichtegung; wann's de drop tipps, geet **Astellungen > Updates & Info** op, wou's de se eroflueds an installéiers. Do kanns de och selwer kucken oder d'Sich ausschalten.
 
 ### Den éischte Start
 
-E kuerze Rondgang (7 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'Lëscht, automatesch kaafen, Benoriichtegungen a Backupen. Du kanns en ëmmer erëm iwwer **Astellungen > Iwwer > Rondgang nacheemol uweisen** kucken. Dëst Handbuch geet iwwer **Astellungen > Iwwer > Benotzerhandbuch** op.
+E kuerze Rondgang (7 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'Lëscht, automatesch kaafen, Benoriichtegungen a Backupen. Du kanns en ëmmer erëm iwwer **Astellungen > Updates & Info > Rondgang nacheemol uweisen** kucken. Dëst Handbuch geet iwwer **Astellungen > Updates & Info > Benotzerhandbuch** op.
 
 ### Déi véier Tabs
 
@@ -71,7 +71,7 @@ De Scan-Knäppchen (ënnen riets) liest e Barcode mat der Kamera. E sicht an der
 
 ### Sortéieren a gruppéieren
 
-De Sortéier-Knäppchen bitt **Kategorie**, **No Kategorie gruppéiert** an **Numm** un. Gruppéiert weist Kategorie-Iwwerschrëften, déi een zouklappe kann, mat der Zuel dobäi; an deem Modus kënnt uewen de Knäppchen „All zouklappen / opklappen". Mat wat all Tab ufänkt, stells de ënner **Astellungen > Standard-Sortéierung** an; wat's de am Tab wiels, gëllt, bis d'App zougemaach gëtt. Gruppéiert Usiichten kënne mat allen Kategorien opgeklappt oder zougeklappt ufänken.
+De Sortéier-Knäppchen bitt **Kategorie**, **No Kategorie gruppéiert** an **Numm** un. Gruppéiert weist Kategorie-Iwwerschrëften, déi een zouklappe kann, mat der Zuel dobäi; an deem Modus kënnt uewen de Knäppchen „All zouklappen / opklappen". Mat wat all Tab ufänkt, stells de ënner **Astellungen > Usiicht > Standard-Sortéierung** an; wat's de am Tab wiels, gëllt, bis d'App zougemaach gëtt. Gruppéiert Usiichten kënne mat allen Kategorien opgeklappt oder zougeklappt ufänken.
 
 ### Geholl Saachen läschen
 
@@ -157,8 +157,8 @@ Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaar
 
 Wann's de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lëscht gëtt, weist Shopp-y „x Saachen ze kafen". Wann's de drop tipps, geet d'Lëscht fir dee Buttek op.
 
-- D'Benoriichtegunge brauchen de Standuert **ëmmer** an erlaabt Benoriichtegungen. **Astellungen > Butteks-Benoriichtegungen** weist allebéid a bréngt dech op déi richteg Android-Säit.
-- All Buttek huet säin eegene Benoriichtegungskanal, sou kanns de Toun a Wichtegkeet am Android astellen (**Astellungen > Butteks-Benoriichtegungen > Toun a Wichtegkeet pro Buttek**).
+- D'Benoriichtegunge brauchen de Standuert **ëmmer** an erlaabt Benoriichtegungen. **Astellungen > Akafen** weist allebéid a bréngt dech op déi richteg Android-Säit.
+- All Buttek huet säin eegene Benoriichtegungskanal, sou kanns de Toun a Wichtegkeet am Android astellen (**Astellungen > Akafen > Butteks-Benoriichtegungen > Toun a Wichtegkeet pro Buttek**).
 - E Buttek mat ausgeschalte **Benoriichtegungen** mellt sech ni.
 - **Benoriichtegung just am Beräich weisen** (standardméisseg un) hëlt d'Benoriichtegung ewech, wann's de gees, oder wann do näischt méi ze kafen ass. Aus: Se bleift, bis du se ewechwëschs.
 - **Löschen, beim verloosen vum Buttek** läscht déi geholl Saache vun deem Buttek, wann's de erausgees.
@@ -206,24 +206,26 @@ Wann ënner Gesondheet näischt ugeschalt ass, sinn d'Deeler Gesondheet op der S
 
 ## Astellungen
 
-| Deel | Astellung | Standard |
+Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a mécht seng eege Säit op:
+
+| Säit | Astellung | Standard |
 | --- | --- | --- |
-| Design | Hell, däischter, schwaarz oder System verfollegen | System verfollegen |
-| Design | Wann de System däischter ass, benotz: däischter oder schwaarz (just mat System verfollegen) | Däischter |
-| Design | Ausriichtung: automatesch dréinen, Héichformat, Queeschformat 90°, Queeschformat 270° | Automatesch dréinen |
-| Design | Faarwen vum Hannergrondbild (Android 12+) | Aus |
-| Sprooch | Englesch, Franséisch, Däitsch, Lëtzebuergesch, Italieenesch oder System verfollegen (Android 13+) | System verfollegen |
-| Akaafslëscht | Duerchgestrachen Saachen all Dag löschen, zu enger Zäit, déi's de wiels (op d'Zeil tippen) | Un, 04:00 |
-| Akaafslëscht | Löschen, beim verloosen vum Buttek | Un |
-| Akaafslëscht | Butteker an der Géigend: d'Distanz fir „Butteker am Ëmkrees vun xx km" | 10 km |
-| Standard-Sortéierung | Mat wéi enger Sortéierung d'Tabs Lëscht, Artikelen a Butteker ufänken; gruppéiert Usiichten fänken opgeklappt oder zougeklappt un | Kategorie, Gruppéiert (opgeklappt), Distanz |
-| Butteks-Benoriichtegungen | Standuert- a Benoriichtegungs-Rechter, Toun a Wichtegkeet pro Buttek | |
-| Butteks-Benoriichtegungen | Benoriichtegung just am Beräich weisen | Un |
-| Katalog | Kategorien (Numm + Symbol) an Eenheeten | |
-| Backupen | Späicherplazen, Zäitplang, Zerécksetzen (kuck Backupen) | |
-| Updaten | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
+| Usiicht | Hell, däischter, schwaarz oder System verfollegen | System verfollegen |
+| Usiicht | Wann de System däischter ass, benotz: däischter oder schwaarz (just mat System verfollegen) | Däischter |
+| Usiicht | Ausriichtung: automatesch dréinen, Héichformat, Queeschformat 90°, Queeschformat 270° | Automatesch dréinen |
+| Usiicht | Faarwen vum Hannergrondbild (Android 12+) | Aus |
+| Usiicht | Englesch, Franséisch, Däitsch, Lëtzebuergesch, Italieenesch oder System verfollegen (Android 13+) | System verfollegen |
+| Usiicht | Mat wéi enger Sortéierung d'Tabs Lëscht, Artikelen a Butteker ufänken; gruppéiert Usiichten fänken opgeklappt oder zougeklappt un | Kategorie, Gruppéiert (opgeklappt), Distanz |
 | Gesondheet | Wouvir gewarnt soll ginn, a wéi dacks d'Artikeldonnéeën aktualiséiert ginn (kuck Gesondheet) | Alles aus, all Woch aktualiséieren |
-| Iwwer | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
+| Katalog | Kategorien (Numm + Symbol) an Eenheeten | |
+| Akafen | Duerchgestrachen Saachen all Dag löschen, zu enger Zäit, déi's de wiels (op d'Zeil tippen) | Un, 04:00 |
+| Akafen | Löschen, beim verloosen vum Buttek | Un |
+| Akafen | Butteker an der Géigend: d'Distanz fir „Butteker am Ëmkrees vun xx km" | 10 km |
+| Akafen | Standuert- a Benoriichtegungs-Rechter, Toun a Wichtegkeet pro Buttek | |
+| Akafen | Benoriichtegung just am Beräich weisen | Un |
+| Backupen | Späicherplazen, Zäitplang, Zerécksetzen (kuck Backupen) | |
+| Updates & Info | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
+| Updates & Info | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
 
 All d'Astellunge kommen an de Backup, ausser d'Späicherplaze vun de Backupe selwer.
 
