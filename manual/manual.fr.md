@@ -196,6 +196,8 @@ Si Open Food Facts ne connaît pas un produit, ouvrez **Santé** en bas de sa pa
 
 **Actualiser les données des produits** (chaque semaine par défaut, chaque jour, ou désactivé) met à jour depuis Open Food Facts les produits qui ont un code-barres, en Wi-Fi uniquement. Le nom, la photo, le lien et les données santé sont mis à jour, mais jamais un champ que vous avez modifié à la main. **Actualiser maintenant** le fait tout de suite, sur n'importe quelle connexion, et montre où il en est.
 
+Choisissez le **Jour** (pour chaque semaine) et l'**Heure**, dimanche à 02:00 par défaut. Si le téléphone n'est pas en Wi-Fi à ce moment-là, l'actualisation se fait dès qu'il l'est. La date et l'heure de la dernière actualisation sont affichées en dessous.
+
 Pour actualiser un produit tout de suite, touchez la loupe à côté de son code-barres sur la page de modification. Chaque changement est listé avec l'ancienne et la nouvelle valeur ; les champs modifiés à la main sont décochés au départ.
 
 Les noms, photos et liens des produits créés avant la veille santé comptent comme modifiés à la main.
