@@ -71,7 +71,7 @@ Der Scan-Knopf (unten rechts) liest einen Barcode mit der Kamera. Er durchsucht 
 
 ### Sortieren und gruppieren
 
-Der Sortier-Knopf bietet **Kategorie**, **Nach Kategorie gruppiert** und **Name**. Gruppiert zeigt einklappbare Kategorie-Überschriften mit Anzahl; in diesem Modus erscheint oben der Knopf „Alle zuklappen / aufklappen". Die Start-Sortierung stellst du unter **Einstellungen > Standard-Sortierung** ein; eine Wahl im Tab gilt, bis die App geschlossen wird.
+Der Sortier-Knopf bietet **Kategorie**, **Nach Kategorie gruppiert** und **Name**. Gruppiert zeigt einklappbare Kategorie-Überschriften mit Anzahl; in diesem Modus erscheint oben der Knopf „Alle zuklappen / aufklappen". Die Start-Sortierung stellst du unter **Einstellungen > Standard-Sortierung** ein; eine Wahl im Tab gilt, bis die App geschlossen wird. Gruppierte Ansichten können mit allen Kategorien aufgeklappt oder zugeklappt starten.
 
 ### Genommene Artikel entfernen
 
@@ -182,6 +182,7 @@ Niedrig, mittel und hoch folgen den britischen „Ampel"-Werten, die auch Open F
 ### Wann er warnt
 
 - Wenn du ein Produkt auf die Liste setzt (von 0 mit dem Knopf **+**) und wenn du es im Geschäft abhakst oder scannst. Ein Fenster zeigt die Warnungen: **Trotzdem weiter** macht weiter, **Abbrechen** hält an.
+- **Warnen, wenn** legt fest, wo das passiert: beim Speichern eines neuen Produkts, beim Setzen auf die Liste und beim Einpacken (Tippen oder Scannen). Alle drei sind standardmäßig an.
 - Produkte mit einer Warnung zeigen ein kleines rotes Warnzeichen in den Tabs Liste und Produkte und in der Produktliste eines Geschäfts.
 - Die Produktseite hat einen Bereich **Gesundheit** mit dem, was bekannt ist: Nährwerte mit ihrer Einstufung, Allergene, Spuren und Zusatzstoffe. Was du prüfst, steht zuerst, in Rot.
 
@@ -213,7 +214,7 @@ Ist im Gesundheits-Check nichts eingeschaltet, sind die Bereiche Gesundheit auf 
 | Einkaufsliste | Durchgestrichene Artikel täglich entfernen, zu einer Zeit deiner Wahl (Zeile antippen) | An, 04:00 |
 | Einkaufsliste | Beim Verlassen eines Geschäfts entfernen | An |
 | Einkaufsliste | Geschäfte in der Nähe: die Entfernung für „Geschäfte im Umkreis von xx km" | 10 km |
-| Standard-Sortierung | Start-Sortierung der Tabs Liste, Produkte und Geschäfte | Kategorie, Kategorie, Entfernung |
+| Standard-Sortierung | Start-Sortierung der Tabs Liste, Produkte und Geschäfte; gruppierte Ansichten starten auf- oder zugeklappt | Kategorie, Gruppiert (aufgeklappt), Entfernung |
 | Geschäfts-Benachrichtigungen | Standort- und Benachrichtigungs-Berechtigungen, Ton und Wichtigkeit pro Geschäft | |
 | Geschäfts-Benachrichtigungen | Hinweis nur im Bereich anzeigen | An |
 | Katalog | Kategorien (Name + Symbol) und Einheiten | |
