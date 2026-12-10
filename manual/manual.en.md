@@ -199,6 +199,8 @@ To refresh one product now, tap the magnifier next to its barcode on the edit pa
 
 Names, photos and links of products created before Health watch existed count as changed by hand.
 
+When nothing is switched on in Health watch, the Health sections on the product and edit pages are hidden. The health data stays stored and keeps being refreshed, so it is all there again as soon as you switch something on.
+
 ## Settings
 
 | Section | Setting | Default |
