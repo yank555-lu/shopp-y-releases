@@ -71,7 +71,7 @@ Il pulsante di scansione (in basso a destra) legge un codice a barre con la foto
 
 ### Ordinare e raggruppare
 
-Il pulsante di ordinamento offre **Categoria**, **Raggruppato per categoria** e **Nome**. Raggruppato mostra intestazioni di categoria comprimibili con un conteggio; in questa modalità compare in alto il pulsante "Comprimi / espandi tutto". La scelta iniziale si imposta in **Impostazioni > Ordinamento predefinito**; una scelta fatta nella scheda vale finché l'app non viene chiusa.
+Il pulsante di ordinamento offre **Categoria**, **Raggruppato per categoria** e **Nome**. Raggruppato mostra intestazioni di categoria comprimibili con un conteggio; in questa modalità compare in alto il pulsante "Comprimi / espandi tutto". La scelta iniziale si imposta in **Impostazioni > Ordinamento predefinito**; una scelta fatta nella scheda vale finché l'app non viene chiusa. Le viste raggruppate possono partire con tutte le categorie aperte o chiuse.
 
 ### Rimuovere gli articoli presi
 
@@ -182,6 +182,7 @@ Basso, moderato e alto seguono i valori "semaforo" britannici, usati anche da Op
 ### Quando avvisa
 
 - Quando metti un prodotto nella lista (da 0 con il pulsante **+**), e quando lo spunti o lo scansioni in negozio. Una finestra elenca gli avvisi: **Continua comunque** prosegue, **Annulla** si ferma.
+- **Avvisa quando** sceglie dove succede: salvando un nuovo prodotto, mettendo un prodotto nella lista e prendendolo (tocco o scansione). Tutti e tre sono attivi di default.
 - I prodotti con un avviso mostrano un piccolo segnale rosso nelle schede Lista e Prodotti e nell'elenco dei prodotti di un negozio.
 - La pagina del prodotto ha una sezione **Salute** con ciò che si sa: nutrienti con il loro livello, allergeni, tracce e additivi. Ciò che controlli compare per primo, in rosso.
 
@@ -213,7 +214,7 @@ Quando nel controllo salute non è attivo nulla, le sezioni Salute nelle pagine 
 | Lista della spesa | Rimuovi gli articoli barrati ogni giorno, all'ora scelta (tocca la riga) | Attivo, 04:00 |
 | Lista della spesa | Rimuovi quando lascio un negozio | Attivo |
 | Lista della spesa | Negozi vicini: la distanza di "Negozi entro xx km" | 10 km |
-| Ordinamento predefinito | Ordinamento iniziale delle schede Lista, Prodotti e Negozi | Categoria, Categoria, Distanza |
+| Ordinamento predefinito | Ordinamento iniziale delle schede Lista, Prodotti e Negozi; le viste raggruppate partono aperte o chiuse | Categoria, Raggruppato (aperto), Distanza |
 | Avvisi dei negozi | Permessi di posizione e notifiche, suono e importanza per negozio | |
 | Avvisi dei negozi | Avviso solo nella zona | Attivo |
 | Catalogo | Categorie (nome + icona) e Unità | |
