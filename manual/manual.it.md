@@ -95,7 +95,7 @@ La scheda Prodotti è il tuo catalogo: tutto ciò che compri, nella lista o no.
 
 ### La pagina del prodotto
 
-Toccando un prodotto si apre la sua pagina in lettura: foto, un contatore "Nella lista della spesa", categoria, unità, codice a barre, i negozi che lo vendono, la cadenza dell'acquisto automatico con la prossima data e un pulsante **Apri link**. La matita apre la modifica.
+Toccando un prodotto si apre la sua pagina in lettura: foto, un contatore "Nella lista della spesa", categoria, unità, codice a barre, i negozi che lo vendono, la cadenza dell'acquisto automatico con la prossima data, la sezione **Salute** (vedi Controllo salute) e un pulsante **Apri link**. La matita apre la modifica.
 
 ### Aggiungere e modificare
 
@@ -111,8 +111,9 @@ Il pulsante **+** aggiunge un prodotto. Campi:
 | Link web | Per i prodotti comprati online |
 | Disponibile presso | Spunta ogni negozio che lo vende |
 | Acquisto automatico | Vedi sotto |
+| Salute | Zuccheri, sale, grassi, grassi saturi, bevanda, allergeni, tracce, additivi. Compilati dalla ricerca; da completare o correggere a mano (vedi Controllo salute) |
 
-La ricerca riempie subito i campi vuoti. Se nome, foto o link contengono già qualcosa, una finestra chiede cosa sovrascrivere (tutto spuntato di default). Annulla mantiene i tuoi valori; il codice a barre viene sempre mantenuto.
+La ricerca riempie subito i campi vuoti. Quando un campo contiene già qualcos'altro, una finestra elenca ogni modifica con il valore vecchio e quello nuovo. I campi modificati a mano partono non spuntati, gli altri spuntati. Annulla mantiene i tuoi valori; il codice a barre viene sempre mantenuto.
 
 Le foto vengono ridotte a massimo 1024 pixel e salvate in JPEG, così occupano poco spazio. Niente viene salvato finché non tocchi la spunta. Il cestino elimina il prodotto e torna all'elenco.
 
@@ -164,6 +165,40 @@ Quando entri nella zona di un negozio che vende qualcosa della tua lista, Shopp-
 
 Gli avvisi sono precisi quanto la posizione del telefono: dai a un negozio una zona di almeno 100-150 m.
 
+## Controllo salute
+
+Il controllo salute ti avvisa quando un prodotto contiene qualcosa che vuoi evitare: troppo zucchero o sale, un allergene o un additivo. È pensato per chi ha il diabete, allergie o altre esigenze alimentari. Tutto è spento finché non lo attivi in **Impostazioni > Controllo salute**.
+
+### Cosa può controllare
+
+| Cosa | Opzioni |
+| --- | --- |
+| Zuccheri, sale, grassi, grassi saturi | Attivane uno, poi scegli **Avvisa se**: Ne contiene, Moderato o alto, Alto (predefinito), o Più di un numero di grammi per 100 g |
+| Allergeni | Spunta uno qualsiasi dei 14 allergeni che le etichette nell'UE devono indicare. **Avvisa anche per le tracce** (attivo di default) avvisa anche quando un allergene spuntato compare solo in "può contenere tracce di" |
+| Additivi | Spunta quelli comuni (coloranti, conservanti, edulcoranti ...) o scrivi altri numeri E, come E330. E150 copre da E150a a E150d |
+
+Basso, moderato e alto seguono i valori "semaforo" britannici, usati anche da Open Food Facts. Per lo zucchero: basso fino a 5 g, alto oltre 22,5 g per 100 g. Le bevande usano la metà di questi limiti, per 100 ml.
+
+### Quando avvisa
+
+- Quando metti un prodotto nella lista (da 0 con il pulsante **+**), e quando lo spunti o lo scansioni in negozio. Una finestra elenca gli avvisi: **Continua comunque** prosegue, **Annulla** si ferma.
+- I prodotti con un avviso mostrano un piccolo segnale rosso nelle schede Lista e Prodotti e nell'elenco dei prodotti di un negozio.
+- La pagina del prodotto ha una sezione **Salute** con ciò che si sa: nutrienti con il loro livello, allergeni, tracce e additivi. Ciò che controlli compare per primo, in rosso.
+
+### Da dove vengono i dati
+
+I dati sulla salute vengono da Open Food Facts quando cerchi un codice a barre. Li inseriscono dei volontari, quindi possono mancare o essere sbagliati. "Non noto" vuol dire che nessuno li ha inseriti, non che il prodotto è sicuro. Shopp-y non è un consiglio medico: controlla sempre l'etichetta.
+
+Se Open Food Facts non conosce un prodotto, apri **Salute** in fondo alla sua pagina di modifica e inserisci tu i valori o gli allergeni.
+
+### Tenere i dati aggiornati
+
+**Aggiorna i dati dei prodotti** (ogni settimana di default, ogni giorno, o spento) aggiorna da Open Food Facts i prodotti che hanno un codice a barre, solo in Wi-Fi. Vengono aggiornati nome, foto, link e dati sulla salute, ma mai un campo che hai modificato a mano.
+
+Per aggiornare subito un prodotto, tocca la lente accanto al suo codice a barre nella pagina di modifica. Ogni modifica è elencata con il valore vecchio e quello nuovo; i campi modificati a mano partono non spuntati.
+
+Nomi, foto e link dei prodotti creati prima del controllo salute contano come modificati a mano.
+
 ## Impostazioni
 
 | Sezione | Impostazione | Predefinito |
@@ -182,6 +217,7 @@ Gli avvisi sono precisi quanto la posizione del telefono: dai a un negozio una z
 | Catalogo | Categorie (nome + icona) e Unità | |
 | Backup | Destinazioni, orari, ripristino (vedi Backup) | |
 | Aggiornamenti | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
+| Controllo salute | Per cosa ricevere avvisi, e ogni quanto aggiornare i dati dei prodotti (vedi Controllo salute) | Tutto spento, aggiornamento settimanale |
 | Informazioni | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
 
 Tutte le impostazioni finiscono nel backup, tranne le destinazioni di backup stesse.
