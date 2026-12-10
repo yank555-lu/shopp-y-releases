@@ -10,11 +10,11 @@ Altre lingue: [English](manual.en.md) · [Deutsch](manual.de.md) · [Français](
 
 Shopp-y non è sul Play Store. Installa l'APK dell'ultima versione dalla [pagina delle versioni](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android chiede una volta di permettere l'installazione di app da quella fonte.
 
-Poi l'app si aggiorna da sola. Cerca una nuova versione quando la apri (al massimo ogni 3 ore) e una volta al giorno. Per ogni nuova versione compare una notifica una sola volta; toccandola si apre **Impostazioni > Aggiornamenti**, dove la scarichi e la installi. Lì puoi anche controllare a mano o disattivare la ricerca.
+Poi l'app si aggiorna da sola. Cerca una nuova versione quando la apri (al massimo ogni 3 ore) e una volta al giorno. Per ogni nuova versione compare una notifica una sola volta; toccandola si apre **Impostazioni > Aggiornamenti e info**, dove la scarichi e la installi. Lì puoi anche controllare a mano o disattivare la ricerca.
 
 ### Primo avvio
 
-Una breve visita guidata (7 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, avvisi e backup. Puoi rivederla quando vuoi da **Impostazioni > Informazioni > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Informazioni > Manuale d'uso**.
+Una breve visita guidata (7 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, avvisi e backup. Puoi rivederla quando vuoi da **Impostazioni > Aggiornamenti e info > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Aggiornamenti e info > Manuale d'uso**.
 
 ### Le quattro schede
 
@@ -71,7 +71,7 @@ Il pulsante di scansione (in basso a destra) legge un codice a barre con la foto
 
 ### Ordinare e raggruppare
 
-Il pulsante di ordinamento offre **Categoria**, **Raggruppato per categoria** e **Nome**. Raggruppato mostra intestazioni di categoria comprimibili con un conteggio; in questa modalità compare in alto il pulsante "Comprimi / espandi tutto". La scelta iniziale si imposta in **Impostazioni > Ordinamento predefinito**; una scelta fatta nella scheda vale finché l'app non viene chiusa. Le viste raggruppate possono partire con tutte le categorie aperte o chiuse.
+Il pulsante di ordinamento offre **Categoria**, **Raggruppato per categoria** e **Nome**. Raggruppato mostra intestazioni di categoria comprimibili con un conteggio; in questa modalità compare in alto il pulsante "Comprimi / espandi tutto". La scelta iniziale si imposta in **Impostazioni > Visualizzazione > Ordinamento predefinito**; una scelta fatta nella scheda vale finché l'app non viene chiusa. Le viste raggruppate possono partire con tutte le categorie aperte o chiuse.
 
 ### Rimuovere gli articoli presi
 
@@ -157,8 +157,8 @@ Toccando un negozio si apre la sua pagina: foto, indirizzo, distanza, una mappa 
 
 Quando entri nella zona di un negozio che vende qualcosa della tua lista, Shopp-y mostra "x articoli da comprare". Toccando l'avviso si apre la lista su quel negozio.
 
-- Gli avvisi richiedono la posizione **sempre** e le notifiche permesse. **Impostazioni > Avvisi dei negozi** mostra entrambe e porta alla schermata giusta di Android.
-- Ogni negozio ha il suo canale di notifica, così puoi impostarne suono e importanza in Android (**Impostazioni > Avvisi dei negozi > Suono e importanza per negozio**).
+- Gli avvisi richiedono la posizione **sempre** e le notifiche permesse. **Impostazioni > Spesa** mostra entrambe e porta alla schermata giusta di Android.
+- Ogni negozio ha il suo canale di notifica, così puoi impostarne suono e importanza in Android (**Impostazioni > Spesa > Avvisi dei negozi > Suono e importanza per negozio**).
 - Un negozio con le **Notifiche** disattivate non avvisa mai.
 - **Avviso solo nella zona** (attivo di default) toglie l'avviso quando esci, o quando lì non c'è più niente da comprare. Disattivato: l'avviso resta finché non lo scorri via.
 - **Rimuovi quando lascio un negozio** toglie gli articoli presi di quel negozio quando esci.
@@ -206,24 +206,26 @@ Quando nel controllo salute non è attivo nulla, le sezioni Salute nelle pagine 
 
 ## Impostazioni
 
-| Sezione | Impostazione | Predefinito |
+La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e apre la sua pagina:
+
+| Pagina | Impostazione | Predefinito |
 | --- | --- | --- |
-| Tema | Chiaro, scuro, nero o segui il sistema | Segui il sistema |
-| Tema | Quando il sistema è scuro, usa: scuro o nero (solo con segui il sistema) | Scuro |
-| Tema | Orientamento: rotazione automatica, verticale, orizzontale 90°, orizzontale 270° | Rotazione automatica |
-| Tema | Colori dallo sfondo (Android 12+) | Disattivato |
-| Lingua | Inglese, francese, tedesco, lussemburghese, italiano o segui il sistema (Android 13+) | Segui il sistema |
-| Lista della spesa | Rimuovi gli articoli barrati ogni giorno, all'ora scelta (tocca la riga) | Attivo, 04:00 |
-| Lista della spesa | Rimuovi quando lascio un negozio | Attivo |
-| Lista della spesa | Negozi vicini: la distanza di "Negozi entro xx km" | 10 km |
-| Ordinamento predefinito | Ordinamento iniziale delle schede Lista, Prodotti e Negozi; le viste raggruppate partono aperte o chiuse | Categoria, Raggruppato (aperto), Distanza |
-| Avvisi dei negozi | Permessi di posizione e notifiche, suono e importanza per negozio | |
-| Avvisi dei negozi | Avviso solo nella zona | Attivo |
-| Catalogo | Categorie (nome + icona) e Unità | |
-| Backup | Destinazioni, orari, ripristino (vedi Backup) | |
-| Aggiornamenti | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
+| Visualizzazione | Chiaro, scuro, nero o segui il sistema | Segui il sistema |
+| Visualizzazione | Quando il sistema è scuro, usa: scuro o nero (solo con segui il sistema) | Scuro |
+| Visualizzazione | Orientamento: rotazione automatica, verticale, orizzontale 90°, orizzontale 270° | Rotazione automatica |
+| Visualizzazione | Colori dallo sfondo (Android 12+) | Disattivato |
+| Visualizzazione | Inglese, francese, tedesco, lussemburghese, italiano o segui il sistema (Android 13+) | Segui il sistema |
+| Visualizzazione | Ordinamento iniziale delle schede Lista, Prodotti e Negozi; le viste raggruppate partono aperte o chiuse | Categoria, Raggruppato (aperto), Distanza |
 | Controllo salute | Per cosa ricevere avvisi, e ogni quanto aggiornare i dati dei prodotti (vedi Controllo salute) | Tutto spento, aggiornamento settimanale |
-| Informazioni | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
+| Catalogo | Categorie (nome + icona) e Unità | |
+| Spesa | Rimuovi gli articoli barrati ogni giorno, all'ora scelta (tocca la riga) | Attivo, 04:00 |
+| Spesa | Rimuovi quando lascio un negozio | Attivo |
+| Spesa | Negozi vicini: la distanza di "Negozi entro xx km" | 10 km |
+| Spesa | Permessi di posizione e notifiche, suono e importanza per negozio | |
+| Spesa | Avviso solo nella zona | Attivo |
+| Backup | Destinazioni, orari, ripristino (vedi Backup) | |
+| Aggiornamenti e info | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
+| Aggiornamenti e info | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
 
 Tutte le impostazioni finiscono nel backup, tranne le destinazioni di backup stesse.
 
