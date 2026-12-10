@@ -199,6 +199,8 @@ Pour actualiser un produit tout de suite, touchez la loupe à côté de son code
 
 Les noms, photos et liens des produits créés avant la veille santé comptent comme modifiés à la main.
 
+Quand rien n'est activé dans la veille santé, les sections Santé des pages produit et de modification sont masquées. Les données santé restent enregistrées et continuent d'être actualisées : tout réapparaît dès que vous activez quelque chose.
+
 ## Paramètres
 
 | Section | Réglage | Par défaut |
