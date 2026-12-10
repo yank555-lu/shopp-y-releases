@@ -196,7 +196,7 @@ If Open Food Facts doesn't know a product, open **Health** at the bottom of its 
 
 **Refresh product data** (every week by default, every day, or off) updates products that have a barcode from Open Food Facts, on Wi-Fi only. It updates the name, photo, link and health data, but never a field you changed by hand. **Refresh now** does it right away, on any connection, and shows how far along it is.
 
-Pick the **Day** (for weekly) and the **Time** it runs, Sunday at 02:00 by default. If the phone isn't on Wi-Fi then, it runs as soon as it is. The date and time of the last refresh are shown underneath.
+Pick the **Day** (for weekly) and the **Time** it runs, Sunday at 02:00 by default. If the phone isn't on Wi-Fi then, it runs as soon as it is. The date and time of the last refresh are shown underneath. With **Sync** set to "Also on mobile data", it doesn't wait for Wi-Fi (charges may apply).
 
 To refresh one product now, tap the magnifier next to its barcode on the edit page. Each change is listed with its old and new value; fields you changed by hand start unticked.
 
