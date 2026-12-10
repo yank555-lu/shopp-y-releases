@@ -71,7 +71,7 @@ Le bouton de scan (en bas à droite) lit un code-barres avec l'appareil photo. I
 
 ### Trier et regrouper
 
-Le bouton de tri propose **Catégorie**, **Groupé par catégorie** et **Nom**. Groupé affiche des en-têtes de catégorie repliables avec un nombre ; dans ce mode, le bouton « Tout replier / déplier » apparaît en haut. Le choix de départ se règle dans **Paramètres > Tri par défaut** ; un choix fait dans l'onglet vaut jusqu'à la fermeture de l'application.
+Le bouton de tri propose **Catégorie**, **Groupé par catégorie** et **Nom**. Groupé affiche des en-têtes de catégorie repliables avec un nombre ; dans ce mode, le bouton « Tout replier / déplier » apparaît en haut. Le choix de départ se règle dans **Paramètres > Tri par défaut** ; un choix fait dans l'onglet vaut jusqu'à la fermeture de l'application. Les vues groupées peuvent démarrer avec toutes les catégories ouvertes ou repliées.
 
 ### Effacer les articles pris
 
@@ -182,6 +182,7 @@ Faible, modéré et élevé suivent les valeurs « feu tricolore » britanniques
 ### Quand elle avertit
 
 - Quand vous mettez un produit sur la liste (depuis 0 avec le bouton **+**), et quand vous le cochez ou le scannez au magasin. Une fenêtre liste les avertissements : **Continuer quand même** poursuit, **Annuler** arrête.
+- **Avertir quand** choisit où cela se produit : en enregistrant un nouveau produit, en mettant un produit sur la liste, et en le prenant (toucher ou scanner). Les trois sont activés par défaut.
 - Les produits avec un avertissement portent un petit signe rouge dans les onglets Liste et Produits et dans la liste des produits d'un magasin.
 - La page du produit a une section **Santé** avec ce qui est connu : nutriments avec leur niveau, allergènes, traces et additifs. Ce que vous surveillez apparaît en premier, en rouge.
 
@@ -213,7 +214,7 @@ Quand rien n'est activé dans la veille santé, les sections Santé des pages pr
 | Liste de courses | Effacer les articles barrés chaque jour, à l'heure choisie (touchez la ligne) | Actif, 04:00 |
 | Liste de courses | Effacer en quittant un magasin | Actif |
 | Liste de courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
-| Tri par défaut | Tri de départ des onglets Liste, Produits et Magasins | Catégorie, Catégorie, Distance |
+| Tri par défaut | Tri de départ des onglets Liste, Produits et Magasins ; les vues groupées démarrent ouvertes ou repliées | Catégorie, Groupé (ouvert), Distance |
 | Alertes de magasin | Autorisations de localisation et de notification, son et importance par magasin | |
 | Alertes de magasin | Alerte seulement dans la zone | Actif |
 | Catalogue | Catégories (nom + icône) et Unités | |
