@@ -71,7 +71,7 @@ De Scan-Knäppchen (ënnen riets) liest e Barcode mat der Kamera. E sicht an der
 
 ### Sortéieren a gruppéieren
 
-De Sortéier-Knäppchen bitt **Kategorie**, **No Kategorie gruppéiert** an **Numm** un. Gruppéiert weist Kategorie-Iwwerschrëften, déi een zouklappe kann, mat der Zuel dobäi; an deem Modus kënnt uewen de Knäppchen „All zouklappen / opklappen". Mat wat all Tab ufänkt, stells de ënner **Astellungen > Standard-Sortéierung** an; wat's de am Tab wiels, gëllt, bis d'App zougemaach gëtt.
+De Sortéier-Knäppchen bitt **Kategorie**, **No Kategorie gruppéiert** an **Numm** un. Gruppéiert weist Kategorie-Iwwerschrëften, déi een zouklappe kann, mat der Zuel dobäi; an deem Modus kënnt uewen de Knäppchen „All zouklappen / opklappen". Mat wat all Tab ufänkt, stells de ënner **Astellungen > Standard-Sortéierung** an; wat's de am Tab wiels, gëllt, bis d'App zougemaach gëtt. Gruppéiert Usiichten kënne mat allen Kategorien opgeklappt oder zougeklappt ufänken.
 
 ### Geholl Saachen läschen
 
@@ -111,7 +111,7 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Weblink | Fir Artikelen, déi's de online kéefs |
 | Ze kréien bei | All Buttek uhaken, wou et e gëtt |
 | Automatesch kaafen | Kuck hei ënnendrënner |
-| Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrénks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheet) |
+| Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheet) |
 
 D'Nokucke fëllt eidel Felder direkt aus. Wann an engem Feld schonn eppes anescht steet, weist eng Fënster all Ännerung mam alen an dem neie Wäert. Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer.
 
@@ -177,11 +177,12 @@ Shopp-y kann dech warnen, wann en Artikel eppes dran huet, wat's de vermeide wë
 | Allergenen | Haak der vun de 14 Allergenen un, déi an der EU op der Etikett stoe mussen. **Och bei Spuere warnen** (standardméisseg un) warnt och, wann en ugehaakten Allergen just ënner „Kann Spuere enthalen vun" steet |
 | Zousazstoffer | Haak déi heefegst un (Faarfstoffer, Konservéierungsstoffer, Séissstoffer ...) oder tipp aner E-Nummeren an, wéi E330. E150 deckt E150a bis E150d of |
 
-Niddreg, mëttel an héich ginn no de britesche „Verkéiersluucht"-Wäerter, déi Open Food Facts och benotzt. Fir Zocker: niddreg bis 5 g, héich iwwer 22,5 g pro 100 g. Fir Gedrénks gëllt d'Halschent, pro 100 ml.
+Niddreg, mëttel an héich ginn no de britesche „Verkéiersluucht"-Wäerter, déi Open Food Facts och benotzt. Fir Zocker: niddreg bis 5 g, héich iwwer 22,5 g pro 100 g. Fir Gedrënks gëllt d'Halschent, pro 100 ml.
 
 ### Wéini gewarnt gëtt
 
 - Wann's de en Artikel op d'Lëscht setz (vun 0 aus mam Knäppchen **+**), a wann's de en am Buttek ofhaaks oder scanns. Eng Fënster weist d'Warnungen: **Trotzdeem weider** mécht weider, **Ofbriechen** hält op.
+- **Warnen, wann** leet fest, wou dat geschitt: beim Späichere vun engem neien Artikel, beim Setzen op d'Lëscht an beim Apaken (tippen oder scannen). All dräi sinn standardméisseg un.
 - Artikele mat enger Warnung weisen e klengt rout Warnzeechen an den Tabs Lëscht an Artikelen an an der Artikellëscht vun engem Buttek.
 - D'Säit vum Artikel huet en Deel **Gesondheet** mat deem, wat bekannt ass: Nährwäerter mat hirer Astufung, Allergenen, Spueren an Zousazstoffer. Wat's de kucks, steet als éischt, a rout.
 
@@ -213,7 +214,7 @@ Wann ënner Gesondheet näischt ugeschalt ass, sinn d'Deeler Gesondheet op der S
 | Akaafslëscht | Duerchgestrachen Saachen all Dag löschen, zu enger Zäit, déi's de wiels (op d'Zeil tippen) | Un, 04:00 |
 | Akaafslëscht | Löschen, beim verloosen vum Buttek | Un |
 | Akaafslëscht | Butteker an der Géigend: d'Distanz fir „Butteker am Ëmkrees vun xx km" | 10 km |
-| Standard-Sortéierung | Mat wéi enger Sortéierung d'Tabs Lëscht, Artikelen a Butteker ufänken | Kategorie, Kategorie, Distanz |
+| Standard-Sortéierung | Mat wéi enger Sortéierung d'Tabs Lëscht, Artikelen a Butteker ufänken; gruppéiert Usiichten fänken opgeklappt oder zougeklappt un | Kategorie, Gruppéiert (opgeklappt), Distanz |
 | Butteks-Benoriichtegungen | Standuert- a Benoriichtegungs-Rechter, Toun a Wichtegkeet pro Buttek | |
 | Butteks-Benoriichtegungen | Benoriichtegung just am Beräich weisen | Un |
 | Katalog | Kategorien (Numm + Symbol) an Eenheeten | |
