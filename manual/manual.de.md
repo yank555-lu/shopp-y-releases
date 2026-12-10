@@ -95,7 +95,7 @@ Der Tab Produkte ist dein Katalog: alles, was du je kaufst, ob es auf der Liste 
 
 ### Die Produktseite
 
-Ein Tipp auf ein Produkt öffnet seine Seite zum Lesen: Foto, ein Zähler „Auf der Einkaufsliste", Kategorie, Einheit, Barcode, die Geschäfte, in denen es das gibt, der automatische Kaufplan mit dem nächsten Datum und ein Knopf **Link öffnen**. Der Stift öffnet die Bearbeitung.
+Ein Tipp auf ein Produkt öffnet seine Seite zum Lesen: Foto, ein Zähler „Auf der Einkaufsliste", Kategorie, Einheit, Barcode, die Geschäfte, in denen es das gibt, der automatische Kaufplan mit dem nächsten Datum, der Bereich **Gesundheit** (siehe Gesundheits-Check) und ein Knopf **Link öffnen**. Der Stift öffnet die Bearbeitung.
 
 ### Anlegen und bearbeiten
 
@@ -111,8 +111,9 @@ Mit **+** legst du ein Produkt an. Felder:
 | Weblink | Für Produkte, die du online kaufst |
 | Erhältlich bei | Jedes Geschäft anhaken, das es führt |
 | Automatisch kaufen | Siehe unten |
+| Gesundheit | Zucker, Salz, Fett, gesättigte Fettsäuren, Getränk, Allergene, Spuren, Zusatzstoffe. Vom Nachschlagen ausgefüllt; von Hand ergänzen oder korrigieren (siehe Gesundheits-Check) |
 
-Das Nachschlagen füllt leere Felder sofort. Stehen in Name, Foto oder Link schon Werte, fragt ein Fenster, was überschrieben werden soll (alles standardmäßig angehakt). Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten.
+Das Nachschlagen füllt leere Felder sofort. Steht in einem Feld schon etwas anderes, listet ein Fenster jede Änderung mit altem und neuem Wert auf. Von Hand geänderte Felder sind zunächst nicht angehakt, die anderen schon. Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten.
 
 Fotos werden auf höchstens 1024 Pixel verkleinert und als JPEG gespeichert, damit sie wenig Platz brauchen. Gespeichert wird erst mit dem Häkchen. Der Mülleimer löscht das Produkt und bringt dich zur Liste zurück.
 
@@ -164,6 +165,40 @@ Betrittst du den Bereich eines Geschäfts, das etwas von deiner Liste führt, ze
 
 Benachrichtigungen sind nur so genau wie der Standort des Handys: Gib einem Geschäft einen Bereich von mindestens 100 bis 150 m.
 
+## Gesundheits-Check
+
+Der Gesundheits-Check warnt dich, wenn ein Produkt etwas enthält, das du meiden willst: zu viel Zucker oder Salz, ein Allergen oder einen Zusatzstoff. Er ist für Menschen mit Diabetes, Allergien oder anderen Ernährungsbedürfnissen gedacht. Alles ist aus, bis du es unter **Einstellungen > Gesundheits-Check** einschaltest.
+
+### Was er prüfen kann
+
+| Was | Möglichkeiten |
+| --- | --- |
+| Zucker, Salz, Fett, gesättigte Fettsäuren | Einschalten, dann **Warnen, wenn** wählen: Enthält etwas, Mittel oder hoch, Hoch (Standard) oder Mehr als eine Anzahl Gramm pro 100 g |
+| Allergene | Hake beliebige der 14 Allergene an, die auf Etiketten in der EU stehen müssen. **Auch bei Spuren warnen** (standardmäßig an) warnt auch, wenn ein angehaktes Allergen nur unter „Kann Spuren enthalten von" steht |
+| Zusatzstoffe | Hake häufige an (Farbstoffe, Konservierungsstoffe, Süßstoffe ...) oder tippe weitere E-Nummern ein, wie E330. E150 deckt E150a bis E150d ab |
+
+Niedrig, mittel und hoch folgen den britischen „Ampel"-Werten, die auch Open Food Facts nutzt. Für Zucker: niedrig bis 5 g, hoch über 22,5 g pro 100 g. Für Getränke gilt die Hälfte, pro 100 ml.
+
+### Wann er warnt
+
+- Wenn du ein Produkt auf die Liste setzt (von 0 mit dem Knopf **+**) und wenn du es im Geschäft abhakst oder scannst. Ein Fenster zeigt die Warnungen: **Trotzdem weiter** macht weiter, **Abbrechen** hält an.
+- Produkte mit einer Warnung zeigen ein kleines rotes Warnzeichen in den Tabs Liste und Produkte und in der Produktliste eines Geschäfts.
+- Die Produktseite hat einen Bereich **Gesundheit** mit dem, was bekannt ist: Nährwerte mit ihrer Einstufung, Allergene, Spuren und Zusatzstoffe. Was du prüfst, steht zuerst, in Rot.
+
+### Woher die Daten kommen
+
+Die Gesundheitsdaten kommen von Open Food Facts, wenn du einen Barcode nachschlägst. Freiwillige tragen sie ein, sie können also fehlen oder falsch sein. „Unbekannt" heißt, dass niemand sie eingetragen hat, nicht dass das Produkt unbedenklich ist. Shopp-y ist keine medizinische Beratung: prüf immer das Etikett.
+
+Kennt Open Food Facts ein Produkt nicht, öffne **Gesundheit** unten auf seiner Bearbeiten-Seite und trag die Werte oder Allergene selbst ein.
+
+### Auf dem neuesten Stand bleiben
+
+**Produktdaten aktualisieren** (standardmäßig wöchentlich, täglich oder aus) aktualisiert Produkte mit Barcode über Open Food Facts, nur im WLAN. Name, Foto, Link und Gesundheitsdaten werden aktualisiert, aber nie ein Feld, das du von Hand geändert hast.
+
+Um ein Produkt sofort zu aktualisieren, tippe auf der Bearbeiten-Seite auf die Lupe neben seinem Barcode. Jede Änderung wird mit altem und neuem Wert aufgelistet; von Hand geänderte Felder sind zunächst nicht angehakt.
+
+Namen, Fotos und Links von Produkten, die vor dem Gesundheits-Check angelegt wurden, gelten als von Hand geändert.
+
 ## Einstellungen
 
 | Bereich | Einstellung | Standard |
@@ -182,6 +217,7 @@ Benachrichtigungen sind nur so genau wie der Standort des Handys: Gib einem Gesc
 | Katalog | Kategorien (Name + Symbol) und Einheiten | |
 | Sicherungen | Speicherorte, Zeitplan, Wiederherstellen (siehe Sicherungen) | |
 | Updates | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
+| Gesundheits-Check | Wovor gewarnt werden soll, und wie oft Produktdaten aktualisiert werden (siehe Gesundheits-Check) | Alles aus, wöchentlich aktualisieren |
 | Über | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
 
 Alle Einstellungen werden mitgesichert, außer den Speicherorten der Sicherungen selbst.
