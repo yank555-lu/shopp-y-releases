@@ -251,7 +251,9 @@ Aggiungine quante vuoi in **Impostazioni > Backup > Aggiungi destinazione**; ogn
 - **Backup giornaliero** all'ora scelta (predefinito 03:00).
 - **Backup dopo le modifiche**: qualche minuto dopo un cambiamento (attivo di default).
 - **Esegui backup ora** quando vuoi.
-- **Backup da conservare** (predefinito 10): i più vecchi vengono eliminati in ogni destinazione.
+- **Backup giornalieri da conservare** (predefinito 10) e **Backup dopo le modifiche da conservare** (predefinito 5): ogni tipo è contato a parte, quindi una giornata con molte modifiche non cancella mai i backup giornalieri. I più vecchi vengono eliminati in ogni destinazione. "Esegui backup ora" conta come backup giornaliero.
+
+Nell'elenco di ripristino, i backup fatti dopo una modifica sono segnati "(dopo una modifica)".
 
 Ogni destinazione mostra quando l'ultimo backup è riuscito, o perché è fallito.
 
