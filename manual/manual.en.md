@@ -95,7 +95,7 @@ The Products tab is your catalog: everything you ever buy, whether it is on the 
 
 ### The product page
 
-Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, barcode, the shops that sell it, the auto-buy schedule with the next date, and an **Open link** button. The pencil opens the edit page.
+Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, barcode, the shops that sell it, the auto-buy schedule with the next date, the **Health** section (see Health watch), and an **Open link** button. The pencil opens the edit page.
 
 ### Adding and editing
 
@@ -111,8 +111,9 @@ The **+** button adds a product. Fields:
 | Web link | For products bought online |
 | Available at | Tick every shop that sells it |
 | Auto-buy | See below |
+| Health | Sugars, salt, fat, saturated fat, drink, allergens, traces, additives. Filled in by the lookup; fill in or correct by hand (see Health watch) |
 
-A barcode lookup fills empty fields straight away. If name, photo or link already hold something, a popup asks which to overwrite (all checked by default). Cancel keeps your values; the barcode itself is always kept.
+A barcode lookup fills empty fields straight away. When a field already holds something different, a popup lists each change with its old and new value. Fields you changed by hand start unticked, the others ticked. Cancel keeps your values; the barcode itself is always kept.
 
 Photos are scaled to at most 1024 px and saved as JPEG, so they take little space. Nothing is saved until you tap the checkmark. The bin icon deletes the product and returns to the list.
 
@@ -164,6 +165,40 @@ When you enter a shop's zone and that shop sells something on your list, Shopp-y
 
 Alerts are only as precise as the phone's location: give a shop a zone of at least 100 to 150 m.
 
+## Health watch
+
+Health watch warns you when a product has something you want to avoid: too much sugar or salt, an allergen or an additive. It is meant for people with diabetes, allergies or other dietary needs. Everything is off until you switch it on in **Settings > Health watch**.
+
+### What it can watch
+
+| What | Options |
+| --- | --- |
+| Sugars, salt, fat, saturated fat | Switch one on, then pick **Warn if**: Contains any, Moderate or high, High (the default), or More than a number of grams per 100 g |
+| Allergens | Tick any of the 14 allergens that EU labels must show. **Also warn about traces** (on by default) also warns when a ticked allergen is only listed as "may contain traces of" |
+| Additives | Tick common ones (colourings, preservatives, sweeteners ...) or type other E numbers, like E330. E150 covers E150a to E150d |
+
+Low, moderate and high follow the UK "traffic light" values, which Open Food Facts uses too. For sugar: low up to 5 g, high above 22.5 g per 100 g. Drinks use half these limits, per 100 ml.
+
+### When it warns
+
+- When you put a product on the list (from 0 with the **+** button), and when you tick it off or scan it in the shop. A popup lists the warnings: **Continue anyway** goes ahead, **Cancel** stops.
+- Products with a warning show a small red warning sign in the List and Products tabs and on a shop's product list.
+- The product page has a **Health** section with what is known: nutrients with their rating, allergens, traces and additives. What you watch is shown first, in red.
+
+### Where the data comes from
+
+Health data comes from Open Food Facts when you look up a barcode. Volunteers fill it in, so it can be missing or wrong. "Not known" means nobody filled it in, not that the product is safe. Shopp-y is no medical advice: always check the label.
+
+If Open Food Facts doesn't know a product, open **Health** at the bottom of its edit page and fill in the values or allergens yourself.
+
+### Keeping it up to date
+
+**Refresh product data** (every week by default, every day, or off) updates products that have a barcode from Open Food Facts, on Wi-Fi only. It updates the name, photo, link and health data, but never a field you changed by hand.
+
+To refresh one product now, tap the magnifier next to its barcode on the edit page. Each change is listed with its old and new value; fields you changed by hand start unticked.
+
+Names, photos and links of products created before Health watch existed count as changed by hand.
+
 ## Settings
 
 | Section | Setting | Default |
@@ -182,6 +217,7 @@ Alerts are only as precise as the phone's location: give a shop a zone of at lea
 | Catalog | Categories (name + icon) and Units | |
 | Backups | Destinations, schedule, restore (see Backups) | |
 | Updates | Check for updates daily, Check now, Install | On |
+| Health watch | What to be warned about, and how often product data is refreshed (see Health watch) | All off, refresh weekly |
 | About | Show the guided tour, User manual, About Shopp-y | |
 
 All settings are saved in backups, except the backup destinations themselves.
