@@ -196,6 +196,8 @@ Wann Open Food Facts en Artikel net kennt, maach **Gesondheet** ënnen op senger
 
 **Artikeldonnéeën aktualiséieren** (standardméisseg all Woch, all Dag, oder aus) aktualiséiert Artikele mat Barcode iwwer Open Food Facts, just am WLAN. Den Numm, d'Foto, de Link an d'Gesondheetsdonnéeë ginn aktualiséiert, mee ni e Feld, dat's de mat der Hand geännert hues. **Elo aktualiséieren** mécht dat direkt, iwwer all Verbindung, a weist, wéi wäit et ass.
 
+Wiel den **Dag** (bei all Woch) an d'**Auerzäit**, standardméisseg Sonndes um 02:00. Wann den Handy dann net am WLAN ass, leeft et, soubal en et ass. Drënner stinn Datum an Auerzäit vun der leschter Aktualiséierung.
+
 Fir en Artikel direkt ze aktualiséieren, tipp op der Säit fir z'änneren op d'Lupp nieft sengem Barcode. All Ännerung gëtt mam alen an dem neie Wäert opgelëscht; Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt.
 
 Nimm, Fotoen a Linke vun Artikelen, déi virun dëser Funktioun ugeluecht goufen, zielen als mat der Hand geännert.
