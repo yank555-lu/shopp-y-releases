@@ -95,7 +95,7 @@ L'onglet Produits est votre catalogue : tout ce que vous achetez, sur la liste o
 
 ### La page d'un produit
 
-Toucher un produit ouvre sa page en lecture : photo, un compteur « Sur la liste de courses », catégorie, unité, code-barres, les magasins qui le vendent, le rythme d'achat automatique avec la prochaine date, et un bouton **Ouvrir le lien**. Le crayon ouvre la modification.
+Toucher un produit ouvre sa page en lecture : photo, un compteur « Sur la liste de courses », catégorie, unité, code-barres, les magasins qui le vendent, le rythme d'achat automatique avec la prochaine date, la section **Santé** (voir Veille santé), et un bouton **Ouvrir le lien**. Le crayon ouvre la modification.
 
 ### Ajouter et modifier
 
@@ -111,8 +111,9 @@ Le bouton **+** ajoute un produit. Champs :
 | Lien web | Pour les produits achetés en ligne |
 | Disponible chez | Cochez chaque magasin qui le vend |
 | Achat automatique | Voir ci-dessous |
+| Santé | Sucres, sel, matières grasses, acides gras saturés, boisson, allergènes, traces, additifs. Remplis par la recherche ; à compléter ou corriger à la main (voir Veille santé) |
 
-La recherche remplit tout de suite les champs vides. Si le nom, la photo ou le lien contiennent déjà quelque chose, une fenêtre demande lesquels remplacer (tous cochés par défaut). Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé.
+La recherche remplit tout de suite les champs vides. Quand un champ contient déjà autre chose, une fenêtre liste chaque changement avec l'ancienne et la nouvelle valeur. Les champs modifiés à la main sont décochés au départ, les autres cochés. Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé.
 
 Les photos sont réduites à 1024 pixels maximum et enregistrées en JPEG, pour prendre peu de place. Rien n'est enregistré avant de toucher la coche. La corbeille supprime le produit et vous ramène à la liste.
 
@@ -164,6 +165,40 @@ Quand vous entrez dans la zone d'un magasin qui vend quelque chose de votre list
 
 Les alertes ne sont pas plus précises que la position du téléphone : donnez à un magasin une zone d'au moins 100 à 150 m.
 
+## Veille santé
+
+La veille santé vous avertit quand un produit contient quelque chose que vous voulez éviter : trop de sucre ou de sel, un allergène ou un additif. Elle s'adresse aux personnes diabétiques, allergiques ou suivant un régime. Tout est désactivé tant que vous ne l'activez pas dans **Paramètres > Veille santé**.
+
+### Ce qu'elle peut surveiller
+
+| Quoi | Options |
+| --- | --- |
+| Sucres, sel, matières grasses, acides gras saturés | Activez-en un, puis choisissez **Avertir si** : En contient, Modéré ou élevé, Élevé (par défaut), ou Plus de tant de grammes pour 100 g |
+| Allergènes | Cochez parmi les 14 allergènes que les étiquettes doivent indiquer dans l'UE. **Avertir aussi pour les traces** (activé par défaut) avertit aussi quand un allergène coché figure seulement sous « peut contenir des traces de » |
+| Additifs | Cochez les plus courants (colorants, conservateurs, édulcorants ...) ou tapez d'autres numéros E, comme E330. E150 couvre E150a à E150d |
+
+Faible, modéré et élevé suivent les valeurs « feu tricolore » britanniques, qu'Open Food Facts utilise aussi. Pour le sucre : faible jusqu'à 5 g, élevé au-delà de 22,5 g pour 100 g. Les boissons utilisent la moitié de ces seuils, pour 100 ml.
+
+### Quand elle avertit
+
+- Quand vous mettez un produit sur la liste (depuis 0 avec le bouton **+**), et quand vous le cochez ou le scannez au magasin. Une fenêtre liste les avertissements : **Continuer quand même** poursuit, **Annuler** arrête.
+- Les produits avec un avertissement portent un petit signe rouge dans les onglets Liste et Produits et dans la liste des produits d'un magasin.
+- La page du produit a une section **Santé** avec ce qui est connu : nutriments avec leur niveau, allergènes, traces et additifs. Ce que vous surveillez apparaît en premier, en rouge.
+
+### D'où viennent les données
+
+Les données santé viennent d'Open Food Facts quand vous recherchez un code-barres. Des bénévoles les saisissent, elles peuvent donc manquer ou être fausses. « Inconnu » veut dire que personne ne les a saisies, pas que le produit est sans risque. Shopp-y n'est pas un avis médical : vérifiez toujours l'étiquette.
+
+Si Open Food Facts ne connaît pas un produit, ouvrez **Santé** en bas de sa page de modification et saisissez vous-même les valeurs ou les allergènes.
+
+### Garder les données à jour
+
+**Actualiser les données des produits** (chaque semaine par défaut, chaque jour, ou désactivé) met à jour depuis Open Food Facts les produits qui ont un code-barres, en Wi-Fi uniquement. Le nom, la photo, le lien et les données santé sont mis à jour, mais jamais un champ que vous avez modifié à la main.
+
+Pour actualiser un produit tout de suite, touchez la loupe à côté de son code-barres sur la page de modification. Chaque changement est listé avec l'ancienne et la nouvelle valeur ; les champs modifiés à la main sont décochés au départ.
+
+Les noms, photos et liens des produits créés avant la veille santé comptent comme modifiés à la main.
+
 ## Paramètres
 
 | Section | Réglage | Par défaut |
@@ -182,6 +217,7 @@ Les alertes ne sont pas plus précises que la position du téléphone : donnez �
 | Catalogue | Catégories (nom + icône) et Unités | |
 | Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
 | Mises à jour | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
+| Veille santé | Ce qui doit déclencher un avertissement, et la fréquence d'actualisation des données (voir Veille santé) | Tout désactivé, actualisation chaque semaine |
 | À propos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
 
 Tous les réglages sont sauvegardés, sauf les destinations de sauvegarde elles-mêmes.
