@@ -193,7 +193,7 @@ Wann Open Food Facts e Produkt net kennt, maach **Gesondheet** ënnen op senger 
 
 ### Um neiste Stand bleiwen
 
-**Produktdonnéeën aktualiséieren** (standardméisseg all Woch, all Dag, oder aus) aktualiséiert Produkter mat Barcode iwwer Open Food Facts, just am WLAN. Den Numm, d'Foto, de Link an d'Gesondheetsdonnéeë ginn aktualiséiert, mee ni e Feld, dat's de mat der Hand geännert hues.
+**Produktdonnéeën aktualiséieren** (standardméisseg all Woch, all Dag, oder aus) aktualiséiert Produkter mat Barcode iwwer Open Food Facts, just am WLAN. Den Numm, d'Foto, de Link an d'Gesondheetsdonnéeë ginn aktualiséiert, mee ni e Feld, dat's de mat der Hand geännert hues. **Elo aktualiséieren** mécht dat direkt, iwwer all Verbindung, a weist, wéi wäit et ass.
 
 Fir e Produkt direkt ze aktualiséieren, tipp op der Säit fir z'änneren op d'Lupp nieft sengem Barcode. All Ännerung gëtt mam alen an dem neie Wäert opgelëscht; Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt.
 
