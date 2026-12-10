@@ -193,7 +193,7 @@ Kennt Open Food Facts ein Produkt nicht, öffne **Gesundheit** unten auf seiner 
 
 ### Auf dem neuesten Stand bleiben
 
-**Produktdaten aktualisieren** (standardmäßig wöchentlich, täglich oder aus) aktualisiert Produkte mit Barcode über Open Food Facts, nur im WLAN. Name, Foto, Link und Gesundheitsdaten werden aktualisiert, aber nie ein Feld, das du von Hand geändert hast.
+**Produktdaten aktualisieren** (standardmäßig wöchentlich, täglich oder aus) aktualisiert Produkte mit Barcode über Open Food Facts, nur im WLAN. Name, Foto, Link und Gesundheitsdaten werden aktualisiert, aber nie ein Feld, das du von Hand geändert hast. **Jetzt aktualisieren** macht das sofort, über jede Verbindung, und zeigt, wie weit es ist.
 
 Um ein Produkt sofort zu aktualisieren, tippe auf der Bearbeiten-Seite auf die Lupe neben seinem Barcode. Jede Änderung wird mit altem und neuem Wert aufgelistet; von Hand geänderte Felder sind zunächst nicht angehakt.
 
