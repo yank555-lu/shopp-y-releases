@@ -199,6 +199,8 @@ Um ein Produkt sofort zu aktualisieren, tippe auf der Bearbeiten-Seite auf die L
 
 Namen, Fotos und Links von Produkten, die vor dem Gesundheits-Check angelegt wurden, gelten als von Hand geändert.
 
+Ist im Gesundheits-Check nichts eingeschaltet, sind die Bereiche Gesundheit auf der Produkt- und der Bearbeiten-Seite ausgeblendet. Die Gesundheitsdaten bleiben gespeichert und werden weiter aktualisiert, sodass alles wieder da ist, sobald du etwas einschaltest.
+
 ## Einstellungen
 
 | Bereich | Einstellung | Standard |
