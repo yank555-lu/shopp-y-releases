@@ -231,7 +231,7 @@ Tous les réglages sont sauvegardés, sauf les destinations de sauvegarde elles-
 
 ## Sauvegardes et restauration
 
-Chaque sauvegarde est un fichier zip nommé `shoppy-AAAAMMJJ-HHMMSS.zip`. Il contient un fichier YAML lisible (`shoppy.yaml`) avec tous les produits, magasins, catégories, unités, l'état de la liste, les achats automatiques et les réglages (y compris la langue et le réglage des mises à jour), plus un dossier `images/` avec toutes les photos.
+Chaque sauvegarde est un fichier zip nommé `shoppy-AAAAMMJJ-HHMMSS.zip` (`shoppy-auto-AAAAMMJJ-HHMMSS.zip` quand elle est faite après une modification). Il contient un fichier YAML lisible (`shoppy.yaml`) avec tous les produits, magasins, catégories, unités, l'état de la liste, les achats automatiques et les réglages (y compris la langue et le réglage des mises à jour), plus un dossier `images/` avec toutes les photos.
 
 ### Destinations
 
