@@ -231,7 +231,7 @@ Alle Einstellungen werden mitgesichert, außer den Speicherorten der Sicherungen
 
 ## Sicherungen und Wiederherstellen
 
-Jede Sicherung ist eine ZIP-Datei namens `shoppy-JJJJMMTT-HHMMSS.zip`. Sie enthält eine lesbare YAML-Datei (`shoppy.yaml`) mit allen Produkten, Geschäften, Kategorien, Einheiten, dem Stand der Liste, automatischen Käufen und Einstellungen (auch Sprache und Update-Schalter), dazu einen Ordner `images/` mit allen Fotos.
+Jede Sicherung ist eine ZIP-Datei namens `shoppy-JJJJMMTT-HHMMSS.zip` (`shoppy-auto-JJJJMMTT-HHMMSS.zip`, wenn sie nach einer Änderung entsteht). Sie enthält eine lesbare YAML-Datei (`shoppy.yaml`) mit allen Produkten, Geschäften, Kategorien, Einheiten, dem Stand der Liste, automatischen Käufen und Einstellungen (auch Sprache und Update-Schalter), dazu einen Ordner `images/` mit allen Fotos.
 
 ### Speicherorte
 
