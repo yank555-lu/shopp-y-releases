@@ -10,11 +10,11 @@ Other languages: [Deutsch](manual.de.md) · [Français](manual.fr.md) · [Italia
 
 Shopp-y is not on the Play Store. Install the APK from the latest release on the [releases page](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android asks once to allow installing apps from that source.
 
-After that, the app updates itself. It looks for a new version when you open it (at most every 3 hours) and once a day. A notification appears once per new version; tapping it opens **Settings > Updates**, where you download and install it. You can also check by hand there, or switch the check off.
+After that, the app updates itself. It looks for a new version when you open it (at most every 3 hours) and once a day. A notification appears once per new version; tapping it opens **Settings > Updates & about**, where you download and install it. You can also check by hand there, or switch the check off.
 
 ### First start
 
-A short guided tour (7 pages) explains the main ideas: shops, products, the list, auto-buy, alerts and backups. You can rerun it any time from **Settings > About > Show the guided tour**. This manual opens from **Settings > About > User manual**.
+A short guided tour (7 pages) explains the main ideas: shops, products, the list, auto-buy, alerts and backups. You can rerun it any time from **Settings > Updates & about > Show the guided tour**. This manual opens from **Settings > Updates & about > User manual**.
 
 ### The four tabs
 
@@ -71,7 +71,7 @@ The scan button (bottom right) reads a barcode with the camera. It searches the 
 
 ### Sorting and grouping
 
-The sort button offers **Category**, **Grouped by category** and **Name**. Grouped shows collapsible category headers with a count; the fold/unfold-all button appears in the top bar in that mode. The starting choice is set in **Settings > Default sort order**; a choice made on the tab holds until the app is closed. Grouped views can start with all categories open (expanded) or folded shut (collapsed).
+The sort button offers **Category**, **Grouped by category** and **Name**. Grouped shows collapsible category headers with a count; the fold/unfold-all button appears in the top bar in that mode. The starting choice is set in **Settings > Display > Default sort order**; a choice made on the tab holds until the app is closed. Grouped views can start with all categories open (expanded) or folded shut (collapsed).
 
 ### Clearing picked-up items
 
@@ -157,8 +157,8 @@ Tapping a shop opens its page: photo, address, distance, a map (tap it to naviga
 
 When you enter a shop's zone and that shop sells something on your list, Shopp-y shows "x items to buy" for it. Tapping the alert opens the list on that shop.
 
-- Alerts need location **all the time** and notifications allowed. **Settings > Shop alerts** shows both and takes you to the right Android screen.
-- Each shop has its own notification channel, so you can set its sound and importance in Android (**Settings > Shop alerts > Sound and importance per shop**).
+- Alerts need location **all the time** and notifications allowed. **Settings > Shopping** shows both and takes you to the right Android screen.
+- Each shop has its own notification channel, so you can set its sound and importance in Android (**Settings > Shopping > Shop alerts > Sound and importance per shop**).
 - A shop with **Notify** switched off never alerts.
 - **Show alert only while in the zone** (on by default) removes the alert when you leave, or when nothing is left to buy there. Off: the alert stays until you swipe it away.
 - **Clear when leaving a shop** removes that shop's picked-up items as you walk out.
@@ -206,24 +206,26 @@ When nothing is switched on in Health watch, the Health sections on the product 
 
 ## Settings
 
-| Section | Setting | Default |
+The Settings tab is a short menu. Each entry shows what is set and opens its own page:
+
+| Page | Setting | Default |
 | --- | --- | --- |
-| Theme | Light, dark, black, or follow system | Follow system |
-| Theme | When the system is dark, use: dark or black (only with follow system) | Dark |
-| Theme | Orientation: auto-rotate, portrait, landscape 90°, landscape 270° | Auto-rotate |
-| Theme | Colors from wallpaper (Android 12+) | Off |
-| Language | English, French, German, Luxembourgish, Italian, or follow system (Android 13+) | Follow system |
-| Shopping list | Clear crossed-out items daily, at a time you pick (tap the row) | On, 04:00 |
-| Shopping list | Clear when leaving a shop | On |
-| Shopping list | Nearby shops: the distance for "Shops within xx km" | 10 km |
-| Default sort order | Starting sort of the List, Products and Shops tabs; grouped views start expanded or collapsed | Category, Grouped (expanded), Distance |
-| Shop alerts | Location and notification permissions, sound and importance per shop | |
-| Shop alerts | Show alert only while in the zone | On |
-| Catalog | Categories (name + icon) and Units | |
-| Backups | Destinations, schedule, restore (see Backups) | |
-| Updates | Check for updates daily, Check now, Install | On |
+| Display | Light, dark, black, or follow system | Follow system |
+| Display | When the system is dark, use: dark or black (only with follow system) | Dark |
+| Display | Orientation: auto-rotate, portrait, landscape 90°, landscape 270° | Auto-rotate |
+| Display | Colors from wallpaper (Android 12+) | Off |
+| Display | English, French, German, Luxembourgish, Italian, or follow system (Android 13+) | Follow system |
+| Display | Starting sort of the List, Products and Shops tabs; grouped views start expanded or collapsed | Category, Grouped (expanded), Distance |
 | Health watch | What to be warned about, and how often product data is refreshed (see Health watch) | All off, refresh weekly |
-| About | Show the guided tour, User manual, About Shopp-y | |
+| Catalog | Categories (name + icon) and Units | |
+| Shopping | Clear crossed-out items daily, at a time you pick (tap the row) | On, 04:00 |
+| Shopping | Clear when leaving a shop | On |
+| Shopping | Nearby shops: the distance for "Shops within xx km" | 10 km |
+| Shopping | Location and notification permissions, sound and importance per shop | |
+| Shopping | Show alert only while in the zone | On |
+| Backups | Destinations, schedule, restore (see Backups) | |
+| Updates & about | Check for updates daily, Check now, Install | On |
+| Updates & about | Show the guided tour, User manual, About Shopp-y | |
 
 All settings are saved in backups, except the backup destinations themselves.
 
