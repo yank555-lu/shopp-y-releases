@@ -231,7 +231,7 @@ All d'Astellunge kommen an de Backup, ausser d'Späicherplaze vun de Backupe sel
 
 ## Backupen an zerécksetzen
 
-All Backup ass eng Zip-Datei mam Numm `shoppy-JJJJMMDD-HHMMSS.zip`. Dran ass eng liesbar YAML-Datei (`shoppy.yaml`) mat allen Artikelen, Butteker, Kategorien, Eenheeten, dem Stand vun der Lëscht, den automateschen Ankeef an den Astellungen (och d'Sprooch an den Update-Schalter), plus en Dossier `images/` mat alle Fotoen.
+All Backup ass eng Zip-Datei mam Numm `shoppy-JJJJMMDD-HHMMSS.zip` (`shoppy-auto-JJJJMMDD-HHMMSS.zip`, wann en no enger Ännerung gemaach gouf). Dran ass eng liesbar YAML-Datei (`shoppy.yaml`) mat allen Artikelen, Butteker, Kategorien, Eenheeten, dem Stand vun der Lëscht, den automateschen Ankeef an den Astellungen (och d'Sprooch an den Update-Schalter), plus en Dossier `images/` mat alle Fotoen.
 
 ### Späicherplazen
 
