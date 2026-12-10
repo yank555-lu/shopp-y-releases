@@ -231,7 +231,7 @@ All settings are saved in backups, except the backup destinations themselves.
 
 ## Backups and restore
 
-Each backup is one zip file named `shoppy-YYYYMMDD-HHMMSS.zip`. It holds a readable YAML file (`shoppy.yaml`) with all products, shops, categories, units, list state, auto-buy and settings (including language and the update switch), plus an `images/` folder with every photo.
+Each backup is one zip file named `shoppy-YYYYMMDD-HHMMSS.zip` (`shoppy-auto-YYYYMMDD-HHMMSS.zip` when made after a change). It holds a readable YAML file (`shoppy.yaml`) with all products, shops, categories, units, list state, auto-buy and settings (including language and the update switch), plus an `images/` folder with every photo.
 
 ### Destinations
 
