@@ -54,9 +54,9 @@ Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bas
 
 - **Tipp** op eng Saach (oder säi Käschtchen), fir se als geholl ze markéieren. Wann der nach méi do sinn, freet Shopp-y, wéi vill's de geholl hues, mat dem Käschtchen „Déi aner op der Lëscht loossen" (standardméisseg un).
 - **Tipp op eng geholl Saach**, fir se erëm op „ze kafen" ze setzen.
-- **Laang drécken** mécht de Produit op.
-- E Produit, deen's de an engem Buttek hëls, ass iwwerall geholl.
-- De Link-Knäppchen riets mécht de Weblink vum Produit op, wann en een huet.
+- **Laang drécken** mécht d'Produkt op.
+- E Produkt, dat's de an engem Buttek hëls, ass iwwerall geholl.
+- De Link-Knäppchen riets mécht de Weblink vum Produkt op, wann et een huet.
 
 ### Scanne fir ofzehaken
 
@@ -64,10 +64,10 @@ De Scan-Knäppchen (ënnen riets) liest e Barcode mat der Kamera. E sicht an der
 
 | Du scanns | Wat geschitt |
 | --- | --- |
-| E Produit op der Lëscht | Ofgehaakt, wéi wann's de drop tipps |
-| E Produit, deen schonn geholl ass | E kuerze Message seet et |
-| E Produit, deen's de hues, deen awer net op der Lëscht ass | Eng Fënster freet, wéi vill's de geholl hues, a setzt en schonn ofgehaakt derbäi. Wann's de am Beräich vun engem Buttek bass, deen en nach net huet, gëtt „Och ze kréien am (Buttek)" ugebueden (ugehaakt) |
-| En onbekannte Barcode | Bitt un, en neie Produit unzeleeën: Barcode schonn agedroen, an Open Food Facts nogekuckt an de Buttek, an deem's de bass, schonn ugehaakt |
+| E Produkt op der Lëscht | Ofgehaakt, wéi wann's de drop tipps |
+| E Produkt, dat schonn geholl ass | E kuerze Message seet et |
+| E Produkt, dat's de hues, dat awer net op der Lëscht ass | Eng Fënster freet, wéi vill's de geholl hues, a setzt et schonn ofgehaakt derbäi. Wann's de am Beräich vun engem Buttek bass, deen et nach net huet, gëtt „Och ze kréien am (Buttek)" ugebueden (ugehaakt) |
+| En onbekannte Barcode | Bitt un, en neit Produkt unzeleeën: Barcode schonn agedroen, an Open Food Facts nogekuckt an de Buttek, an deem's de bass, schonn ugehaakt |
 
 ### Sortéieren a gruppéieren
 
@@ -88,18 +88,18 @@ Den Tab Produkter ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 ### D'Produktlëscht
 
 - All Zeil weist d'Foto (oder d'Kategorie-Symbol), d'Eenheet („pro Paak") an, wann automatesch kaafen un ass, wéi dacks („1 Paak all 15 Deeg").
-- Mat **+ / -** riets setz de e Produit op d'Akaafslëscht a sees, wéi vill.
+- Mat **+ / -** riets setz de e Produkt op d'Akaafslëscht a sees, wéi vill.
 - Eng rout Zeil **Feelt: ...** weist Produkter ouni Buttek, Eenheet oder Kategorie.
 - **Sortéieren** no Kategorie (Iwwerschrëften zum Zouklappen mat der Zuel, plus „All zouklappen / opklappen") oder no Numm.
 - **Sichen** (Lupp) fënnt Numm, Barcode, Kategorie, Eenheet an d'Nimm vun de Butteker, egal ob grouss oder kleng geschriwwen, mat oder ouni Akzenter. Méi Wierder maachen d'Sich méi enk: „cactus mëllech" fënnt Mëllech, déi et am Cactus gëtt.
 
-### D'Säit vun engem Produit
+### D'Säit vun engem Produkt
 
-Wann's de op e Produit tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et e gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheets-Check), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op.
+Wann's de op e Produkt tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et e gëtt, wéi dacks et automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheet), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op.
 
 ### Derbäisetzen an änneren
 
-Mam **+** setz de e Produit derbäi. Felder:
+Mam **+** setz de e Produkt derbäi. Felder:
 
 | Feld | Hiweiser |
 | --- | --- |
@@ -111,18 +111,18 @@ Mam **+** setz de e Produit derbäi. Felder:
 | Weblink | Fir Produkter, déi's de online kéefs |
 | Ze kréien bei | All Buttek uhaken, wou et e gëtt |
 | Automatesch kaafen | Kuck hei ënnendrënner |
-| Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrénks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheets-Check) |
+| Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrénks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheet) |
 
 D'Nokucke fëllt eidel Felder direkt aus. Wann an engem Feld schonn eppes anescht steet, weist eng Fënster all Ännerung mam alen an dem neie Wäert. Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer.
 
-Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou datt se wéineg Plaz brauchen. Gespäichert gëtt eréischt mam Haken. D'Dreckskëscht läscht de Produit a bréngt dech zeréck op d'Lëscht.
+Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou datt se wéineg Plaz brauchen. Gespäichert gëtt eréischt mam Haken. D'Dreckskëscht läscht d'Produkt a bréngt dech zeréck op d'Lëscht.
 
 ### Automatesch kaafen
 
-Automatesch kaafen setzt e Produit no engem Plang op d'Lëscht, zum Beispill e Sensor all 15 Deeg.
+Automatesch kaafen setzt e Produkt no engem Plang op d'Lëscht, zum Beispill e Sensor all 15 Deeg.
 
 - Stell **All** (eng Zuel), den **Zäitraum** (Deeg, Wochen, Méint, Joer), d'**Quantitéit all Kéier** an den **nächsten Ankaaf** an.
-- Op deem Dag kënnt de Produit op d'Lëscht. Den Datum duerno ass dee virdrun plus den Zäitraum, egal wéini's de e wierklech kaf hues.
+- Op deem Dag kënnt d'Produkt op d'Lëscht. Den Datum duerno ass dee virdrun plus den Zäitraum, egal wéini's de et wierklech kaf hues.
 - Wann en um nächsten Datum nach ëmmer op der Lëscht steet, gëtt d'Quantitéit derbäigerechent.
 - Änner den nächsten Datum, fir de Plang nei auszeriichten, zum Beispill wann's de eppes méi fréi ersat hues.
 
@@ -165,11 +165,11 @@ Wann's de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lësch
 
 D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem Buttek e Beräich vu mindestens 100 bis 150 m.
 
-## Gesondheets-Check
+## Gesondheet
 
-De Gesondheets-Check warnt dech, wann e Produkt eppes dran huet, wat's de vermeide wëlls: ze vill Zocker oder Salz, en Allergen oder en Zousazstoff. En ass fir Leit mat Diabetes, Allergien oder anere Bedierfnisser beim Iessen geduecht. Alles ass aus, bis's de et ënner **Astellungen > Gesondheets-Check** uschalts.
+Shopp-y kann dech warnen, wann e Produkt eppes dran huet, wat's de vermeide wëlls: ze vill Zocker oder Salz, en Allergen oder en Zousazstoff. Dat ass fir Leit mat Diabetes, Allergien oder anere Bedierfnisser beim Iessen geduecht. Alles ass aus, bis's de et ënner **Astellungen > Gesondheet** uschalts.
 
-### Wat e kucke kann
+### Wat gekuckt ka ginn
 
 | Wat | Méiglechkeeten |
 | --- | --- |
@@ -179,7 +179,7 @@ De Gesondheets-Check warnt dech, wann e Produkt eppes dran huet, wat's de vermei
 
 Niddreg, mëttel an héich ginn no de britesche „Verkéiersluucht"-Wäerter, déi Open Food Facts och benotzt. Fir Zocker: niddreg bis 5 g, héich iwwer 22,5 g pro 100 g. Fir Gedrénks gëllt d'Halschent, pro 100 ml.
 
-### Wéini e warnt
+### Wéini gewarnt gëtt
 
 - Wann's de e Produkt op d'Lëscht setz (vun 0 aus mam Knäppchen **+**), a wann's de et am Buttek ofhaaks oder scanns. Eng Fënster weist d'Warnungen: **Trotzdeem weider** mécht weider, **Ofbriechen** hält op.
 - Produkter mat enger Warnung weisen e klengt rout Warnzeechen an den Tabs Lëscht a Produkter an an der Produktlëscht vun engem Buttek.
@@ -197,7 +197,7 @@ Wann Open Food Facts e Produkt net kennt, maach **Gesondheet** ënnen op senger 
 
 Fir e Produkt direkt ze aktualiséieren, tipp op der Säit fir z'änneren op d'Lupp nieft sengem Barcode. All Ännerung gëtt mam alen an dem neie Wäert opgelëscht; Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt.
 
-Nimm, Fotoen a Linke vu Produkter, déi virum Gesondheets-Check ugeluecht goufen, zielen als mat der Hand geännert.
+Nimm, Fotoen a Linke vu Produkter, déi virun dëser Funktioun ugeluecht goufen, zielen als mat der Hand geännert.
 
 ## Astellungen
 
@@ -217,7 +217,7 @@ Nimm, Fotoen a Linke vu Produkter, déi virum Gesondheets-Check ugeluecht goufen
 | Katalog | Kategorien (Numm + Symbol) an Eenheeten | |
 | Backupen | Späicherplazen, Zäitplang, Zerécksetzen (kuck Backupen) | |
 | Updaten | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
-| Gesondheets-Check | Wouvir gewarnt soll ginn, a wéi dacks d'Produktdonnéeën aktualiséiert ginn (kuck Gesondheets-Check) | Alles aus, all Woch aktualiséieren |
+| Gesondheet | Wouvir gewarnt soll ginn, a wéi dacks d'Produktdonnéeën aktualiséiert ginn (kuck Gesondheet) | Alles aus, all Woch aktualiséieren |
 | Iwwer | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
 
 All d'Astellunge kommen an de Backup, ausser d'Späicherplaze vun de Backupe selwer.
@@ -256,7 +256,7 @@ All Späicherplaz weist, wéini de leschte Backup geklappt huet, oder firwat net
 
 - **D'Lëscht doheem fëllen** iwwer d'Säit vun engem Buttek (**Produkter an dësem Buttek**) oder am Tab Produkter mat de + Knäppercher.
 - **Butteker wäit ewech** (zum Beispill am Ausland) stéieren am Alldag net: D'Lëscht fänkt mat „Butteker am Ëmkrees vun xx km" un. Wiel **All d'Butteker**, fir se trotzdeem ze gesinn.
-- **Neie Produit am Buttek:** am Tab Lëscht scannen. Shopp-y leet en mam Barcode, den Infoen aus Open Food Facts an dem Buttek, an deem's de bass, un.
+- **Neit Produkt am Buttek:** am Tab Lëscht scannen. Shopp-y leet et mam Barcode, den Infoen aus Open Food Facts an dem Buttek, an deem's de bass, un.
 - **Net geplangten Ankaf:** am Tab Lëscht scannen; e gëtt schonn ofgehaakt derbäigesat, an d'App bitt un, de Buttek ze verlinken, an deem's de bass.
 - **Produkter fannen, wou eppes feelt**, un der rouder Zeil **Feelt** am Tab Produkter, oder se sichen.
 - **Neien Handy:** Shopp-y installéieren, de leschte Backup mat **Enger Datei...** zerécksetzen, dann d'Späicherplazen nei ariichten.
