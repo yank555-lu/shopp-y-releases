@@ -10,11 +10,11 @@ Autres langues : [English](manual.en.md) · [Deutsch](manual.de.md) · [Italiano
 
 Shopp-y n'est pas sur le Play Store. Installez l'APK de la dernière version depuis la [page des versions](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android demande une fois d'autoriser l'installation d'applications depuis cette source.
 
-Ensuite, l'application se met à jour elle-même. Elle cherche une nouvelle version à l'ouverture (au plus toutes les 3 heures) et une fois par jour. Une notification apparaît une fois par nouvelle version ; la toucher ouvre **Paramètres > Mises à jour**, où vous la téléchargez et l'installez. Vous pouvez aussi y vérifier vous-même, ou désactiver la recherche.
+Ensuite, l'application se met à jour elle-même. Elle cherche une nouvelle version à l'ouverture (au plus toutes les 3 heures) et une fois par jour. Une notification apparaît une fois par nouvelle version ; la toucher ouvre **Paramètres > Mises à jour et infos**, où vous la téléchargez et l'installez. Vous pouvez aussi y vérifier vous-même, ou désactiver la recherche.
 
 ### Premier démarrage
 
-Une courte visite guidée (7 pages) présente l'essentiel : magasins, produits, liste, achat automatique, alertes et sauvegardes. Vous pouvez la revoir à tout moment via **Paramètres > À propos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > À propos > Mode d'emploi**.
+Une courte visite guidée (7 pages) présente l'essentiel : magasins, produits, liste, achat automatique, alertes et sauvegardes. Vous pouvez la revoir à tout moment via **Paramètres > Mises à jour et infos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > Mises à jour et infos > Mode d'emploi**.
 
 ### Les quatre onglets
 
@@ -71,7 +71,7 @@ Le bouton de scan (en bas à droite) lit un code-barres avec l'appareil photo. I
 
 ### Trier et regrouper
 
-Le bouton de tri propose **Catégorie**, **Groupé par catégorie** et **Nom**. Groupé affiche des en-têtes de catégorie repliables avec un nombre ; dans ce mode, le bouton « Tout replier / déplier » apparaît en haut. Le choix de départ se règle dans **Paramètres > Tri par défaut** ; un choix fait dans l'onglet vaut jusqu'à la fermeture de l'application. Les vues groupées peuvent démarrer avec toutes les catégories ouvertes ou repliées.
+Le bouton de tri propose **Catégorie**, **Groupé par catégorie** et **Nom**. Groupé affiche des en-têtes de catégorie repliables avec un nombre ; dans ce mode, le bouton « Tout replier / déplier » apparaît en haut. Le choix de départ se règle dans **Paramètres > Affichage > Tri par défaut** ; un choix fait dans l'onglet vaut jusqu'à la fermeture de l'application. Les vues groupées peuvent démarrer avec toutes les catégories ouvertes ou repliées.
 
 ### Effacer les articles pris
 
@@ -157,8 +157,8 @@ Toucher un magasin ouvre sa page : photo, adresse, distance, une carte (touchez-
 
 Quand vous entrez dans la zone d'un magasin qui vend quelque chose de votre liste, Shopp-y affiche « x articles à acheter ». Toucher l'alerte ouvre la liste sur ce magasin.
 
-- Les alertes demandent la localisation **en permanence** et les notifications autorisées. **Paramètres > Alertes de magasin** montre les deux et mène au bon écran d'Android.
-- Chaque magasin a son propre canal de notification : réglez son son et son importance dans Android (**Paramètres > Alertes de magasin > Son et importance par magasin**).
+- Les alertes demandent la localisation **en permanence** et les notifications autorisées. **Paramètres > Courses** montre les deux et mène au bon écran d'Android.
+- Chaque magasin a son propre canal de notification : réglez son son et son importance dans Android (**Paramètres > Courses > Alertes de magasin > Son et importance par magasin**).
 - Un magasin dont les **Notifications** sont désactivées n'alerte jamais.
 - **Alerte seulement dans la zone** (actif par défaut) retire l'alerte quand vous partez, ou quand il n'y a plus rien à acheter là. Désactivé : l'alerte reste jusqu'à ce que vous la balayiez.
 - **Effacer en quittant un magasin** retire les articles pris de ce magasin quand vous sortez.
@@ -206,24 +206,26 @@ Quand rien n'est activé dans la veille santé, les sections Santé des pages pr
 
 ## Paramètres
 
-| Section | Réglage | Par défaut |
+L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé et ouvre sa propre page :
+
+| Page | Réglage | Par défaut |
 | --- | --- | --- |
-| Thème | Clair, sombre, noir, ou suivre le système | Suivre le système |
-| Thème | Quand le système est en mode sombre, utiliser : sombre ou noir (seulement avec suivre le système) | Sombre |
-| Thème | Orientation : rotation automatique, portrait, paysage 90°, paysage 270° | Rotation automatique |
-| Thème | Couleurs du fond d'écran (Android 12+) | Désactivé |
-| Langue | Anglais, français, allemand, luxembourgeois, italien, ou suivre le système (Android 13+) | Suivre le système |
-| Liste de courses | Effacer les articles barrés chaque jour, à l'heure choisie (touchez la ligne) | Actif, 04:00 |
-| Liste de courses | Effacer en quittant un magasin | Actif |
-| Liste de courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
-| Tri par défaut | Tri de départ des onglets Liste, Produits et Magasins ; les vues groupées démarrent ouvertes ou repliées | Catégorie, Groupé (ouvert), Distance |
-| Alertes de magasin | Autorisations de localisation et de notification, son et importance par magasin | |
-| Alertes de magasin | Alerte seulement dans la zone | Actif |
-| Catalogue | Catégories (nom + icône) et Unités | |
-| Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
-| Mises à jour | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
+| Affichage | Clair, sombre, noir, ou suivre le système | Suivre le système |
+| Affichage | Quand le système est en mode sombre, utiliser : sombre ou noir (seulement avec suivre le système) | Sombre |
+| Affichage | Orientation : rotation automatique, portrait, paysage 90°, paysage 270° | Rotation automatique |
+| Affichage | Couleurs du fond d'écran (Android 12+) | Désactivé |
+| Affichage | Anglais, français, allemand, luxembourgeois, italien, ou suivre le système (Android 13+) | Suivre le système |
+| Affichage | Tri de départ des onglets Liste, Produits et Magasins ; les vues groupées démarrent ouvertes ou repliées | Catégorie, Groupé (ouvert), Distance |
 | Veille santé | Ce qui doit déclencher un avertissement, et la fréquence d'actualisation des données (voir Veille santé) | Tout désactivé, actualisation chaque semaine |
-| À propos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
+| Catalogue | Catégories (nom + icône) et Unités | |
+| Courses | Effacer les articles barrés chaque jour, à l'heure choisie (touchez la ligne) | Actif, 04:00 |
+| Courses | Effacer en quittant un magasin | Actif |
+| Courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
+| Courses | Autorisations de localisation et de notification, son et importance par magasin | |
+| Courses | Alerte seulement dans la zone | Actif |
+| Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
+| Mises à jour et infos | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
+| Mises à jour et infos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
 
 Tous les réglages sont sauvegardés, sauf les destinations de sauvegarde elles-mêmes.
 
