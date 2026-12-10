@@ -251,7 +251,9 @@ Füge unter **Einstellungen > Sicherungen > Speicherort hinzufügen** so viele h
 - **Tägliche Sicherung** zu einer Zeit deiner Wahl (Standard 03:00).
 - **Nach Änderungen sichern**: ein paar Minuten nachdem du etwas änderst (standardmäßig an).
 - **Jetzt sichern** jederzeit.
-- **Aufzubewahrende Sicherungen** (Standard 10): ältere werden an jedem Speicherort gelöscht.
+- **Tägliche Sicherungen behalten** (Standard 10) und **Sicherungen nach Änderungen behalten** (Standard 5): jede Art wird für sich gezählt, ein Tag mit vielen Änderungen verdrängt also nie deine täglichen Sicherungen. Ältere werden an jedem Speicherort gelöscht. „Jetzt sichern" zählt als tägliche Sicherung.
+
+In der Liste zum Wiederherstellen sind Sicherungen nach einer Änderung mit „(nach einer Änderung)" markiert.
 
 Jeder Speicherort zeigt, wann die letzte Sicherung geklappt hat oder warum sie fehlschlug.
 
