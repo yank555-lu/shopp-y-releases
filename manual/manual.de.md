@@ -196,7 +196,7 @@ Kennt Open Food Facts ein Produkt nicht, öffne **Gesundheit** unten auf seiner 
 
 **Produktdaten aktualisieren** (standardmäßig wöchentlich, täglich oder aus) aktualisiert Produkte mit Barcode über Open Food Facts, nur im WLAN. Name, Foto, Link und Gesundheitsdaten werden aktualisiert, aber nie ein Feld, das du von Hand geändert hast. **Jetzt aktualisieren** macht das sofort, über jede Verbindung, und zeigt, wie weit es ist.
 
-Wähle den **Tag** (bei wöchentlich) und die **Uhrzeit**, standardmäßig Sonntag um 02:00. Ist das Handy dann nicht im WLAN, läuft es, sobald es das ist. Darunter stehen Datum und Uhrzeit der letzten Aktualisierung.
+Wähle den **Tag** (bei wöchentlich) und die **Uhrzeit**, standardmäßig Sonntag um 02:00. Ist das Handy dann nicht im WLAN, läuft es, sobald es das ist. Darunter stehen Datum und Uhrzeit der letzten Aktualisierung. Mit **Synchronisierung** auf „Auch über mobile Daten“ wartet sie nicht auf WLAN (es können Kosten anfallen).
 
 Um ein Produkt sofort zu aktualisieren, tippe auf der Bearbeiten-Seite auf die Lupe neben seinem Barcode. Jede Änderung wird mit altem und neuem Wert aufgelistet; von Hand geänderte Felder sind zunächst nicht angehakt.
 
