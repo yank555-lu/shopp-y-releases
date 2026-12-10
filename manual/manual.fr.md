@@ -251,7 +251,9 @@ Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une
 - **Sauvegarde quotidienne** à l'heure choisie (03:00 par défaut).
 - **Sauvegarder après les modifications** : quelques minutes après un changement (actif par défaut).
 - **Sauvegarder maintenant** à tout moment.
-- **Sauvegardes à conserver** (10 par défaut) : les plus anciennes sont supprimées dans chaque destination.
+- **Sauvegardes quotidiennes à conserver** (10 par défaut) et **Sauvegardes après modifications à conserver** (5 par défaut) : chaque type est compté à part, donc une journée avec beaucoup de changements n'efface jamais vos sauvegardes quotidiennes. Les plus anciennes sont supprimées dans chaque destination. « Sauvegarder maintenant » compte comme une sauvegarde quotidienne.
+
+Dans la liste de restauration, les sauvegardes faites après une modification sont marquées « (après une modification) ».
 
 Chaque destination indique quand sa dernière sauvegarde a réussi, ou pourquoi elle a échoué.
 
