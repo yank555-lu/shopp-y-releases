@@ -10,11 +10,11 @@ Andere Sprachen: [English](manual.en.md) · [Français](manual.fr.md) · [Italia
 
 Shopp-y ist nicht im Play Store. Installiere die APK der neuesten Version von der [Release-Seite](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Android fragt einmal, ob Apps aus dieser Quelle installiert werden dürfen.
 
-Danach aktualisiert sich die App selbst. Sie sucht beim Öffnen nach einer neuen Version (höchstens alle 3 Stunden) und einmal am Tag. Pro neuer Version erscheint einmal eine Benachrichtigung; ein Tipp darauf öffnet **Einstellungen > Updates**, wo du sie herunterlädst und installierst. Dort kannst du auch selbst suchen oder die Suche ausschalten.
+Danach aktualisiert sich die App selbst. Sie sucht beim Öffnen nach einer neuen Version (höchstens alle 3 Stunden) und einmal am Tag. Pro neuer Version erscheint einmal eine Benachrichtigung; ein Tipp darauf öffnet **Einstellungen > Updates & Info**, wo du sie herunterlädst und installierst. Dort kannst du auch selbst suchen oder die Suche ausschalten.
 
 ### Erster Start
 
-Ein kurzer Rundgang (7 Seiten) erklärt das Wichtigste: Geschäfte, Produkte, die Liste, automatisches Kaufen, Benachrichtigungen und Sicherungen. Du kannst ihn jederzeit über **Einstellungen > Über > Rundgang anzeigen** wiederholen. Diese Anleitung öffnet sich über **Einstellungen > Über > Bedienungsanleitung**.
+Ein kurzer Rundgang (7 Seiten) erklärt das Wichtigste: Geschäfte, Produkte, die Liste, automatisches Kaufen, Benachrichtigungen und Sicherungen. Du kannst ihn jederzeit über **Einstellungen > Updates & Info > Rundgang anzeigen** wiederholen. Diese Anleitung öffnet sich über **Einstellungen > Updates & Info > Bedienungsanleitung**.
 
 ### Die vier Tabs
 
@@ -71,7 +71,7 @@ Der Scan-Knopf (unten rechts) liest einen Barcode mit der Kamera. Er durchsucht 
 
 ### Sortieren und gruppieren
 
-Der Sortier-Knopf bietet **Kategorie**, **Nach Kategorie gruppiert** und **Name**. Gruppiert zeigt einklappbare Kategorie-Überschriften mit Anzahl; in diesem Modus erscheint oben der Knopf „Alle zuklappen / aufklappen". Die Start-Sortierung stellst du unter **Einstellungen > Standard-Sortierung** ein; eine Wahl im Tab gilt, bis die App geschlossen wird. Gruppierte Ansichten können mit allen Kategorien aufgeklappt oder zugeklappt starten.
+Der Sortier-Knopf bietet **Kategorie**, **Nach Kategorie gruppiert** und **Name**. Gruppiert zeigt einklappbare Kategorie-Überschriften mit Anzahl; in diesem Modus erscheint oben der Knopf „Alle zuklappen / aufklappen". Die Start-Sortierung stellst du unter **Einstellungen > Ansicht > Standard-Sortierung** ein; eine Wahl im Tab gilt, bis die App geschlossen wird. Gruppierte Ansichten können mit allen Kategorien aufgeklappt oder zugeklappt starten.
 
 ### Genommene Artikel entfernen
 
@@ -157,8 +157,8 @@ Ein Tipp auf ein Geschäft öffnet seine Seite: Foto, Adresse, Entfernung, eine 
 
 Betrittst du den Bereich eines Geschäfts, das etwas von deiner Liste führt, zeigt Shopp-y „x Artikel zu kaufen". Ein Tipp darauf öffnet die Liste für dieses Geschäft.
 
-- Benachrichtigungen brauchen Standort **immer** und erlaubte Benachrichtigungen. **Einstellungen > Geschäfts-Benachrichtigungen** zeigt beides und führt zur passenden Android-Seite.
-- Jedes Geschäft hat einen eigenen Benachrichtigungskanal, so kannst du Ton und Wichtigkeit in Android einstellen (**Einstellungen > Geschäfts-Benachrichtigungen > Ton und Wichtigkeit pro Geschäft**).
+- Benachrichtigungen brauchen Standort **immer** und erlaubte Benachrichtigungen. **Einstellungen > Einkaufen** zeigt beides und führt zur passenden Android-Seite.
+- Jedes Geschäft hat einen eigenen Benachrichtigungskanal, so kannst du Ton und Wichtigkeit in Android einstellen (**Einstellungen > Einkaufen > Geschäfts-Benachrichtigungen > Ton und Wichtigkeit pro Geschäft**).
 - Ein Geschäft mit ausgeschalteten **Benachrichtigungen** meldet sich nie.
 - **Hinweis nur im Bereich anzeigen** (standardmäßig an) entfernt die Benachrichtigung, wenn du gehst oder dort nichts mehr zu kaufen ist. Aus: Sie bleibt, bis du sie wegwischst.
 - **Beim Verlassen eines Geschäfts entfernen** entfernt beim Hinausgehen die genommenen Artikel dieses Geschäfts.
@@ -206,24 +206,26 @@ Ist im Gesundheits-Check nichts eingeschaltet, sind die Bereiche Gesundheit auf 
 
 ## Einstellungen
 
-| Bereich | Einstellung | Standard |
+Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt ist, und öffnet seine eigene Seite:
+
+| Seite | Einstellung | Standard |
 | --- | --- | --- |
-| Design | Hell, dunkel, schwarz oder System folgen | System folgen |
-| Design | Wenn das System dunkel ist, verwende: dunkel oder schwarz (nur bei System folgen) | Dunkel |
-| Design | Ausrichtung: automatisch drehen, Hochformat, Querformat 90°, Querformat 270° | Automatisch drehen |
-| Design | Farben vom Hintergrundbild (ab Android 12) | Aus |
-| Sprache | Englisch, Französisch, Deutsch, Luxemburgisch, Italienisch oder System folgen (ab Android 13) | System folgen |
-| Einkaufsliste | Durchgestrichene Artikel täglich entfernen, zu einer Zeit deiner Wahl (Zeile antippen) | An, 04:00 |
-| Einkaufsliste | Beim Verlassen eines Geschäfts entfernen | An |
-| Einkaufsliste | Geschäfte in der Nähe: die Entfernung für „Geschäfte im Umkreis von xx km" | 10 km |
-| Standard-Sortierung | Start-Sortierung der Tabs Liste, Produkte und Geschäfte; gruppierte Ansichten starten auf- oder zugeklappt | Kategorie, Gruppiert (aufgeklappt), Entfernung |
-| Geschäfts-Benachrichtigungen | Standort- und Benachrichtigungs-Berechtigungen, Ton und Wichtigkeit pro Geschäft | |
-| Geschäfts-Benachrichtigungen | Hinweis nur im Bereich anzeigen | An |
-| Katalog | Kategorien (Name + Symbol) und Einheiten | |
-| Sicherungen | Speicherorte, Zeitplan, Wiederherstellen (siehe Sicherungen) | |
-| Updates | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
+| Ansicht | Hell, dunkel, schwarz oder System folgen | System folgen |
+| Ansicht | Wenn das System dunkel ist, verwende: dunkel oder schwarz (nur bei System folgen) | Dunkel |
+| Ansicht | Ausrichtung: automatisch drehen, Hochformat, Querformat 90°, Querformat 270° | Automatisch drehen |
+| Ansicht | Farben vom Hintergrundbild (ab Android 12) | Aus |
+| Ansicht | Englisch, Französisch, Deutsch, Luxemburgisch, Italienisch oder System folgen (ab Android 13) | System folgen |
+| Ansicht | Start-Sortierung der Tabs Liste, Produkte und Geschäfte; gruppierte Ansichten starten auf- oder zugeklappt | Kategorie, Gruppiert (aufgeklappt), Entfernung |
 | Gesundheits-Check | Wovor gewarnt werden soll, und wie oft Produktdaten aktualisiert werden (siehe Gesundheits-Check) | Alles aus, wöchentlich aktualisieren |
-| Über | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
+| Katalog | Kategorien (Name + Symbol) und Einheiten | |
+| Einkaufen | Durchgestrichene Artikel täglich entfernen, zu einer Zeit deiner Wahl (Zeile antippen) | An, 04:00 |
+| Einkaufen | Beim Verlassen eines Geschäfts entfernen | An |
+| Einkaufen | Geschäfte in der Nähe: die Entfernung für „Geschäfte im Umkreis von xx km" | 10 km |
+| Einkaufen | Standort- und Benachrichtigungs-Berechtigungen, Ton und Wichtigkeit pro Geschäft | |
+| Einkaufen | Hinweis nur im Bereich anzeigen | An |
+| Sicherungen | Speicherorte, Zeitplan, Wiederherstellen (siehe Sicherungen) | |
+| Updates & Info | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
+| Updates & Info | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
 
 Alle Einstellungen werden mitgesichert, außer den Speicherorten der Sicherungen selbst.
 
