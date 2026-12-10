@@ -199,6 +199,8 @@ Per aggiornare subito un prodotto, tocca la lente accanto al suo codice a barre 
 
 Nomi, foto e link dei prodotti creati prima del controllo salute contano come modificati a mano.
 
+Quando nel controllo salute non è attivo nulla, le sezioni Salute nelle pagine del prodotto e di modifica sono nascoste. I dati sulla salute restano salvati e continuano a essere aggiornati, quindi tornano tutti appena attivi qualcosa.
+
 ## Impostazioni
 
 | Sezione | Impostazione | Predefinito |
