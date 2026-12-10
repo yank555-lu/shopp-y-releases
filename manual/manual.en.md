@@ -71,7 +71,7 @@ The scan button (bottom right) reads a barcode with the camera. It searches the 
 
 ### Sorting and grouping
 
-The sort button offers **Category**, **Grouped by category** and **Name**. Grouped shows collapsible category headers with a count; the fold/unfold-all button appears in the top bar in that mode. The starting choice is set in **Settings > Default sort order**; a choice made on the tab holds until the app is closed.
+The sort button offers **Category**, **Grouped by category** and **Name**. Grouped shows collapsible category headers with a count; the fold/unfold-all button appears in the top bar in that mode. The starting choice is set in **Settings > Default sort order**; a choice made on the tab holds until the app is closed. Grouped views can start with all categories open (expanded) or folded shut (collapsed).
 
 ### Clearing picked-up items
 
@@ -182,6 +182,7 @@ Low, moderate and high follow the UK "traffic light" values, which Open Food Fac
 ### When it warns
 
 - When you put a product on the list (from 0 with the **+** button), and when you tick it off or scan it in the shop. A popup lists the warnings: **Continue anyway** goes ahead, **Cancel** stops.
+- **Warn when** chooses where this happens: saving a new product, putting a product on the list, and picking one up (tap or scan). All three are on by default.
 - Products with a warning show a small red warning sign in the List and Products tabs and on a shop's product list.
 - The product page has a **Health** section with what is known: nutrients with their rating, allergens, traces and additives. What you watch is shown first, in red.
 
@@ -213,7 +214,7 @@ When nothing is switched on in Health watch, the Health sections on the product 
 | Shopping list | Clear crossed-out items daily, at a time you pick (tap the row) | On, 04:00 |
 | Shopping list | Clear when leaving a shop | On |
 | Shopping list | Nearby shops: the distance for "Shops within xx km" | 10 km |
-| Default sort order | Starting sort of the List, Products and Shops tabs | Category, Category, Distance |
+| Default sort order | Starting sort of the List, Products and Shops tabs; grouped views start expanded or collapsed | Category, Grouped (expanded), Distance |
 | Shop alerts | Location and notification permissions, sound and importance per shop | |
 | Shop alerts | Show alert only while in the zone | On |
 | Catalog | Categories (name + icon) and Units | |
