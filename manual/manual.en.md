@@ -251,7 +251,9 @@ Add as many as you like in **Settings > Backups > Add destination**; every backu
 - **Daily backup** at a time you pick (default 03:00).
 - **Back up after changes**: a few minutes after you change something (default on).
 - **Back up now** any time.
-- **Backups to keep** (default 10): older ones are deleted in each destination.
+- **Daily backups to keep** (default 10) and **Backups after changes to keep** (default 5): each kind is counted on its own, so a day with many changes never pushes out your daily backups. Older ones are deleted in each destination. "Back up now" counts as a daily backup.
+
+In the restore list, backups made after a change are marked "(after a change)".
 
 Each destination shows when its last backup worked, or why it failed.
 
