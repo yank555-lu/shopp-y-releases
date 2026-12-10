@@ -199,6 +199,8 @@ Fir en Artikel direkt ze aktualiséieren, tipp op der Säit fir z'änneren op d'
 
 Nimm, Fotoen a Linke vun Artikelen, déi virun dëser Funktioun ugeluecht goufen, zielen als mat der Hand geännert.
 
+Wann ënner Gesondheet näischt ugeschalt ass, sinn d'Deeler Gesondheet op der Säit vum Artikel an op där fir z'änneren verstoppt. D'Gesondheetsdonnéeë bleiwe gespäichert a ginn ëmmer weider aktualiséiert, sou datt alles erëm do ass, soubal's de eppes uschalts.
+
 ## Astellungen
 
 | Deel | Astellung | Standard |
