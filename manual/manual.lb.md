@@ -95,7 +95,7 @@ Den Tab Produkter ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 
 ### D'Säit vun engem Produit
 
-Wann's de op e Produit tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et e gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op.
+Wann's de op e Produit tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et e gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheets-Check), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op.
 
 ### Derbäisetzen an änneren
 
@@ -111,8 +111,9 @@ Mam **+** setz de e Produit derbäi. Felder:
 | Weblink | Fir Produkter, déi's de online kéefs |
 | Ze kréien bei | All Buttek uhaken, wou et e gëtt |
 | Automatesch kaafen | Kuck hei ënnendrënner |
+| Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrénks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheets-Check) |
 
-D'Nokucke fëllt eidel Felder direkt aus. Wann am Numm, an der Foto oder am Link schonn eppes steet, freet eng Fënster, wat iwwerschriwwe soll ginn (standardméisseg alles ugehaakt). Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer.
+D'Nokucke fëllt eidel Felder direkt aus. Wann an engem Feld schonn eppes anescht steet, weist eng Fënster all Ännerung mam alen an dem neie Wäert. Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer.
 
 Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou datt se wéineg Plaz brauchen. Gespäichert gëtt eréischt mam Haken. D'Dreckskëscht läscht de Produit a bréngt dech zeréck op d'Lëscht.
 
@@ -164,6 +165,40 @@ Wann's de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lësch
 
 D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem Buttek e Beräich vu mindestens 100 bis 150 m.
 
+## Gesondheets-Check
+
+De Gesondheets-Check warnt dech, wann e Produkt eppes dran huet, wat's de vermeide wëlls: ze vill Zocker oder Salz, en Allergen oder en Zousazstoff. En ass fir Leit mat Diabetes, Allergien oder anere Bedierfnisser beim Iessen geduecht. Alles ass aus, bis's de et ënner **Astellungen > Gesondheets-Check** uschalts.
+
+### Wat e kucke kann
+
+| Wat | Méiglechkeeten |
+| --- | --- |
+| Zocker, Salz, Fett, gesättegt Fettsaieren | Eent uschalten, dann **Warnen, wann** wielen: Enthält iwwerhaapt, Mëttel oder héich, Héich (standardméisseg), oder Méi wéi eng Zuel Gramm pro 100 g |
+| Allergenen | Haak der vun de 14 Allergenen un, déi an der EU op der Etikett stoe mussen. **Och bei Spuere warnen** (standardméisseg un) warnt och, wann en ugehaakten Allergen just ënner „Kann Spuere enthalen vun" steet |
+| Zousazstoffer | Haak déi heefegst un (Faarfstoffer, Konservéierungsstoffer, Séissstoffer ...) oder tipp aner E-Nummeren an, wéi E330. E150 deckt E150a bis E150d of |
+
+Niddreg, mëttel an héich ginn no de britesche „Verkéiersluucht"-Wäerter, déi Open Food Facts och benotzt. Fir Zocker: niddreg bis 5 g, héich iwwer 22,5 g pro 100 g. Fir Gedrénks gëllt d'Halschent, pro 100 ml.
+
+### Wéini e warnt
+
+- Wann's de e Produkt op d'Lëscht setz (vun 0 aus mam Knäppchen **+**), a wann's de et am Buttek ofhaaks oder scanns. Eng Fënster weist d'Warnungen: **Trotzdeem weider** mécht weider, **Ofbriechen** hält op.
+- Produkter mat enger Warnung weisen e klengt rout Warnzeechen an den Tabs Lëscht a Produkter an an der Produktlëscht vun engem Buttek.
+- D'Säit vum Produkt huet en Deel **Gesondheet** mat deem, wat bekannt ass: Nährwäerter mat hirer Astufung, Allergenen, Spueren an Zousazstoffer. Wat's de kucks, steet als éischt, a rout.
+
+### Wou d'Donnéeë hierkommen
+
+D'Gesondheetsdonnéeë kommen vun Open Food Facts, wann's de e Barcode nokucks. Fräiwëlleger ginn se an, si kënnen also feelen oder falsch sinn. „Onbekannt" heescht, datt keen se aginn huet, net datt d'Produkt ouni Risiko ass. Shopp-y ass keen medezinesche Rot: kuck ëmmer op d'Etikett.
+
+Wann Open Food Facts e Produkt net kennt, maach **Gesondheet** ënnen op senger Säit fir z'änneren op a gëff d'Wäerter oder Allergenen selwer an.
+
+### Um neiste Stand bleiwen
+
+**Produktdonnéeën aktualiséieren** (standardméisseg all Woch, all Dag, oder aus) aktualiséiert Produkter mat Barcode iwwer Open Food Facts, just am WLAN. Den Numm, d'Foto, de Link an d'Gesondheetsdonnéeë ginn aktualiséiert, mee ni e Feld, dat's de mat der Hand geännert hues.
+
+Fir e Produkt direkt ze aktualiséieren, tipp op der Säit fir z'änneren op d'Lupp nieft sengem Barcode. All Ännerung gëtt mam alen an dem neie Wäert opgelëscht; Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt.
+
+Nimm, Fotoen a Linke vu Produkter, déi virum Gesondheets-Check ugeluecht goufen, zielen als mat der Hand geännert.
+
 ## Astellungen
 
 | Deel | Astellung | Standard |
@@ -182,6 +217,7 @@ D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem 
 | Katalog | Kategorien (Numm + Symbol) an Eenheeten | |
 | Backupen | Späicherplazen, Zäitplang, Zerécksetzen (kuck Backupen) | |
 | Updaten | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
+| Gesondheets-Check | Wouvir gewarnt soll ginn, a wéi dacks d'Produktdonnéeën aktualiséiert ginn (kuck Gesondheets-Check) | Alles aus, all Woch aktualiséieren |
 | Iwwer | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
 
 All d'Astellunge kommen an de Backup, ausser d'Späicherplaze vun de Backupe selwer.
