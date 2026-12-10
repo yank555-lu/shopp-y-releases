@@ -193,7 +193,7 @@ If Open Food Facts doesn't know a product, open **Health** at the bottom of its 
 
 ### Keeping it up to date
 
-**Refresh product data** (every week by default, every day, or off) updates products that have a barcode from Open Food Facts, on Wi-Fi only. It updates the name, photo, link and health data, but never a field you changed by hand.
+**Refresh product data** (every week by default, every day, or off) updates products that have a barcode from Open Food Facts, on Wi-Fi only. It updates the name, photo, link and health data, but never a field you changed by hand. **Refresh now** does it right away, on any connection, and shows how far along it is.
 
 To refresh one product now, tap the magnifier next to its barcode on the edit page. Each change is listed with its old and new value; fields you changed by hand start unticked.
 
