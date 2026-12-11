@@ -169,6 +169,10 @@ Les alertes ne sont pas plus précises que la position du téléphone : donnez �
 
 La veille santé vous avertit quand un produit contient quelque chose que vous voulez éviter : trop de sucre ou de sel, un allergène ou un additif. Elle s'adresse aux personnes diabétiques, allergiques ou suivant un régime. Tout est désactivé tant que vous ne l'activez pas dans **Paramètres > Veille santé**.
 
+> **Important:** La veille santé est une aide pratique, pas un outil de sécurité. Toutes les données de santé (valeurs nutritionnelles, allergènes, traces et additifs) viennent d'Open Food Facts, une base de données ouverte remplie par des bénévoles. Elles peuvent être manquantes, périmées ou fausses, et chaque avertissement de l'application repose sur elles. L'absence d'avertissement ne signifie jamais qu'un produit est sans danger. Shopp-y n'est pas un avis médical et ne remplace ni l'étiquette, ni votre médecin, ni votre diététicien. L'application est fournie telle quelle, sans aucune garantie, et ses auteurs déclinent toute responsabilité pour les décisions prises avec elle.
+
+Quand vous activez la première option (aussi après avoir tout désactivé), Shopp-y affiche ce texte et vous demande de toucher **J'ai compris**.
+
 ### Ce qu'elle peut surveiller
 
 | Quoi | Options |
