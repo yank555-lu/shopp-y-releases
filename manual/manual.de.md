@@ -115,7 +115,7 @@ Mit **+** legst du ein Produkt an. Felder:
 
 Bei einem neuen Produkt füllt das Nachschlagen leere Felder sofort, und ein Fenster listet die Felder auf, in denen schon etwas anderes steht. Bei einem vorhandenen Produkt listet das Fenster jede Änderung auf, auch die Gesundheitsdaten, mit altem und neuem Wert (leere Felder zeigen „–“). Von Hand geänderte Felder sind zunächst nicht angehakt, die anderen schon. Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten. Bei Produkten mit Barcode erscheinen von Hand geänderte Werte in der Akzentfarbe mit einem kleinen Kritzel-Stift (Fotos bekommen einen dünnen Rahmen), auf der Bearbeiten-Seite und der Produktseite; ein Hinweis „manuell eingegeben“ unten erklärt das Zeichen. Produkte, deren Barcode Open Food Facts nicht kennt, bekommen keine Markierungen; ihre Seite zeigt „Nicht in Open Food Facts“ unter dem Barcode, und die wöchentliche Aktualisierung prüft weiter. Übernimmst du einen Wert wieder aus Open Food Facts, verschwindet die Markierung.
 
-Fotos werden auf höchstens 1024 Pixel verkleinert und als JPEG gespeichert, damit sie wenig Platz brauchen. Gespeichert wird erst mit dem Häkchen. Der Mülleimer löscht das Produkt und bringt dich zur Liste zurück.
+Fotos werden auf höchstens 1024 Pixel verkleinert und als JPEG gespeichert, damit sie wenig Platz brauchen. Gespeichert wird erst mit dem Häkchen; gehst du mit ungespeicherten Änderungen zurück, fragt die App, ob sie verworfen werden sollen (auch bei Geschäften). Der Mülleimer löscht das Produkt und bringt dich zur Liste zurück.
 
 ### Automatisch kaufen
 
