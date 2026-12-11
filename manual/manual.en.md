@@ -169,6 +169,10 @@ Alerts are only as precise as the phone's location: give a shop a zone of at lea
 
 Health watch warns you when a product has something you want to avoid: too much sugar or salt, an allergen or an additive. It is meant for people with diabetes, allergies or other dietary needs. Everything is off until you switch it on in **Settings > Health watch**.
 
+> **Important:** Health watch is a convenience, not a safety tool. All health data (nutrition values, allergens, traces and additives) comes from Open Food Facts, an open database filled in by volunteers. It can be missing, out of date or wrong, and every warning the app gives is based on it. A missing warning never means a product is safe. Shopp-y is not medical advice and doesn't replace the label, your doctor or your dietitian. The app is provided as is, without any warranty, and its authors accept no liability for decisions made with it.
+
+When you switch the first thing on (also after everything was off), Shopp-y shows this text and asks you to tap **I understand**.
+
 ### What it can watch
 
 | What | Options |
