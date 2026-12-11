@@ -217,6 +217,7 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Display | Light, dark, black, or follow system | Follow system |
 | Display | When the system is dark, use: dark or black (only with follow system) | Dark |
 | Display | Orientation: auto-rotate, portrait, landscape 90°, landscape 270° | Auto-rotate |
+| Display | Date format: automatic (by language; Luxembourgish uses DD/MM/YYYY), DD/MM/YYYY, DD.MM.YYYY, YYYY-MM-DD, MM/DD/YYYY | Automatic |
 | Display | Colors from wallpaper (Android 12+) | Off |
 | Display | English, French, German, Luxembourgish, Italian, or follow system (Android 13+) | Follow system |
 | Display | Starting sort of the List, Products and Shops tabs; grouped views start expanded or collapsed | Category, Grouped (expanded), Distance |
