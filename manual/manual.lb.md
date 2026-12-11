@@ -273,3 +273,4 @@ All Späicherplaz weist, wéini de leschte Backup geklappt huet, oder firwat net
 - **Net geplangten Ankaf:** am Tab Lëscht scannen; e gëtt schonn ofgehaakt derbäigesat, an d'App bitt un, de Buttek ze verlinken, an deem's de bass.
 - **Artikele fannen, wou eppes feelt**, un der rouder Zeil **Feelt** am Tab Artikelen, oder se sichen.
 - **Neien Handy:** Shopp-y installéieren, de leschte Backup mat **Enger Datei...** zerécksetzen, dann d'Späicherplazen nei ariichten.
+- **No engem Ofstuerz:** beim nächste Start weist Shopp-y, wat schifgaangen ass. Tipp op **Kopéieren** a schéck d'Detailer weider, fir datt de Feeler gefléckt ka ginn. Vu sech aus gëtt näischt geschéckt.
