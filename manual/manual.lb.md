@@ -14,7 +14,7 @@ Duerno updatet d'App sech eleng. Se kuckt no enger neier Versioun, wann's de se 
 
 ### Den éischte Start
 
-E kuerze Rondgang (7 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'Lëscht, automatesch kaafen, Benoriichtegungen a Backupen. Du kanns en ëmmer erëm iwwer **Astellungen > Updates & Info > Rondgang nacheemol uweisen** kucken. Dëst Handbuch geet iwwer **Astellungen > Updates & Info > Benotzerhandbuch** op.
+E kuerze Rondgang (9 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'Lëscht, automatesch kaafen, Gesondheet, Benoriichtegungen, Astellungen a Backupen. Du kanns en ëmmer erëm iwwer **Astellungen > Updates & Info > Rondgang nacheemol uweisen** kucken. Dëst Handbuch geet iwwer **Astellungen > Updates & Info > Benotzerhandbuch** op.
 
 ### Déi véier Tabs
 
