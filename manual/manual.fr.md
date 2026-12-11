@@ -217,6 +217,7 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Affichage | Clair, sombre, noir, ou suivre le système | Suivre le système |
 | Affichage | Quand le système est en mode sombre, utiliser : sombre ou noir (seulement avec suivre le système) | Sombre |
 | Affichage | Orientation : rotation automatique, portrait, paysage 90°, paysage 270° | Rotation automatique |
+| Affichage | Format de date : automatique (selon la langue ; le luxembourgeois utilise JJ/MM/AAAA), JJ/MM/AAAA, JJ.MM.AAAA, AAAA-MM-JJ, MM/JJ/AAAA | Automatique |
 | Affichage | Couleurs du fond d'écran (Android 12+) | Désactivé |
 | Affichage | Anglais, français, allemand, luxembourgeois, italien, ou suivre le système (Android 13+) | Suivre le système |
 | Affichage | Tri de départ des onglets Liste, Produits et Magasins ; les vues groupées démarrent ouvertes ou repliées | Catégorie, Groupé (ouvert), Distance |
