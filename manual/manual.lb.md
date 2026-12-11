@@ -113,7 +113,7 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Automatesch kaafen | Kuck hei ënnendrënner |
 | Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheet) |
 
-Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer.
+Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer. Bei Artikelen mat Barcode stinn d'Wäerter, déi's de mat der Hand geännert hues, an der Akzentfaarf mat engem klenge Bläistëft (Fotoe kréien en dënnen Rumm), op der Säit fir z'änneren an op der Artikelsäit. Wann's de e Wäert erëm vun Open Food Facts iwwerhëls, verschwënnt d'Markéierung.
 
 Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou datt se wéineg Plaz brauchen. Gespäichert gëtt eréischt mam Haken. D'Dreckskëscht läscht den Artikel a bréngt dech zeréck op d'Lëscht.
 
