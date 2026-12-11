@@ -113,7 +113,7 @@ The **+** button adds a product. Fields:
 | Auto-buy | See below |
 | Health | Sugars, salt, fat, saturated fat, drink, allergens, traces, additives. Filled in by the lookup; fill in or correct by hand (see Health watch) |
 
-For a new product, a barcode lookup fills empty fields straight away, and a popup lists the fields that already hold something different. For a product that already exists, the popup lists every change, health data included, with its old and new value (empty fields show "–"). Fields you changed by hand start unticked, the others ticked. Cancel keeps your values; the barcode itself is always kept. For products with a barcode, values you changed by hand are shown in the accent colour with a small pen-scribble mark (photos get a thin frame), on the edit page and the product page; a note "entered manually" at the bottom explains the mark. Taking a value from Open Food Facts again removes the mark.
+For a new product, a barcode lookup fills empty fields straight away, and a popup lists the fields that already hold something different. For a product that already exists, the popup lists every change, health data included, with its old and new value (empty fields show "–"). Fields you changed by hand start unticked, the others ticked. Cancel keeps your values; the barcode itself is always kept. For products with a barcode, values you changed by hand are shown in the accent colour with a small pen-scribble mark (photos get a thin frame), on the edit page and the product page; a note "entered manually" at the bottom explains the mark. Products whose barcode Open Food Facts doesn't know get no marks; their page says "Not in Open Food Facts" under the barcode, and the weekly refresh keeps checking. Taking a value from Open Food Facts again removes the mark.
 
 Photos are scaled to at most 1024 px and saved as JPEG, so they take little space. Nothing is saved until you tap the checkmark. The bin icon deletes the product and returns to the list.
 
@@ -259,7 +259,7 @@ Add as many as you like in **Settings > Backups > Add destination**; every backu
 
 In the restore list, backups made after a change are marked "(after a change)".
 
-Each destination shows when its last backup worked, or why it failed.
+Each destination shows when its last daily backup and its last backup after changes worked, or why the last one failed. In a destination you can tick which automatic backups go there: **Daily backup** and/or **Back up after changes** (both on by default), for example only nightly backups for a home server that is out of reach during the day. **Back up now** always goes to every active destination.
 
 ### Restoring
 
