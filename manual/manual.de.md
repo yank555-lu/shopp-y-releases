@@ -113,7 +113,7 @@ Mit **+** legst du ein Produkt an. Felder:
 | Automatisch kaufen | Siehe unten |
 | Gesundheit | Zucker, Salz, Fett, gesättigte Fettsäuren, Getränk, Allergene, Spuren, Zusatzstoffe. Vom Nachschlagen ausgefüllt; von Hand ergänzen oder korrigieren (siehe Gesundheits-Check) |
 
-Bei einem neuen Produkt füllt das Nachschlagen leere Felder sofort, und ein Fenster listet die Felder auf, in denen schon etwas anderes steht. Bei einem vorhandenen Produkt listet das Fenster jede Änderung auf, auch die Gesundheitsdaten, mit altem und neuem Wert (leere Felder zeigen „–“). Von Hand geänderte Felder sind zunächst nicht angehakt, die anderen schon. Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten.
+Bei einem neuen Produkt füllt das Nachschlagen leere Felder sofort, und ein Fenster listet die Felder auf, in denen schon etwas anderes steht. Bei einem vorhandenen Produkt listet das Fenster jede Änderung auf, auch die Gesundheitsdaten, mit altem und neuem Wert (leere Felder zeigen „–“). Von Hand geänderte Felder sind zunächst nicht angehakt, die anderen schon. Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten. Bei Produkten mit Barcode erscheinen von Hand geänderte Werte in der Akzentfarbe mit einem kleinen Stift (Fotos bekommen einen dünnen Rahmen), auf der Bearbeiten-Seite und der Produktseite. Übernimmst du einen Wert wieder aus Open Food Facts, verschwindet die Markierung.
 
 Fotos werden auf höchstens 1024 Pixel verkleinert und als JPEG gespeichert, damit sie wenig Platz brauchen. Gespeichert wird erst mit dem Häkchen. Der Mülleimer löscht das Produkt und bringt dich zur Liste zurück.
 
