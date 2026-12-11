@@ -113,7 +113,7 @@ The **+** button adds a product. Fields:
 | Auto-buy | See below |
 | Health | Sugars, salt, fat, saturated fat, drink, allergens, traces, additives. Filled in by the lookup; fill in or correct by hand (see Health watch) |
 
-For a new product, a barcode lookup fills empty fields straight away, and a popup lists the fields that already hold something different. For a product that already exists, the popup lists every change, health data included, with its old and new value (empty fields show "–"). Fields you changed by hand start unticked, the others ticked. Cancel keeps your values; the barcode itself is always kept. For products with a barcode, values you changed by hand are shown in the accent colour with a small pencil (photos get a thin frame), on the edit page and the product page. Taking a value from Open Food Facts again removes the mark.
+For a new product, a barcode lookup fills empty fields straight away, and a popup lists the fields that already hold something different. For a product that already exists, the popup lists every change, health data included, with its old and new value (empty fields show "–"). Fields you changed by hand start unticked, the others ticked. Cancel keeps your values; the barcode itself is always kept. For products with a barcode, values you changed by hand are shown in the accent colour with a small pen-scribble mark (photos get a thin frame), on the edit page and the product page; a note "entered manually" at the bottom explains the mark. Taking a value from Open Food Facts again removes the mark.
 
 Photos are scaled to at most 1024 px and saved as JPEG, so they take little space. Nothing is saved until you tap the checkmark. The bin icon deletes the product and returns to the list.
 
