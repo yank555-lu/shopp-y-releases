@@ -273,3 +273,4 @@ Jeder Speicherort zeigt, wann die letzte Sicherung geklappt hat oder warum sie f
 - **Ungeplanter Kauf:** im Tab Liste scannen; es wird schon abgehakt hinzugefügt, mit dem Angebot, das Geschäft zu verknüpfen, in dem du bist.
 - **Unvollständige Produkte finden** an der roten Zeile **Fehlt** im Tab Produkte, oder danach suchen.
 - **Neues Handy:** Shopp-y installieren, die letzte Sicherung mit **Einer Datei...** wiederherstellen, dann die Speicherorte neu einrichten.
+- **Nach einem Absturz:** beim nächsten Start zeigt Shopp-y, was schiefgelaufen ist. Tippe auf **Kopieren** und schick die Angaben weiter, damit der Fehler behoben werden kann. Von selbst wird nichts gesendet.
