@@ -115,7 +115,7 @@ Il pulsante **+** aggiunge un prodotto. Campi:
 
 Per un nuovo prodotto, la ricerca riempie subito i campi vuoti, e una finestra elenca i campi che contengono già qualcos'altro. Per un prodotto esistente, la finestra elenca ogni modifica, dati di salute compresi, con il valore vecchio e quello nuovo (i campi vuoti mostrano "–"). I campi modificati a mano partono non spuntati, gli altri spuntati. Annulla mantiene i tuoi valori; il codice a barre viene sempre mantenuto. Per i prodotti con codice a barre, i valori modificati a mano appaiono nel colore d'accento con un piccolo segno di penna che scarabocchia (le foto hanno una cornice sottile), nella pagina di modifica e in quella del prodotto; una nota "inserito manualmente" in fondo spiega il segno. I prodotti il cui codice a barre non è noto a Open Food Facts non hanno segni; la loro pagina mostra "Non presente in Open Food Facts" sotto il codice a barre, e l'aggiornamento settimanale continua a controllare. Riprendere un valore da Open Food Facts toglie il segno.
 
-Le foto vengono ridotte a massimo 1024 pixel e salvate in JPEG, così occupano poco spazio. Niente viene salvato finché non tocchi la spunta. Il cestino elimina il prodotto e torna all'elenco.
+Le foto vengono ridotte a massimo 1024 pixel e salvate in JPEG, così occupano poco spazio. Niente viene salvato finché non tocchi la spunta; tornando indietro con modifiche non salvate, l'app chiede se annullarle (anche per i negozi). Il cestino elimina il prodotto e torna all'elenco.
 
 ### Acquisto automatico
 
