@@ -113,7 +113,7 @@ Le bouton **+** ajoute un produit. Champs :
 | Achat automatique | Voir ci-dessous |
 | Santé | Sucres, sel, matières grasses, acides gras saturés, boisson, allergènes, traces, additifs. Remplis par la recherche ; à compléter ou corriger à la main (voir Veille santé) |
 
-La recherche remplit tout de suite les champs vides. Quand un champ contient déjà autre chose, une fenêtre liste chaque changement avec l'ancienne et la nouvelle valeur. Les champs modifiés à la main sont décochés au départ, les autres cochés. Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé.
+Pour un nouveau produit, la recherche remplit tout de suite les champs vides, et une fenêtre liste les champs qui contiennent déjà autre chose. Pour un produit existant, la fenêtre liste chaque changement, données de santé comprises, avec l'ancienne et la nouvelle valeur (un champ vide affiche « – »). Les champs modifiés à la main sont décochés au départ, les autres cochés. Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé.
 
 Les photos sont réduites à 1024 pixels maximum et enregistrées en JPEG, pour prendre peu de place. Rien n'est enregistré avant de toucher la coche. La corbeille supprime le produit et vous ramène à la liste.
 
