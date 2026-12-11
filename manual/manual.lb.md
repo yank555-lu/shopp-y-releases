@@ -113,7 +113,7 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Automatesch kaafen | Kuck hei ënnendrënner |
 | Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; manuell ergänzen oder verbesseren (kuck Gesondheet) |
 
-Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de manuell geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer. Bei Artikelen mat Barcode stinn d'Wäerter, déi's de manuell geännert hues, an der Akzentfaarf mat engem klenge Bic, dee krizzelt (Fotoe kréien en dënnen Rumm), op der Säit fir z'änneren an op der Artikelsäit; en Hiweis „manuell agin“ ënnen erkläert d'Zeechen. Wann's de e Wäert erëm vun Open Food Facts iwwerhëls, verschwënnt d'Markéierung.
+Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de manuell geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer. Bei Artikelen mat Barcode stinn d'Wäerter, déi's de manuell geännert hues, an der Akzentfaarf mat engem klenge Bic, dee krizzelt (Fotoe kréien en dënnen Rumm), op der Säit fir z'änneren an op der Artikelsäit; en Hiweis „manuell agin“ ënnen erkläert d'Zeechen. Artikelen, deenen hire Barcode Open Food Facts net kennt, kréie keng Markéierungen; op hirer Säit steet „Net an Open Food Facts“ ënner dem Barcode, an d'wëchentlech Aktualiséierung kuckt weider no. Wann's de e Wäert erëm vun Open Food Facts iwwerhëls, verschwënnt d'Markéierung.
 
 Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou datt se wéineg Plaz brauchen. Gespäichert gëtt eréischt mam Haken. D'Dreckskëscht läscht den Artikel a bréngt dech zeréck op d'Lëscht.
 
@@ -259,7 +259,7 @@ Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > S
 
 An der Lëscht fir zeréckzesetzen sinn d'Backupen no enger Ännerung mat „(no enger Ännerung)" markéiert.
 
-All Späicherplaz weist, wéini de leschte Backup geklappt huet, oder firwat net.
+All Späicherplaz weist, wéini de leschten deegleche Backup an de leschte Backup no Ännerungen geklappt hunn, oder firwat de leschte net geklappt huet. An enger Späicherplaz kanns de ukräizen, wéi eng automatesch Backupen dohi ginn: **All Dag e Backup** an/oder **No Ännerungen sécheren** (allebéid standardméisseg un), z. B. just d'Backupen an der Nuecht fir e Server doheem, deen een iwwer Dag net erreeche kann. **Elo sécheren** geet ëmmer op all aktiv Späicherplazen.
 
 ### Zerécksetzen
 
