@@ -113,7 +113,7 @@ Le bouton **+** ajoute un produit. Champs :
 | Achat automatique | Voir ci-dessous |
 | Santé | Sucres, sel, matières grasses, acides gras saturés, boisson, allergènes, traces, additifs. Remplis par la recherche ; à compléter ou corriger à la main (voir Veille santé) |
 
-Pour un nouveau produit, la recherche remplit tout de suite les champs vides, et une fenêtre liste les champs qui contiennent déjà autre chose. Pour un produit existant, la fenêtre liste chaque changement, données de santé comprises, avec l'ancienne et la nouvelle valeur (un champ vide affiche « – »). Les champs modifiés à la main sont décochés au départ, les autres cochés. Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé. Pour les produits avec code-barres, les valeurs modifiées à la main apparaissent dans la couleur d'accent avec une petite marque de stylo qui gribouille (les photos ont un fin cadre), sur la page de modification et la page du produit ; une note « saisi manuellement » en bas explique la marque. Reprendre une valeur d'Open Food Facts enlève la marque.
+Pour un nouveau produit, la recherche remplit tout de suite les champs vides, et une fenêtre liste les champs qui contiennent déjà autre chose. Pour un produit existant, la fenêtre liste chaque changement, données de santé comprises, avec l'ancienne et la nouvelle valeur (un champ vide affiche « – »). Les champs modifiés à la main sont décochés au départ, les autres cochés. Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé. Pour les produits avec code-barres, les valeurs modifiées à la main apparaissent dans la couleur d'accent avec une petite marque de stylo qui gribouille (les photos ont un fin cadre), sur la page de modification et la page du produit ; une note « saisi manuellement » en bas explique la marque. Les produits dont Open Food Facts ne connaît pas le code-barres n'ont pas de marques ; leur page indique « Absent d'Open Food Facts » sous le code-barres, et l'actualisation hebdomadaire continue de vérifier. Reprendre une valeur d'Open Food Facts enlève la marque.
 
 Les photos sont réduites à 1024 pixels maximum et enregistrées en JPEG, pour prendre peu de place. Rien n'est enregistré avant de toucher la coche. La corbeille supprime le produit et vous ramène à la liste.
 
@@ -259,7 +259,7 @@ Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une
 
 Dans la liste de restauration, les sauvegardes faites après une modification sont marquées « (après une modification) ».
 
-Chaque destination indique quand sa dernière sauvegarde a réussi, ou pourquoi elle a échoué.
+Chaque destination indique quand sa dernière sauvegarde quotidienne et sa dernière sauvegarde après modifications ont réussi, ou pourquoi la dernière a échoué. Dans une destination, vous pouvez cocher quelles sauvegardes automatiques y vont : **Sauvegarde quotidienne** et/ou **Sauvegarder après les modifications** (les deux cochées par défaut), par exemple seulement les sauvegardes de nuit pour un serveur à la maison injoignable la journée. **Sauvegarder maintenant** va toujours vers toutes les destinations actives.
 
 ### Restaurer
 
