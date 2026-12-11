@@ -217,6 +217,7 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Visualizzazione | Chiaro, scuro, nero o segui il sistema | Segui il sistema |
 | Visualizzazione | Quando il sistema è scuro, usa: scuro o nero (solo con segui il sistema) | Scuro |
 | Visualizzazione | Orientamento: rotazione automatica, verticale, orizzontale 90°, orizzontale 270° | Rotazione automatica |
+| Visualizzazione | Formato data: automatico (secondo la lingua; il lussemburghese usa GG/MM/AAAA), GG/MM/AAAA, GG.MM.AAAA, AAAA-MM-GG, MM/GG/AAAA | Automatico |
 | Visualizzazione | Colori dallo sfondo (Android 12+) | Disattivato |
 | Visualizzazione | Inglese, francese, tedesco, lussemburghese, italiano o segui il sistema (Android 13+) | Segui il sistema |
 | Visualizzazione | Ordinamento iniziale delle schede Lista, Prodotti e Negozi; le viste raggruppate partono aperte o chiuse | Categoria, Raggruppato (aperto), Distanza |
