@@ -115,7 +115,7 @@ The **+** button adds a product. Fields:
 
 For a new product, a barcode lookup fills empty fields straight away, and a popup lists the fields that already hold something different. For a product that already exists, the popup lists every change, health data included, with its old and new value (empty fields show "–"). Fields you changed by hand start unticked, the others ticked. Cancel keeps your values; the barcode itself is always kept. For products with a barcode, values you changed by hand are shown in the accent colour with a small pen-scribble mark (photos get a thin frame), on the edit page and the product page; a note "entered manually" at the bottom explains the mark. Products whose barcode Open Food Facts doesn't know get no marks; their page says "Not in Open Food Facts" under the barcode, and the weekly refresh keeps checking. Taking a value from Open Food Facts again removes the mark.
 
-Photos are scaled to at most 1024 px and saved as JPEG, so they take little space. Nothing is saved until you tap the checkmark. The bin icon deletes the product and returns to the list.
+Photos are scaled to at most 1024 px and saved as JPEG, so they take little space. Nothing is saved until you tap the checkmark; going back with unsaved changes asks whether to discard them (shop pages too). The bin icon deletes the product and returns to the list.
 
 ### Auto-buy
 
