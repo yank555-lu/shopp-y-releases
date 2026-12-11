@@ -273,3 +273,4 @@ Each destination shows when its last backup worked, or why it failed.
 - **Unplanned buy:** scan it from the List tab and it is added already picked up, with an offer to link the shop you're in.
 - **Find incomplete products** by the red **Missing** line in the Products tab, or search for them.
 - **Moving to a new phone:** install Shopp-y, restore the latest backup with **A file...**, then add your backup destinations again.
+- **After a crash:** the next time Shopp-y starts, it shows what went wrong. Tap **Copy** and send the details along, so the problem can be fixed. Nothing is sent by itself.
