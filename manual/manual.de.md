@@ -113,7 +113,7 @@ Mit **+** legst du ein Produkt an. Felder:
 | Automatisch kaufen | Siehe unten |
 | Gesundheit | Zucker, Salz, Fett, gesättigte Fettsäuren, Getränk, Allergene, Spuren, Zusatzstoffe. Vom Nachschlagen ausgefüllt; von Hand ergänzen oder korrigieren (siehe Gesundheits-Check) |
 
-Bei einem neuen Produkt füllt das Nachschlagen leere Felder sofort, und ein Fenster listet die Felder auf, in denen schon etwas anderes steht. Bei einem vorhandenen Produkt listet das Fenster jede Änderung auf, auch die Gesundheitsdaten, mit altem und neuem Wert (leere Felder zeigen „–“). Von Hand geänderte Felder sind zunächst nicht angehakt, die anderen schon. Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten. Bei Produkten mit Barcode erscheinen von Hand geänderte Werte in der Akzentfarbe mit einem kleinen Kritzel-Stift (Fotos bekommen einen dünnen Rahmen), auf der Bearbeiten-Seite und der Produktseite; ein Hinweis „manuell eingegeben“ unten erklärt das Zeichen. Übernimmst du einen Wert wieder aus Open Food Facts, verschwindet die Markierung.
+Bei einem neuen Produkt füllt das Nachschlagen leere Felder sofort, und ein Fenster listet die Felder auf, in denen schon etwas anderes steht. Bei einem vorhandenen Produkt listet das Fenster jede Änderung auf, auch die Gesundheitsdaten, mit altem und neuem Wert (leere Felder zeigen „–“). Von Hand geänderte Felder sind zunächst nicht angehakt, die anderen schon. Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten. Bei Produkten mit Barcode erscheinen von Hand geänderte Werte in der Akzentfarbe mit einem kleinen Kritzel-Stift (Fotos bekommen einen dünnen Rahmen), auf der Bearbeiten-Seite und der Produktseite; ein Hinweis „manuell eingegeben“ unten erklärt das Zeichen. Produkte, deren Barcode Open Food Facts nicht kennt, bekommen keine Markierungen; ihre Seite zeigt „Nicht in Open Food Facts“ unter dem Barcode, und die wöchentliche Aktualisierung prüft weiter. Übernimmst du einen Wert wieder aus Open Food Facts, verschwindet die Markierung.
 
 Fotos werden auf höchstens 1024 Pixel verkleinert und als JPEG gespeichert, damit sie wenig Platz brauchen. Gespeichert wird erst mit dem Häkchen. Der Mülleimer löscht das Produkt und bringt dich zur Liste zurück.
 
@@ -259,7 +259,7 @@ Füge unter **Einstellungen > Sicherungen > Speicherort hinzufügen** so viele h
 
 In der Liste zum Wiederherstellen sind Sicherungen nach einer Änderung mit „(nach einer Änderung)" markiert.
 
-Jeder Speicherort zeigt, wann die letzte Sicherung geklappt hat oder warum sie fehlschlug.
+Jeder Speicherort zeigt, wann die letzte tägliche Sicherung und die letzte Sicherung nach Änderungen geklappt haben, oder warum die letzte fehlschlug. In einem Speicherort kannst du ankreuzen, welche automatischen Sicherungen dorthin gehen: **Tägliche Sicherung** und/oder **Nach Änderungen sichern** (beide standardmäßig an), zum Beispiel nur nächtliche Sicherungen für einen Server zu Hause, der tagsüber nicht erreichbar ist. **Jetzt sichern** geht immer an alle aktiven Speicherorte.
 
 ### Wiederherstellen
 
