@@ -217,6 +217,7 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Ansicht | Hell, dunkel, schwarz oder System folgen | System folgen |
 | Ansicht | Wenn das System dunkel ist, verwende: dunkel oder schwarz (nur bei System folgen) | Dunkel |
 | Ansicht | Ausrichtung: automatisch drehen, Hochformat, Querformat 90°, Querformat 270° | Automatisch drehen |
+| Ansicht | Datumsformat: automatisch (nach Sprache; Luxemburgisch nutzt TT/MM/JJJJ), TT/MM/JJJJ, TT.MM.JJJJ, JJJJ-MM-TT, MM/TT/JJJJ | Automatisch |
 | Ansicht | Farben vom Hintergrundbild (ab Android 12) | Aus |
 | Ansicht | Englisch, Französisch, Deutsch, Luxemburgisch, Italienisch oder System folgen (ab Android 13) | System folgen |
 | Ansicht | Start-Sortierung der Tabs Liste, Produkte und Geschäfte; gruppierte Ansichten starten auf- oder zugeklappt | Kategorie, Gruppiert (aufgeklappt), Entfernung |
