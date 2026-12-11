@@ -273,3 +273,4 @@ Ogni destinazione mostra quando l'ultimo backup è riuscito, o perché è fallit
 - **Acquisto imprevisto:** scansionalo dalla scheda Lista; viene aggiunto già spuntato, con la proposta di collegarlo al negozio in cui sei.
 - **Trova i prodotti incompleti** dalla riga rossa **Manca** nella scheda Prodotti, o cercandoli.
 - **Nuovo telefono:** installa Shopp-y, ripristina l'ultimo backup con **Un file...**, poi reimposta le destinazioni di backup.
+- **Dopo un errore:** al prossimo avvio Shopp-y mostra cosa è andato storto. Tocca **Copia** e invia i dettagli, così il problema può essere risolto. Non viene inviato niente da solo.
