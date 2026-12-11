@@ -14,7 +14,7 @@ Ensuite, l'application se met à jour elle-même. Elle cherche une nouvelle vers
 
 ### Premier démarrage
 
-Une courte visite guidée (7 pages) présente l'essentiel : magasins, produits, liste, achat automatique, alertes et sauvegardes. Vous pouvez la revoir à tout moment via **Paramètres > Mises à jour et infos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > Mises à jour et infos > Mode d'emploi**.
+Une courte visite guidée (9 pages) présente l'essentiel : magasins, produits, liste, achat automatique, veille santé, alertes, paramètres et sauvegardes. Vous pouvez la revoir à tout moment via **Paramètres > Mises à jour et infos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > Mises à jour et infos > Mode d'emploi**.
 
 ### Les quatre onglets
 
