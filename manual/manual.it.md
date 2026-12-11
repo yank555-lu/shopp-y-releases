@@ -14,7 +14,7 @@ Poi l'app si aggiorna da sola. Cerca una nuova versione quando la apri (al massi
 
 ### Primo avvio
 
-Una breve visita guidata (7 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, avvisi e backup. Puoi rivederla quando vuoi da **Impostazioni > Aggiornamenti e info > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Aggiornamenti e info > Manuale d'uso**.
+Una breve visita guidata (9 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, controllo salute, avvisi, impostazioni e backup. Puoi rivederla quando vuoi da **Impostazioni > Aggiornamenti e info > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Aggiornamenti e info > Manuale d'uso**.
 
 ### Le quattro schede
 
