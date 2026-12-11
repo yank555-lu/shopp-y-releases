@@ -113,7 +113,7 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Automatesch kaafen | Kuck hei ënnendrënner |
 | Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheet) |
 
-D'Nokucke fëllt eidel Felder direkt aus. Wann an engem Feld schonn eppes anescht steet, weist eng Fënster all Ännerung mam alen an dem neie Wäert. Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer.
+Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer.
 
 Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou datt se wéineg Plaz brauchen. Gespäichert gëtt eréischt mam Haken. D'Dreckskëscht läscht den Artikel a bréngt dech zeréck op d'Lëscht.
 
