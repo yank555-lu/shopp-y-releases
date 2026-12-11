@@ -169,6 +169,10 @@ Benachrichtigungen sind nur so genau wie der Standort des Handys: Gib einem Gesc
 
 Der Gesundheits-Check warnt dich, wenn ein Produkt etwas enthält, das du meiden willst: zu viel Zucker oder Salz, ein Allergen oder einen Zusatzstoff. Er ist für Menschen mit Diabetes, Allergien oder anderen Ernährungsbedürfnissen gedacht. Alles ist aus, bis du es unter **Einstellungen > Gesundheits-Check** einschaltest.
 
+> **Wichtig:** Der Gesundheits-Check ist eine Hilfe, kein Sicherheitswerkzeug. Alle Gesundheitsdaten (Nährwerte, Allergene, Spuren und Zusatzstoffe) stammen von Open Food Facts, einer offenen Datenbank, die Freiwillige pflegen. Sie können fehlen, veraltet oder falsch sein, und jede Warnung der App beruht darauf. Fehlt eine Warnung, heißt das nie, dass ein Produkt unbedenklich ist. Shopp-y ist keine medizinische Beratung und ersetzt weder das Etikett noch deinen Arzt oder deine Ernährungsberatung. Die App wird ohne jede Gewähr bereitgestellt, und ihre Autoren übernehmen keine Haftung für Entscheidungen, die damit getroffen werden.
+
+Wenn du die erste Option einschaltest (auch nachdem alles aus war), zeigt Shopp-y diesen Text und bittet dich, auf **Verstanden** zu tippen.
+
 ### Was er prüfen kann
 
 | Was | Möglichkeiten |
