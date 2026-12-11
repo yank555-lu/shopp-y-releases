@@ -32,7 +32,7 @@ E kuerze Rondgang (9 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'L�
 | Standuert (beim Benotzen) | De Buttek erkennen, an deem's de bass, Distanzen, „Butteker an der Géigend" | D'Lëschte weisen all d'Butteker, keng Distanzen |
 | Standuert (ëmmer) | Butteks-Benoriichtegungen a Läschen, wann's de e Buttek verléiss | Keng Butteks-Benoriichtegungen |
 | Benoriichtegungen | Butteks-Benoriichtegungen, Update-Hiweiser | Keng Benoriichtegungen |
-| Onbekannt Appen installéieren | Updaten direkt aus der App installéieren | Nei Versioune mat der Hand installéieren |
+| Onbekannt Appen installéieren | Updaten direkt aus der App installéieren | Nei Versioune manuell installéieren |
 
 Fir Fotoen ze maachen a Barcoden ze scannen brauch d'App kee Kamera-Recht: Deng Kamera-App an d'Google-Play-Servicer maachen dat a ginn just d'Resultat zeréck.
 
@@ -111,9 +111,9 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Weblink | Fir Artikelen, déi's de online kéefs |
 | Ze kréien bei | All Buttek uhaken, wou et e gëtt |
 | Automatesch kaafen | Kuck hei ënnendrënner |
-| Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; mat der Hand ergänzen oder verbesseren (kuck Gesondheet) |
+| Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; manuell ergänzen oder verbesseren (kuck Gesondheet) |
 
-Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer. Bei Artikelen mat Barcode stinn d'Wäerter, déi's de mat der Hand geännert hues, an der Akzentfaarf mat engem klenge Bläistëft (Fotoe kréien en dënnen Rumm), op der Säit fir z'änneren an op der Artikelsäit. Wann's de e Wäert erëm vun Open Food Facts iwwerhëls, verschwënnt d'Markéierung.
+Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de manuell geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer. Bei Artikelen mat Barcode stinn d'Wäerter, déi's de manuell geännert hues, an der Akzentfaarf mat engem klenge Bläistëft (Fotoe kréien en dënnen Rumm), op der Säit fir z'änneren an op der Artikelsäit. Wann's de e Wäert erëm vun Open Food Facts iwwerhëls, verschwënnt d'Markéierung.
 
 Fotoe gi kleng gemaach, op héchstens 1024 Pixel, an als JPEG gespäichert, sou datt se wéineg Plaz brauchen. Gespäichert gëtt eréischt mam Haken. D'Dreckskëscht läscht den Artikel a bréngt dech zeréck op d'Lëscht.
 
@@ -140,7 +140,7 @@ E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De
 
 1. Tipp op **+** (oder op de Bläistëft op der Säit vun engem Buttek).
 2. Benotz **Buttek fannen** op OpenStreetMap: Tipp en Numm an, fir ronderëm dech ze sichen, oder tipp op de Standuert-Knäppchen fir Butteker no bei dir. Wann's de e Resultat auswiels, gi Numm, Adress a Standuert ausgefëllt.
-3. Oder fëll alles mat der Hand aus: d'Adress antippen, dann de Mëttelpunkt op der Kaart op d'Entrée zéien.
+3. Oder fëll alles manuell aus: d'Adress antippen, dann de Mëttelpunkt op der Kaart op d'Entrée zéien.
 4. De Beräich astellen: de Radius-Grëff op der Kaart zéien oder de Schiibregler benotzen (30 bis 2000 m, Standard 150 m).
 5. Wann's de wëlls, eng Foto derbäisetzen (maachen oder eraussichen) an d'**Benoriichtegungen** ausschalte fir Butteker, vun deenen's de keng wëlls.
 6. Mam Haken späicheren.
@@ -198,13 +198,13 @@ Wann Open Food Facts en Artikel net kennt, maach **Gesondheet** ënnen op senger
 
 ### Um neiste Stand bleiwen
 
-**Artikeldonnéeën aktualiséieren** (standardméisseg all Woch, all Dag, oder aus) aktualiséiert Artikele mat Barcode iwwer Open Food Facts, just am WLAN. Den Numm, d'Foto, de Link an d'Gesondheetsdonnéeë ginn aktualiséiert, mee ni e Feld, dat's de mat der Hand geännert hues. **Elo aktualiséieren** mécht dat direkt, iwwer all Verbindung, a weist, wéi wäit et ass.
+**Artikeldonnéeën aktualiséieren** (standardméisseg all Woch, all Dag, oder aus) aktualiséiert Artikele mat Barcode iwwer Open Food Facts, just am WLAN. Den Numm, d'Foto, de Link an d'Gesondheetsdonnéeë ginn aktualiséiert, mee ni e Feld, dat's de manuell geännert hues. **Elo aktualiséieren** mécht dat direkt, iwwer all Verbindung, a weist, wéi wäit et ass.
 
 Wiel den **Dag** (bei all Woch) an d'**Auerzäit**, standardméisseg Sonndes um 02:00. Wann den Handy dann net am WLAN ass, leeft et, soubal en et ass. Drënner stinn Datum an Auerzäit vun der leschter Aktualiséierung. Mat **Synchroniséierung** op „Och iwwer mobil Donnéeën“ waart se net op WLAN (et kënne Käschten entstoen).
 
-Fir en Artikel direkt ze aktualiséieren, tipp op der Säit fir z'änneren op d'Lupp nieft sengem Barcode. All Ännerung gëtt mam alen an dem neie Wäert opgelëscht; Felder, déi's de mat der Hand geännert hues, sinn am Ufank net ugehaakt.
+Fir en Artikel direkt ze aktualiséieren, tipp op der Säit fir z'änneren op d'Lupp nieft sengem Barcode. All Ännerung gëtt mam alen an dem neie Wäert opgelëscht; Felder, déi's de manuell geännert hues, sinn am Ufank net ugehaakt.
 
-Nimm, Fotoen a Linke vun Artikelen, déi virun dëser Funktioun ugeluecht goufen, zielen als mat der Hand geännert.
+Nimm, Fotoen a Linke vun Artikelen, déi virun dëser Funktioun ugeluecht goufen, zielen als manuell geännert.
 
 Wann ënner Gesondheet näischt ugeschalt ass, sinn d'Deeler Gesondheet op der Säit vum Artikel an op där fir z'änneren verstoppt. D'Gesondheetsdonnéeë bleiwe gespäichert a ginn ëmmer weider aktualiséiert, sou datt alles erëm do ass, soubal's de eppes uschalts.
 
