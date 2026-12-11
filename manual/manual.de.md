@@ -14,7 +14,7 @@ Danach aktualisiert sich die App selbst. Sie sucht beim Öffnen nach einer neuen
 
 ### Erster Start
 
-Ein kurzer Rundgang (7 Seiten) erklärt das Wichtigste: Geschäfte, Produkte, die Liste, automatisches Kaufen, Benachrichtigungen und Sicherungen. Du kannst ihn jederzeit über **Einstellungen > Updates & Info > Rundgang anzeigen** wiederholen. Diese Anleitung öffnet sich über **Einstellungen > Updates & Info > Bedienungsanleitung**.
+Ein kurzer Rundgang (9 Seiten) erklärt das Wichtigste: Geschäfte, Produkte, die Liste, automatisches Kaufen, Gesundheits-Check, Benachrichtigungen, Einstellungen und Sicherungen. Du kannst ihn jederzeit über **Einstellungen > Updates & Info > Rundgang anzeigen** wiederholen. Diese Anleitung öffnet sich über **Einstellungen > Updates & Info > Bedienungsanleitung**.
 
 ### Die vier Tabs
 
