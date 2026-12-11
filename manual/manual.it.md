@@ -169,6 +169,10 @@ Gli avvisi sono precisi quanto la posizione del telefono: dai a un negozio una z
 
 Il controllo salute ti avvisa quando un prodotto contiene qualcosa che vuoi evitare: troppo zucchero o sale, un allergene o un additivo. È pensato per chi ha il diabete, allergie o altre esigenze alimentari. Tutto è spento finché non lo attivi in **Impostazioni > Controllo salute**.
 
+> **Importante:** Il controllo salute è un aiuto pratico, non uno strumento di sicurezza. Tutti i dati sulla salute (valori nutrizionali, allergeni, tracce e additivi) provengono da Open Food Facts, una banca dati aperta compilata da volontari. Possono essere mancanti, non aggiornati o sbagliati, e ogni avviso dell'app si basa su di essi. L'assenza di un avviso non significa mai che un prodotto sia sicuro. Shopp-y non è un parere medico e non sostituisce l'etichetta, il tuo medico o il tuo dietologo. L'app è fornita così com'è, senza alcuna garanzia, e i suoi autori declinano ogni responsabilità per le decisioni prese con essa.
+
+Quando attivi la prima opzione (anche dopo aver spento tutto), Shopp-y mostra questo testo e ti chiede di toccare **Ho capito**.
+
 ### Cosa può controllare
 
 | Cosa | Opzioni |
