@@ -169,6 +169,10 @@ D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem 
 
 Shopp-y kann dech warnen, wann en Artikel eppes dran huet, wat's de vermeide wëlls: ze vill Zocker oder Salz, en Allergen oder en Zousazstoff. Dat ass fir Leit mat Diabetes, Allergien oder anere Bedierfnisser beim Iessen geduecht. Alles ass aus, bis's de et ënner **Astellungen > Gesondheet** uschalts.
 
+> **Wichteg:** Gesondheetsmeldungen sinn eng Hëllef, keen Sécherheetsinstrument. All d'Gesondheetsdonnéeën (Nährwäerter, Allergenen, Spueren an Zousazstoffer) kommen vun Open Food Facts, enger oppener Datebank, déi vu Fräiwëllegen ausgefëllt gëtt. Si kënne feelen, al oder falsch sinn, an all Warnung vun der App baut drop op. Keng Warnung heescht ni, datt en Artikel ouni Risiko ass. Shopp-y ass kee medezinesche Rot an ersetzt weder d'Etikett, nach däin Dokter, nach deng Ernärungsberodung. D'App gëtt esou geliwwert, wéi se ass, ouni Garantie, an hir Auteuren iwwerhuelen keng Verantwortung fir Decisiounen, déi domat geholl ginn.
+
+Wann's de déi éischt Optioun uschalts (och nodeems alles aus war), weist Shopp-y dësen Text a freet dech, op **Verstanen** ze tippen.
+
 ### Wat gekuckt ka ginn
 
 | Wat | Méiglechkeeten |
