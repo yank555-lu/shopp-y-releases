@@ -273,3 +273,4 @@ Chaque destination indique quand sa dernière sauvegarde a réussi, ou pourquoi 
 - **Achat imprévu :** scannez-le depuis l'onglet Liste ; il est ajouté déjà coché, avec l'offre de le lier au magasin où vous êtes.
 - **Trouver les produits incomplets** grâce à la ligne rouge **Manque** dans l'onglet Produits, ou en les cherchant.
 - **Nouveau téléphone :** installez Shopp-y, restaurez la dernière sauvegarde avec **Un fichier...**, puis recréez vos destinations de sauvegarde.
+- **Après un plantage :** au démarrage suivant, Shopp-y montre ce qui s'est passé. Touchez **Copier** et envoyez les détails, pour que le problème puisse être corrigé. Rien n'est envoyé tout seul.
