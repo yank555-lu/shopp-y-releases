@@ -14,7 +14,7 @@ After that, the app updates itself. It looks for a new version when you open it 
 
 ### First start
 
-A short guided tour (7 pages) explains the main ideas: shops, products, the list, auto-buy, alerts and backups. You can rerun it any time from **Settings > Updates & about > Show the guided tour**. This manual opens from **Settings > Updates & about > User manual**.
+A short guided tour (9 pages) explains the main ideas: shops, products, the list, auto-buy, health watch, alerts, settings and backups. You can rerun it any time from **Settings > Updates & about > Show the guided tour**. This manual opens from **Settings > Updates & about > User manual**.
 
 ### The four tabs
 
