@@ -260,7 +260,7 @@ Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > S
 
 An der Lëscht fir zeréckzesetzen sinn d'Backupen no enger Ännerung mat „(no enger Ännerung)" markéiert.
 
-All Späicherplaz weist, wéini de leschten deegleche Backup an de leschte Backup no Ännerungen geklappt hunn, oder firwat de leschte net geklappt huet. An enger Späicherplaz kanns de ukräizen, wéi eng automatesch Backupen dohi ginn: **All Dag e Backup** an/oder **No Ännerungen sécheren** (allebéid standardméisseg un), z. B. just d'Backupen an der Nuecht fir e Server doheem, deen een iwwer Dag net erreeche kann. **Elo sécheren** geet ëmmer op all aktiv Späicherplazen.
+D'Feld **Zil** uewen an enger Späicherplaz weist de ganze Wee, wou hir Backupe higinn. All Späicherplaz weist, wéini de leschten deegleche Backup an de leschte Backup no Ännerungen geklappt hunn, oder firwat de leschte net geklappt huet. An enger Späicherplaz kanns de ukräizen, wéi eng automatesch Backupen dohi ginn: **All Dag e Backup** an/oder **No Ännerungen sécheren** (allebéid standardméisseg un), z. B. just d'Backupen an der Nuecht fir e Server doheem, deen een iwwer Dag net erreeche kann. **Elo sécheren** geet ëmmer op all aktiv Späicherplazen.
 
 ### Zerécksetzen
 
