@@ -143,7 +143,8 @@ Un negozio ha un nome, un indirizzo, una posizione sulla mappa e una zona intorn
 3. Oppure compila a mano: scrivi l'indirizzo, poi trascina il punto centrale della mappa sull'ingresso.
 4. Imposta la zona: trascina la maniglia del raggio sulla mappa o usa il cursore (da 30 a 2000 m, predefinito 150 m).
 5. Se vuoi, aggiungi una foto (scattata o scelta) e disattiva le **Notifiche** per i negozi da cui non vuoi avvisi.
-6. Tocca la spunta per salvare.
+6. Se vuoi, scegli la **Carta fedeltà** del negozio e attiva **Mostra la carta quando sono qui** (vedi Carte fedeltà).
+7. Tocca la spunta per salvare.
 
 La mappa ha un pulsante a schermo intero. Il cestino elimina il negozio e torna all'elenco; i prodotti restano, perdono solo quel negozio.
 
@@ -164,6 +165,28 @@ Quando entri nella zona di un negozio che vende qualcosa della tua lista, Shopp-
 - **Rimuovi quando lascio un negozio** toglie gli articoli presi di quel negozio quando esci.
 
 Gli avvisi sono precisi quanto la posizione del telefono: dai a un negozio una zona di almeno 100-150 m.
+
+## Carte fedeltà
+
+Tieni le tue carte fedeltà in Shopp-y e mostrale alla cassa senza frugare nel portafoglio.
+
+### Aggiungere una carta
+
+1. Apri **Impostazioni > Catalogo > Carte fedeltà** e tocca **+**.
+2. Dai un nome alla carta (per esempio la catena di negozi).
+3. Tocca il pulsante di scansione in **Numero della carta** e inquadra il codice a barre della carta. Numero e tipo di codice vengono compilati. Puoi anche digitare il numero e scegliere il **Tipo di codice a barre** stampato sulla carta (EAN-13 se non sei sicuro); un'anteprima mostra il codice come apparirà.
+4. Se vuoi, aggiungi una foto della carta.
+5. Tocca la spunta per salvare.
+
+### Usare una carta nei negozi
+
+Nella pagina di modifica di un negozio, scegli la carta in **Carta fedeltà**. Più negozi possono condividere la stessa carta, così tutti i negozi di una catena usano una sola carta.
+
+- **Nella lista:** quando nel menu è scelto un solo negozio e ha una carta, in alto appare un pulsante carta. Mostra la carta a schermo intero con codice a barre, numero e foto. Lo schermo va alla luminosità massima e resta acceso, così lo scanner della cassa può leggerlo.
+- **Mostra la carta quando sono qui:** una notifica con il codice a barre della carta resta finché sei nella zona del negozio e sparisce quando esci. Toccala per aprire la carta a schermo intero. Funziona anche quando gli avvisi dei prodotti del negozio sono disattivati. Servono gli stessi permessi degli avvisi dei negozi, e appare solo quando entri nella zona.
+- Tutte le notifiche delle carte condividono un unico canale, **Carte fedeltà**, che imposti in Android in un solo punto.
+
+Eliminare una carta la toglie da tutti i negozi che la usavano. Le carte e le loro foto fanno parte dei backup.
 
 ## Controllo salute
 
@@ -222,7 +245,7 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Visualizzazione | Inglese, francese, tedesco, lussemburghese, italiano o segui il sistema (Android 13+) | Segui il sistema |
 | Visualizzazione | Ordinamento iniziale delle schede Lista, Prodotti e Negozi; le viste raggruppate partono aperte o chiuse | Categoria, Raggruppato (aperto), Distanza |
 | Controllo salute | Per cosa ricevere avvisi, e ogni quanto aggiornare i dati dei prodotti (vedi Controllo salute) | Tutto spento, aggiornamento settimanale |
-| Catalogo | Categorie (nome + icona) e Unità | |
+| Catalogo | Categorie (nome + icona), Unità e Carte fedeltà | |
 | Spesa | Rimuovi gli articoli barrati ogni giorno, all'ora scelta (tocca la riga) | Attivo, 04:00 |
 | Spesa | Rimuovi quando lascio un negozio | Attivo |
 | Spesa | Negozi vicini: la distanza di "Negozi entro xx km" | 10 km |
