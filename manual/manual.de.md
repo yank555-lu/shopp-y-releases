@@ -152,6 +152,8 @@ Die Karte hat einen Vollbild-Knopf. Der Mülleimer löscht das Geschäft und bri
 
 Ein Tipp auf ein Geschäft öffnet seine Seite: Foto, Adresse, Entfernung, eine Karte (antippen, um mit einer beliebigen Karten-App hinzunavigieren) und ob Benachrichtigungen an sind, mit der Größe des Bereichs.
 
+Hat das Geschäft eine Kundenkarte, zeigt die Seite sie mit Barcode und Nummer (antippen für Vollbild) und ob die Karte im Bereich angezeigt wird.
+
 **Produkte in diesem Geschäft** zeigt alles, was es dort gibt, nach Kategorie gruppiert wie im Tab Produkte, mit + / - Knöpfen. So füllst du die Liste schon zu Hause.
 
 ## Geschäfts-Benachrichtigungen
