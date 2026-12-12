@@ -260,7 +260,7 @@ Aggiungine quante vuoi in **Impostazioni > Backup > Aggiungi destinazione**; ogn
 
 Nell'elenco di ripristino, i backup fatti dopo una modifica sono segnati "(dopo una modifica)".
 
-Ogni destinazione mostra quando sono riusciti l'ultimo backup giornaliero e l'ultimo backup dopo le modifiche, o perché l'ultimo è fallito. In una destinazione puoi spuntare quali backup automatici ci vanno: **Backup giornaliero** e/o **Backup dopo le modifiche** (entrambi attivi di default), per esempio solo i backup notturni per un server di casa irraggiungibile di giorno. **Esegui backup ora** va sempre a tutte le destinazioni attive.
+Il campo **Destinazione** in cima a una destinazione mostra il percorso completo dove vanno i suoi backup. Ogni destinazione mostra quando sono riusciti l'ultimo backup giornaliero e l'ultimo backup dopo le modifiche, o perché l'ultimo è fallito. In una destinazione puoi spuntare quali backup automatici ci vanno: **Backup giornaliero** e/o **Backup dopo le modifiche** (entrambi attivi di default), per esempio solo i backup notturni per un server di casa irraggiungibile di giorno. **Esegui backup ora** va sempre a tutte le destinazioni attive.
 
 ### Ripristinare
 
