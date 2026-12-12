@@ -152,6 +152,8 @@ The map has a full-screen button. The bin icon deletes the shop and returns to t
 
 Tapping a shop opens its page: photo, address, distance, a map (tap it to navigate there with any maps app), and whether alerts are on with the zone size.
 
+If the shop has a loyalty card, the page shows it with its barcode and number (tap it to show the card full screen), and whether the card is shown in the zone.
+
 **Products at this shop** lists everything that shop sells, grouped by category like the Products tab, with + / - buttons. Use it at home to fill the list before going there.
 
 ## Shop alerts
