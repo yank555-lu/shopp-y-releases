@@ -143,7 +143,8 @@ Ein Geschäft hat einen Namen, eine Adresse, einen Punkt auf der Karte und einen
 3. Oder trage alles von Hand ein: Adresse eintippen, dann den Mittelpunkt auf der Karte zum Eingang ziehen.
 4. Bereich einstellen: den Radius-Griff auf der Karte ziehen oder den Schieberegler nutzen (30 bis 2000 m, Standard 150 m).
 5. Optional ein Foto hinzufügen (aufnehmen oder auswählen) und **Benachrichtigungen** ausschalten, wenn du von diesem Geschäft keine willst.
-6. Mit dem Häkchen speichern.
+6. Optional die **Kundenkarte** des Geschäfts wählen und **Karte anzeigen, wenn ich hier bin** einschalten (siehe Kundenkarten).
+7. Mit dem Häkchen speichern.
 
 Die Karte hat einen Vollbild-Knopf. Der Mülleimer löscht das Geschäft und bringt dich zur Liste zurück; die Produkte bleiben, sie verlieren nur dieses Geschäft.
 
@@ -164,6 +165,28 @@ Betrittst du den Bereich eines Geschäfts, das etwas von deiner Liste führt, ze
 - **Beim Verlassen eines Geschäfts entfernen** entfernt beim Hinausgehen die genommenen Artikel dieses Geschäfts.
 
 Benachrichtigungen sind nur so genau wie der Standort des Handys: Gib einem Geschäft einen Bereich von mindestens 100 bis 150 m.
+
+## Kundenkarten
+
+Bewahre deine Kundenkarten in Shopp-y auf und zeige sie an der Kasse, ohne im Portemonnaie zu suchen.
+
+### Eine Karte hinzufügen
+
+1. Öffne **Einstellungen > Katalog > Kundenkarten** und tippe auf **+**.
+2. Gib der Karte einen Namen (zum Beispiel die Ladenkette).
+3. Tippe auf den Scan-Knopf im Feld **Kartennummer** und richte die Kamera auf den Barcode der Karte. Nummer und Barcode-Typ werden ausgefüllt. Du kannst die Nummer auch eintippen und den **Barcode-Typ** wählen, der auf der Karte steht (im Zweifel EAN-13); eine Vorschau zeigt den Barcode so, wie er erscheinen wird.
+4. Optional ein Foto der Karte hinzufügen.
+5. Mit dem Häkchen speichern.
+
+### Karten in Geschäften benutzen
+
+Wähle auf der Bearbeiten-Seite eines Geschäfts die Karte unter **Kundenkarte**. Mehrere Geschäfte können dieselbe Karte teilen, so benutzen alle Filialen einer Kette eine Karte.
+
+- **Auf der Liste:** Ist im Auswahlfeld ein einzelnes Geschäft mit Karte gewählt, erscheint oben ein Karten-Knopf. Er zeigt die Karte im Vollbild mit Barcode, Nummer und Foto. Der Bildschirm geht auf volle Helligkeit und bleibt an, damit der Scanner an der Kasse ihn lesen kann.
+- **Karte anzeigen, wenn ich hier bin:** Eine Benachrichtigung mit dem Barcode der Karte bleibt, solange du im Bereich des Geschäfts bist, und verschwindet, wenn du gehst. Tippe darauf, um die Karte im Vollbild zu öffnen. Das klappt auch, wenn die Produkt-Benachrichtigungen des Geschäfts aus sind. Es braucht dieselben Berechtigungen wie die Geschäfts-Benachrichtigungen und erscheint nur beim Betreten des Bereichs.
+- Alle Karten-Benachrichtigungen teilen sich einen Kanal, **Kundenkarten**, den du in Android an einer Stelle einstellst.
+
+Wird eine Karte gelöscht, verschwindet sie aus allen Geschäften, die sie benutzt haben. Karten und ihre Fotos sind Teil der Sicherungen.
 
 ## Gesundheits-Check
 
@@ -222,7 +245,7 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Ansicht | Englisch, Französisch, Deutsch, Luxemburgisch, Italienisch oder System folgen (ab Android 13) | System folgen |
 | Ansicht | Start-Sortierung der Tabs Liste, Produkte und Geschäfte; gruppierte Ansichten starten auf- oder zugeklappt | Kategorie, Gruppiert (aufgeklappt), Entfernung |
 | Gesundheits-Check | Wovor gewarnt werden soll, und wie oft Produktdaten aktualisiert werden (siehe Gesundheits-Check) | Alles aus, wöchentlich aktualisieren |
-| Katalog | Kategorien (Name + Symbol) und Einheiten | |
+| Katalog | Kategorien (Name + Symbol), Einheiten und Kundenkarten | |
 | Einkaufen | Durchgestrichene Artikel täglich entfernen, zu einer Zeit deiner Wahl (Zeile antippen) | An, 04:00 |
 | Einkaufen | Beim Verlassen eines Geschäfts entfernen | An |
 | Einkaufen | Geschäfte in der Nähe: die Entfernung für „Geschäfte im Umkreis von xx km" | 10 km |
