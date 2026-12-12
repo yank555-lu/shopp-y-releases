@@ -152,6 +152,8 @@ La carte a un bouton plein écran. La corbeille supprime le magasin et vous ram�
 
 Toucher un magasin ouvre sa page : photo, adresse, distance, une carte (touchez-la pour y aller avec n'importe quelle appli de cartes), et si les alertes sont actives, avec la taille de la zone.
 
+Si le magasin a une carte de fidélité, la page l'affiche avec son code-barres et son numéro (touchez-la pour l'afficher en plein écran), et indique si la carte est affichée dans la zone.
+
 **Produits de ce magasin** liste tout ce qu'il vend, groupé par catégorie comme l'onglet Produits, avec des boutons + / -. Utilisez-le à la maison pour remplir la liste avant d'y aller.
 
 ## Alertes de magasin
