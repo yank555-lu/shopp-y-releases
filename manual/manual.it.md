@@ -152,6 +152,8 @@ La mappa ha un pulsante a schermo intero. Il cestino elimina il negozio e torna 
 
 Toccando un negozio si apre la sua pagina: foto, indirizzo, distanza, una mappa (toccala per andarci con qualsiasi app di mappe) e se gli avvisi sono attivi, con la grandezza della zona.
 
+Se il negozio ha una carta fedeltà, la pagina la mostra con codice a barre e numero (toccala per vederla a schermo intero), e indica se la carta viene mostrata nella zona.
+
 **Prodotti di questo negozio** elenca tutto quello che vende, raggruppato per categoria come la scheda Prodotti, con pulsanti + / -. Usalo a casa per riempire la lista prima di andarci.
 
 ## Avvisi dei negozi
