@@ -143,7 +143,8 @@ E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De
 3. Oder fëll alles manuell aus: d'Adress antippen, dann de Mëttelpunkt op der Kaart op d'Entrée zéien.
 4. De Beräich astellen: de Radius-Grëff op der Kaart zéien oder de Schiibregler benotzen (30 bis 2000 m, Standard 150 m).
 5. Wann's de wëlls, eng Foto derbäisetzen (maachen oder eraussichen) an d'**Benoriichtegungen** ausschalte fir Butteker, vun deenen's de keng wëlls.
-6. Mam Haken späicheren.
+6. Wann's de wëlls, d'**Fideliteitskaart** vum Buttek auswielen an **Kaart weisen, wann ech hei sinn** uschalten (kuck Fideliteitskaarten).
+7. Mam Haken späicheren.
 
 D'Kaart huet e Knäppchen fir de ganze Schierm. D'Dreckskëscht läscht de Buttek a bréngt dech zeréck op d'Lëscht; d'Artikele bleiwen, si verléieren just dee Buttek.
 
@@ -164,6 +165,28 @@ Wann's de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lësch
 - **Löschen, beim verloosen vum Buttek** läscht déi geholl Saache vun deem Buttek, wann's de erausgees.
 
 D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem Buttek e Beräich vu mindestens 100 bis 150 m.
+
+## Fideliteitskaarten
+
+Hal deng Fideliteitskaarten am Shopp-y a weis se un der Keess, ouni am Portemonnaie ze sichen.
+
+### Eng Kaart derbäisetzen
+
+1. Maach **Astellungen > Katalog > Fideliteitskaarten** op an tipp op **+**.
+2. Gëff der Kaart en Numm (zum Beispill d'Kette vum Buttek).
+3. Tipp op de Scan-Knäppchen am Feld **Kaartennummer** a riicht d'Kamera op de Barcode vun der Kaart. D'Nummer an de Barcode-Typ ginn ausgefëllt. Du kanns d'Nummer och antippen an de **Barcode-Typ** auswielen, deen op der Kaart steet (am Zweiwel EAN-13); e Virbléck weist de Barcode, sou wéi en erschéngt.
+4. Wann's de wëlls, eng Foto vun der Kaart derbäisetzen.
+5. Mam Haken späicheren.
+
+### Kaarten an de Butteker benotzen
+
+Wiel op der Ännerungssäit vun engem Buttek d'Kaart ënner **Fideliteitskaart**. E puer Butteker kënnen déi selwecht Kaart deelen, sou benotzen all Butteker vun enger Kette eng Kaart.
+
+- **Op der Lëscht:** Wann an der Auswiel ee Buttek mat enger Kaart ausgewielt ass, erschéngt uewen e Kaarte-Knäppchen. E weist d'Kaart am Vollbild mam Barcode, der Nummer an der Foto. De Schierm geet op déi voll Hellegkeet a bleift un, fir datt de Scanner un der Keess e liese kann.
+- **Kaart weisen, wann ech hei sinn:** Eng Benoriichtegung mam Barcode vun der Kaart bleift, soulaang's de am Beräich vum Buttek bass, a geet ewech, wann's de gees. Tipp drop, fir d'Kaart am Vollbild opzemaachen. Dat geet och, wann d'Benoriichtegunge fir d'Artikele vum Buttek aus sinn. Et brauch déi selwecht Rechter wéi d'Butteks-Benoriichtegungen an erschéngt just, wann's de an de Beräich kënns.
+- All Kaarte-Benoriichtegungen deelen ee Kanal, **Fideliteitskaarten**, deen's de am Android op enger Plaz astells.
+
+Wann eng Kaart geläscht gëtt, verschwënnt se aus allen Butteker, déi se benotzt hunn. D'Kaarten an hir Fotoe sinn an de Backupen dran.
 
 ## Gesondheet
 
@@ -222,7 +245,7 @@ Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a m�
 | Usiicht | Englesch, Franséisch, Däitsch, Lëtzebuergesch, Italieenesch oder System verfollegen (Android 13+) | System verfollegen |
 | Usiicht | Mat wéi enger Sortéierung d'Tabs Lëscht, Artikelen a Butteker ufänken; gruppéiert Usiichten fänken opgeklappt oder zougeklappt un | Kategorie, Gruppéiert (opgeklappt), Distanz |
 | Gesondheet | Wouvir gewarnt soll ginn, a wéi dacks d'Artikeldonnéeën aktualiséiert ginn (kuck Gesondheet) | Alles aus, all Woch aktualiséieren |
-| Katalog | Kategorien (Numm + Symbol) an Eenheeten | |
+| Katalog | Kategorien (Numm + Symbol), Eenheeten a Fideliteitskaarten | |
 | Akafen | Duerchgestrachen Saachen all Dag löschen, zu enger Zäit, déi's de wiels (op d'Zeil tippen) | Un, 04:00 |
 | Akafen | Löschen, beim verloosen vum Buttek | Un |
 | Akafen | Butteker an der Géigend: d'Distanz fir „Butteker am Ëmkrees vun xx km" | 10 km |
