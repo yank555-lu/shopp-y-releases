@@ -152,7 +152,7 @@ D'Kaart huet e Knäppchen fir de ganze Schierm. D'Dreckskëscht läscht de Butte
 
 Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaart (tipp drop, fir mat iergendenger Kaarten-App dohinner ze navigéieren), an ob d'Benoriichtegungen un sinn, mat der Gréisst vum Beräich.
 
-Wann de Buttek eng Fideliteitskaart huet, weist d'Säit se mam Barcode an der Nummer (tipp drop fir se am Vollbild ze weisen), an ob d'Kaart am Beräich gewise gëtt.
+Wann de Buttek eng Fideliteitskaart huet, weist d'Säit se mam Barcode an der Nummer (tipp drop fir se am Vollbild ze weisen), an ob d'Fideliteitskaart am Beräich ugewise gëtt.
 
 **Artikelen an dësem Buttek** weist alles, wat et do gëtt, no Kategorie gruppéiert wéi am Tab Artikelen, mat + / - Knäppercher. Sou fëlls de d'Lëscht schonn doheem.
 
