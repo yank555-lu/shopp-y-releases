@@ -260,7 +260,7 @@ Add as many as you like in **Settings > Backups > Add destination**; every backu
 
 In the restore list, backups made after a change are marked "(after a change)".
 
-Each destination shows when its last daily backup and its last backup after changes worked, or why the last one failed. In a destination you can tick which automatic backups go there: **Daily backup** and/or **Back up after changes** (both on by default), for example only nightly backups for a home server that is out of reach during the day. **Back up now** always goes to every active destination.
+The **Destination** field at the top of a destination shows the full path where its backups go. Each destination shows when its last daily backup and its last backup after changes worked, or why the last one failed. In a destination you can tick which automatic backups go there: **Daily backup** and/or **Back up after changes** (both on by default), for example only nightly backups for a home server that is out of reach during the day. **Back up now** always goes to every active destination.
 
 ### Restoring
 
