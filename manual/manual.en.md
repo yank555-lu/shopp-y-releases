@@ -143,7 +143,8 @@ A shop has a name, an address, a position on the map and a zone around it. The z
 3. Or fill them in by hand: type the address, then drag the centre dot on the map to the entrance.
 4. Set the zone: drag the range handle on the map or use the slider (30 to 2000 m, default 150 m).
 5. Optionally add a photo (take one or pick one) and switch **Notify** off for shops you don't want alerts from.
-6. Tap the checkmark to save.
+6. Optionally pick the shop's **Loyalty card** and switch on **Show card while I'm here** (see Loyalty cards).
+7. Tap the checkmark to save.
 
 The map has a full-screen button. The bin icon deletes the shop and returns to the list; products stay, they just lose that shop.
 
@@ -164,6 +165,28 @@ When you enter a shop's zone and that shop sells something on your list, Shopp-y
 - **Clear when leaving a shop** removes that shop's picked-up items as you walk out.
 
 Alerts are only as precise as the phone's location: give a shop a zone of at least 100 to 150 m.
+
+## Loyalty cards
+
+Keep your loyalty cards in Shopp-y and show them at the checkout without digging through your wallet.
+
+### Adding a card
+
+1. Open **Settings > Catalog > Loyalty cards** and tap **+**.
+2. Give the card a name (for example the shop chain).
+3. Tap the scan button in **Card number** and point the camera at the card's barcode. The number and the barcode type are filled in for you. You can also type the number and pick the **Barcode type** printed on the card (EAN-13 when unsure); a preview shows the barcode as it will appear.
+4. Optionally add a photo of the card.
+5. Tap the checkmark to save.
+
+### Using a card in shops
+
+On a shop's edit page, pick the card under **Loyalty card**. Several shops can share the same card, so all shops of a chain use one card.
+
+- **On the list:** when one shop is picked in the shop dropdown and it has a card, a card button appears at the top. It shows the card full screen with the barcode, the number and the photo. The screen goes to full brightness and stays on, so the checkout scanner can read it.
+- **Show card while I'm here:** a notification with the card's barcode stays while you are in the shop's zone and goes away when you leave. Tap it to open the card full screen. This works even when the shop's product alerts are switched off. It needs the same permissions as shop alerts, and only appears when you walk into the zone.
+- All card notifications share one notification channel, **Loyalty cards**, so you can set them up in Android in one place.
+
+Deleting a card takes it off every shop that used it. Cards and their photos are part of the backups.
 
 ## Health watch
 
@@ -222,7 +245,7 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Display | English, French, German, Luxembourgish, Italian, or follow system (Android 13+) | Follow system |
 | Display | Starting sort of the List, Products and Shops tabs; grouped views start expanded or collapsed | Category, Grouped (expanded), Distance |
 | Health watch | What to be warned about, and how often product data is refreshed (see Health watch) | All off, refresh weekly |
-| Catalog | Categories (name + icon) and Units | |
+| Catalog | Categories (name + icon), Units and Loyalty cards | |
 | Shopping | Clear crossed-out items daily, at a time you pick (tap the row) | On, 04:00 |
 | Shopping | Clear when leaving a shop | On |
 | Shopping | Nearby shops: the distance for "Shops within xx km" | 10 km |
