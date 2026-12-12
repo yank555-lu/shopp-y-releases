@@ -143,7 +143,8 @@ Un magasin a un nom, une adresse, une position sur la carte et une zone autour. 
 3. Ou remplissez à la main : tapez l'adresse, puis faites glisser le point central de la carte sur l'entrée.
 4. Réglez la zone : faites glisser la poignée du rayon sur la carte ou utilisez le curseur (30 à 2000 m, 150 m par défaut).
 5. Ajoutez si vous voulez une photo (prise ou choisie) et désactivez les **Notifications** pour les magasins dont vous ne voulez pas d'alertes.
-6. Touchez la coche pour enregistrer.
+6. Choisissez si vous voulez la **Carte de fidélité** du magasin et activez **Afficher la carte quand je suis ici** (voir Cartes de fidélité).
+7. Touchez la coche pour enregistrer.
 
 La carte a un bouton plein écran. La corbeille supprime le magasin et vous ramène à la liste ; les produits restent, ils perdent seulement ce magasin.
 
@@ -164,6 +165,28 @@ Quand vous entrez dans la zone d'un magasin qui vend quelque chose de votre list
 - **Effacer en quittant un magasin** retire les articles pris de ce magasin quand vous sortez.
 
 Les alertes ne sont pas plus précises que la position du téléphone : donnez à un magasin une zone d'au moins 100 à 150 m.
+
+## Cartes de fidélité
+
+Gardez vos cartes de fidélité dans Shopp-y et montrez-les à la caisse sans fouiller votre portefeuille.
+
+### Ajouter une carte
+
+1. Ouvrez **Paramètres > Catalogue > Cartes de fidélité** et touchez **+**.
+2. Donnez un nom à la carte (par exemple l'enseigne).
+3. Touchez le bouton de scan dans **Numéro de carte** et visez le code-barres de la carte. Le numéro et le type de code-barres sont remplis pour vous. Vous pouvez aussi taper le numéro et choisir le **Type de code-barres** imprimé sur la carte (EAN-13 en cas de doute) ; un aperçu montre le code-barres tel qu'il apparaîtra.
+4. Ajoutez si vous voulez une photo de la carte.
+5. Touchez la coche pour enregistrer.
+
+### Utiliser une carte dans les magasins
+
+Sur la page de modification d'un magasin, choisissez la carte sous **Carte de fidélité**. Plusieurs magasins peuvent partager la même carte : tous les magasins d'une enseigne utilisent une seule carte.
+
+- **Sur la liste :** quand un seul magasin est choisi dans la liste déroulante et qu'il a une carte, un bouton carte apparaît en haut. Il affiche la carte en plein écran avec le code-barres, le numéro et la photo. L'écran passe à la luminosité maximale et reste allumé, pour que le scanner de la caisse puisse le lire.
+- **Afficher la carte quand je suis ici :** une notification avec le code-barres de la carte reste affichée tant que vous êtes dans la zone du magasin et disparaît quand vous partez. Touchez-la pour ouvrir la carte en plein écran. Cela marche même quand les alertes de produits du magasin sont désactivées. Il faut les mêmes autorisations que pour les alertes, et la notification n'apparaît qu'en entrant dans la zone.
+- Toutes les notifications de cartes partagent un seul canal, **Cartes de fidélité**, que vous réglez dans Android en un seul endroit.
+
+Supprimer une carte la retire de tous les magasins qui l'utilisaient. Les cartes et leurs photos font partie des sauvegardes.
 
 ## Veille santé
 
@@ -222,7 +245,7 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Affichage | Anglais, français, allemand, luxembourgeois, italien, ou suivre le système (Android 13+) | Suivre le système |
 | Affichage | Tri de départ des onglets Liste, Produits et Magasins ; les vues groupées démarrent ouvertes ou repliées | Catégorie, Groupé (ouvert), Distance |
 | Veille santé | Ce qui doit déclencher un avertissement, et la fréquence d'actualisation des données (voir Veille santé) | Tout désactivé, actualisation chaque semaine |
-| Catalogue | Catégories (nom + icône) et Unités | |
+| Catalogue | Catégories (nom + icône), Unités et Cartes de fidélité | |
 | Courses | Effacer les articles barrés chaque jour, à l'heure choisie (touchez la ligne) | Actif, 04:00 |
 | Courses | Effacer en quittant un magasin | Actif |
 | Courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
