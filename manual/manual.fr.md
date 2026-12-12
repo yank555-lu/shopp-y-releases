@@ -260,7 +260,7 @@ Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une
 
 Dans la liste de restauration, les sauvegardes faites après une modification sont marquées « (après une modification) ».
 
-Chaque destination indique quand sa dernière sauvegarde quotidienne et sa dernière sauvegarde après modifications ont réussi, ou pourquoi la dernière a échoué. Dans une destination, vous pouvez cocher quelles sauvegardes automatiques y vont : **Sauvegarde quotidienne** et/ou **Sauvegarder après les modifications** (les deux cochées par défaut), par exemple seulement les sauvegardes de nuit pour un serveur à la maison injoignable la journée. **Sauvegarder maintenant** va toujours vers toutes les destinations actives.
+Le champ **Destination** en haut d'une destination affiche le chemin complet où vont ses sauvegardes. Chaque destination indique quand sa dernière sauvegarde quotidienne et sa dernière sauvegarde après modifications ont réussi, ou pourquoi la dernière a échoué. Dans une destination, vous pouvez cocher quelles sauvegardes automatiques y vont : **Sauvegarde quotidienne** et/ou **Sauvegarder après les modifications** (les deux cochées par défaut), par exemple seulement les sauvegardes de nuit pour un serveur à la maison injoignable la journée. **Sauvegarder maintenant** va toujours vers toutes les destinations actives.
 
 ### Restaurer
 
