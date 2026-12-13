@@ -52,7 +52,7 @@ Beim Öffnen wählt die Liste das Geschäft, in dessen Bereich du gerade bist. S
 
 ### Abhaken
 
-- **Tippe** auf einen Artikel (oder sein Kästchen), um ihn als genommen zu markieren. Sind noch mehrere übrig, fragt Shopp-y, wie viele du genommen hast, mit dem Kästchen „Die restlichen auf der Liste lassen" (standardmäßig an).
+- **Tippe** auf einen Artikel, um ihn als genommen zu markieren. Sind noch mehrere übrig, fragt Shopp-y, wie viele du genommen hast, mit dem Kästchen „Die restlichen auf der Liste lassen" (standardmäßig an).
 - **Tippe auf einen genommenen Artikel**, um ihn wieder auf „zu kaufen" zu setzen.
 - **Lange drücken** öffnet das Produkt.
 - Ein Produkt, das du in einem Geschäft nimmst, ist überall genommen.
