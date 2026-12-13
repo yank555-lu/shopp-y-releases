@@ -244,7 +244,7 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Ansicht | Ausrichtung: automatisch drehen, Hochformat, Querformat 90°, Querformat 270° | Automatisch drehen |
 | Ansicht | Datumsformat: automatisch (nach Sprache; Luxemburgisch nutzt TT/MM/JJJJ), TT/MM/JJJJ, TT.MM.JJJJ, JJJJ-MM-TT, MM/TT/JJJJ | Automatisch |
 | Ansicht | Farben vom Hintergrundbild (ab Android 12) | Aus |
-| Ansicht | Englisch, Französisch, Deutsch, Luxemburgisch, Italienisch oder System folgen (ab Android 13) | System folgen |
+| Ansicht | Englisch, Französisch, Deutsch, Luxemburgisch, Italienisch oder System folgen | System folgen |
 | Ansicht | Start-Sortierung der Tabs Liste, Produkte und Geschäfte; gruppierte Ansichten starten auf- oder zugeklappt | Kategorie, Gruppiert (aufgeklappt), Entfernung |
 | Gesundheits-Check | Wovor gewarnt werden soll, und wie oft Produktdaten aktualisiert werden (siehe Gesundheits-Check) | Alles aus, wöchentlich aktualisieren |
 | Katalog | Kategorien (Name + Symbol), Einheiten und Kundenkarten | |
