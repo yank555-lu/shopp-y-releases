@@ -253,7 +253,7 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
 | Courses | Autorisations de localisation et de notification, son et importance par magasin | |
 | Courses | Alerte seulement dans la zone | Actif |
-| Courses | Zone de carte par défaut : où les cartes s'ouvrent quand votre position est inconnue (déplacez et zoomez, puis Utiliser cette vue) | Non définie (monde entier) |
+| Courses | Zone de carte par défaut : où les cartes s'ouvrent quand votre position est inconnue (déplacez et zoomez, puis Enregistrer) | Non définie (monde entier) |
 | Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
 | Mises à jour et infos | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
 | Mises à jour et infos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
