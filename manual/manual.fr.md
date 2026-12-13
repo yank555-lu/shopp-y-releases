@@ -177,14 +177,14 @@ Gardez vos cartes de fidélité dans Shopp-y et montrez-les à la caisse sans fo
 1. Ouvrez **Paramètres > Catalogue > Cartes de fidélité** et touchez **+**.
 2. Donnez un nom à la carte (par exemple l'enseigne).
 3. Touchez le bouton de scan dans **Numéro de carte** et visez le code-barres de la carte. Le numéro et le type de code-barres sont remplis pour vous. Vous pouvez aussi taper le numéro et choisir le **Type de code-barres** imprimé sur la carte (EAN-13 en cas de doute) ; un aperçu montre le code-barres tel qu'il apparaîtra.
-4. Ajoutez si vous voulez une photo de la carte.
+4. Ajoutez si vous voulez une photo de la carte, et choisissez sa **Couleur** (une couleur toute prête ou **Personnalisée…**).
 5. Touchez la coche pour enregistrer.
 
 ### Utiliser une carte dans les magasins
 
 Sur la page de modification d'un magasin, choisissez la carte sous **Carte de fidélité**. Plusieurs magasins peuvent partager la même carte : tous les magasins d'une enseigne utilisent une seule carte.
 
-- **Sur la liste :** quand un seul magasin est choisi dans la liste déroulante et qu'il a une carte, un bouton carte apparaît en haut. Il affiche la carte en plein écran avec le code-barres, le numéro et la photo. L'écran passe à la luminosité maximale et reste allumé, pour que le scanner de la caisse puisse le lire.
+- **Sur la liste :** quand un seul magasin est choisi dans la liste déroulante et qu'il a une carte, un bouton carte apparaît en haut. Il affiche la carte en plein écran, dessinée comme une vraie carte dans sa couleur sur fond noir, toujours en paysage (dans un sens ou dans l'autre). Le code-barres et le numéro sont sur un panneau blanc. Touchez la carte pour la retourner et voir sa photo, si elle en a une. L'écran passe à la luminosité maximale et reste allumé, pour que le scanner de la caisse puisse le lire.
 - **Afficher la carte quand je suis ici :** une notification avec le code-barres de la carte reste affichée tant que vous êtes dans la zone du magasin et disparaît quand vous partez. Touchez-la pour ouvrir la carte en plein écran. Cela marche même quand les alertes de produits du magasin sont désactivées. Il faut les mêmes autorisations que pour les alertes, et la notification n'apparaît qu'en entrant dans la zone.
 - Toutes les notifications de cartes partagent un seul canal, **Cartes de fidélité**, que vous réglez dans Android en un seul endroit.
 
