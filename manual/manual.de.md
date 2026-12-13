@@ -253,7 +253,7 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Einkaufen | Geschäfte in der Nähe: die Entfernung für „Geschäfte im Umkreis von xx km" | 10 km |
 | Einkaufen | Standort- und Benachrichtigungs-Berechtigungen, Ton und Wichtigkeit pro Geschäft | |
 | Einkaufen | Hinweis nur im Bereich anzeigen | An |
-| Einkaufen | Standard-Kartenbereich: wo Karten öffnen, wenn deine Position unbekannt ist (verschieben und zoomen, dann Diese Ansicht verwenden) | Nicht festgelegt (ganze Welt) |
+| Einkaufen | Standard-Kartenbereich: wo Karten öffnen, wenn deine Position unbekannt ist (verschieben und zoomen, dann Speichern) | Nicht festgelegt (ganze Welt) |
 | Sicherungen | Speicherorte, Zeitplan, Wiederherstellen (siehe Sicherungen) | |
 | Updates & Info | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
 | Updates & Info | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
