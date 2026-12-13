@@ -177,14 +177,14 @@ Bewahre deine Kundenkarten in Shopp-y auf und zeige sie an der Kasse, ohne im Po
 1. Öffne **Einstellungen > Katalog > Kundenkarten** und tippe auf **+**.
 2. Gib der Karte einen Namen (zum Beispiel die Ladenkette).
 3. Tippe auf den Scan-Knopf im Feld **Kartennummer** und richte die Kamera auf den Barcode der Karte. Nummer und Barcode-Typ werden ausgefüllt. Du kannst die Nummer auch eintippen und den **Barcode-Typ** wählen, der auf der Karte steht (im Zweifel EAN-13); eine Vorschau zeigt den Barcode so, wie er erscheinen wird.
-4. Optional ein Foto der Karte hinzufügen.
+4. Optional ein Foto der Karte hinzufügen und ihre **Farbe** wählen (eine fertige Farbe oder **Eigene…**).
 5. Mit dem Häkchen speichern.
 
 ### Karten in Geschäften benutzen
 
 Wähle auf der Bearbeiten-Seite eines Geschäfts die Karte unter **Kundenkarte**. Mehrere Geschäfte können dieselbe Karte teilen, so benutzen alle Filialen einer Kette eine Karte.
 
-- **Auf der Liste:** Ist im Auswahlfeld ein einzelnes Geschäft mit Karte gewählt, erscheint oben ein Karten-Knopf. Er zeigt die Karte im Vollbild mit Barcode, Nummer und Foto. Der Bildschirm geht auf volle Helligkeit und bleibt an, damit der Scanner an der Kasse ihn lesen kann.
+- **Auf der Liste:** Ist im Auswahlfeld ein einzelnes Geschäft mit Karte gewählt, erscheint oben ein Karten-Knopf. Er zeigt die Karte im Vollbild, gezeichnet wie eine echte Karte in ihrer Farbe auf schwarzem Hintergrund, immer im Querformat (in beide Richtungen). Barcode und Nummer stehen auf einem weißen Feld. Tippe auf die Karte, um sie zu ihrem Foto umzudrehen, falls sie eins hat. Der Bildschirm geht auf volle Helligkeit und bleibt an, damit der Scanner an der Kasse ihn lesen kann.
 - **Karte anzeigen, wenn ich hier bin:** Eine Benachrichtigung mit dem Barcode der Karte bleibt, solange du im Bereich des Geschäfts bist, und verschwindet, wenn du gehst. Tippe darauf, um die Karte im Vollbild zu öffnen. Das klappt auch, wenn die Produkt-Benachrichtigungen des Geschäfts aus sind. Es braucht dieselben Berechtigungen wie die Geschäfts-Benachrichtigungen und erscheint nur beim Betreten des Bereichs.
 - Alle Karten-Benachrichtigungen teilen sich einen Kanal, **Kundenkarten**, den du in Android an einer Stelle einstellst.
 
