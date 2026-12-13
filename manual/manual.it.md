@@ -140,7 +140,7 @@ Un negozio ha un nome, un indirizzo, una posizione sulla mappa e una zona intorn
 
 1. Tocca **+** (o la matita nella pagina di un negozio).
 2. Usa **Trova negozio** su OpenStreetMap: scrivi un nome per cercare intorno a te, o tocca il pulsante della posizione per i negozi vicini. Scegliendo un risultato si compilano nome, indirizzo e posizione.
-3. Oppure compila a mano: scrivi l'indirizzo, poi trascina il punto centrale della mappa sull'ingresso.
+3. Oppure compila a mano: scrivi l'indirizzo, o tocca la mappa dove si trova il negozio (si apre sulla tua posizione, o sulla zona predefinita delle impostazioni), poi trascina il punto centrale sull'ingresso.
 4. Imposta la zona: trascina la maniglia del raggio sulla mappa o usa il cursore (da 30 a 2000 m, predefinito 150 m).
 5. Se vuoi, aggiungi una foto (scattata o scelta) e disattiva le **Notifiche** per i negozi da cui non vuoi avvisi.
 6. Se vuoi, scegli la **Carta fedeltà** del negozio e attiva **Mostra la carta quando sono qui** (vedi Carte fedeltà).
@@ -253,6 +253,7 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Spesa | Negozi vicini: la distanza di "Negozi entro xx km" | 10 km |
 | Spesa | Permessi di posizione e notifiche, suono e importanza per negozio | |
 | Spesa | Avviso solo nella zona | Attivo |
+| Spesa | Zona predefinita della mappa: dove si aprono le mappe quando la tua posizione non è nota (sposta e ingrandisci, poi Usa questa vista) | Non impostata (mondo intero) |
 | Backup | Destinazioni, orari, ripristino (vedi Backup) | |
 | Aggiornamenti e info | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
 | Aggiornamenti e info | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
