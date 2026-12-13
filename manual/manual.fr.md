@@ -52,7 +52,7 @@ Le champ **Magasin** en haut filtre la liste :
 
 ### Cocher
 
-- **Touchez** un article (ou sa case) pour le marquer comme pris. S'il en reste plusieurs, Shopp-y demande combien vous en avez pris, avec la case « Garder les restants sur la liste » (cochée par défaut).
+- **Touchez** un article pour le marquer comme pris. S'il en reste plusieurs, Shopp-y demande combien vous en avez pris, avec la case « Garder les restants sur la liste » (cochée par défaut).
 - **Touchez un article pris** pour le remettre dans ce qu'il reste à acheter.
 - **Un appui long** ouvre le produit.
 - Un produit pris dans un magasin est pris partout.
