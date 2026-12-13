@@ -140,7 +140,7 @@ Ein Geschäft hat einen Namen, eine Adresse, einen Punkt auf der Karte und einen
 
 1. Tippe auf **+** (oder auf den Stift auf der Seite eines Geschäfts).
 2. Nutze **Geschäft finden** auf OpenStreetMap: Tippe einen Namen ein, um in deiner Umgebung zu suchen, oder tippe auf den Standort-Knopf für Geschäfte in deiner Nähe. Ein Treffer füllt Name, Adresse und Position aus.
-3. Oder trage alles von Hand ein: Adresse eintippen, dann den Mittelpunkt auf der Karte zum Eingang ziehen.
+3. Oder trage alles von Hand ein: Adresse eintippen oder auf der Karte an die Stelle des Geschäfts tippen (sie öffnet an deiner Position oder am Standard-Kartenbereich aus den Einstellungen), dann den Mittelpunkt zum Eingang ziehen.
 4. Bereich einstellen: den Radius-Griff auf der Karte ziehen oder den Schieberegler nutzen (30 bis 2000 m, Standard 150 m).
 5. Optional ein Foto hinzufügen (aufnehmen oder auswählen) und **Benachrichtigungen** ausschalten, wenn du von diesem Geschäft keine willst.
 6. Optional die **Kundenkarte** des Geschäfts wählen und **Karte anzeigen, wenn ich hier bin** einschalten (siehe Kundenkarten).
@@ -253,6 +253,7 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Einkaufen | Geschäfte in der Nähe: die Entfernung für „Geschäfte im Umkreis von xx km" | 10 km |
 | Einkaufen | Standort- und Benachrichtigungs-Berechtigungen, Ton und Wichtigkeit pro Geschäft | |
 | Einkaufen | Hinweis nur im Bereich anzeigen | An |
+| Einkaufen | Standard-Kartenbereich: wo Karten öffnen, wenn deine Position unbekannt ist (verschieben und zoomen, dann Diese Ansicht verwenden) | Nicht festgelegt (ganze Welt) |
 | Sicherungen | Speicherorte, Zeitplan, Wiederherstellen (siehe Sicherungen) | |
 | Updates & Info | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
 | Updates & Info | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
