@@ -253,7 +253,7 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Spesa | Negozi vicini: la distanza di "Negozi entro xx km" | 10 km |
 | Spesa | Permessi di posizione e notifiche, suono e importanza per negozio | |
 | Spesa | Avviso solo nella zona | Attivo |
-| Spesa | Zona predefinita della mappa: dove si aprono le mappe quando la tua posizione non è nota (sposta e ingrandisci, poi Usa questa vista) | Non impostata (mondo intero) |
+| Spesa | Zona predefinita della mappa: dove si aprono le mappe quando la tua posizione non è nota (sposta e ingrandisci, poi Salva) | Non impostata (mondo intero) |
 | Backup | Destinazioni, orari, ripristino (vedi Backup) | |
 | Aggiornamenti e info | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
 | Aggiornamenti e info | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
