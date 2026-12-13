@@ -244,7 +244,7 @@ Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a m�
 | Usiicht | Ausriichtung: automatesch dréinen, Héichformat, Queeschformat 90°, Queeschformat 270° | Automatesch dréinen |
 | Usiicht | Datumsformat: automatesch (no der Sprooch; Lëtzebuergesch benotzt DD/MM/JJJJ), DD/MM/JJJJ, DD.MM.JJJJ, JJJJ-MM-DD, MM/DD/JJJJ | Automatesch |
 | Usiicht | Faarwen vum Hannergrondbild (Android 12+) | Aus |
-| Usiicht | Englesch, Franséisch, Däitsch, Lëtzebuergesch, Italieenesch oder System verfollegen (Android 13+) | System verfollegen |
+| Usiicht | Englesch, Franséisch, Däitsch, Lëtzebuergesch, Italieenesch oder System verfollegen | System verfollegen |
 | Usiicht | Mat wéi enger Sortéierung d'Tabs Lëscht, Artikelen a Butteker ufänken; gruppéiert Usiichten fänken opgeklappt oder zougeklappt un | Kategorie, Gruppéiert (opgeklappt), Distanz |
 | Gesondheet | Wouvir gewarnt soll ginn, a wéi dacks d'Artikeldonnéeën aktualiséiert ginn (kuck Gesondheet) | Alles aus, all Woch aktualiséieren |
 | Katalog | Kategorien (Numm + Symbol), Eenheeten a Fideliteitskaarten | |
