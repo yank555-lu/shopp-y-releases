@@ -140,7 +140,7 @@ E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De
 
 1. Tipp op **+** (oder op de Bläistëft op der Säit vun engem Buttek).
 2. Benotz **Buttek fannen** op OpenStreetMap: Tipp en Numm an, fir ronderëm dech ze sichen, oder tipp op de Standuert-Knäppchen fir Butteker no bei dir. Wann's de e Resultat auswiels, gi Numm, Adress a Standuert ausgefëllt.
-3. Oder fëll alles manuell aus: d'Adress antippen, dann de Mëttelpunkt op der Kaart op d'Entrée zéien.
+3. Oder fëll alles manuell aus: d'Adress antippen, oder op der Kaart op d'Plaz vum Buttek tippen (si geet op dengem Standuert op, oder um Standard-Kaartenausschnëtt aus den Astellungen), dann de Mëttelpunkt op d'Entrée zéien.
 4. De Beräich astellen: de Radius-Grëff op der Kaart zéien oder de Schiibregler benotzen (30 bis 2000 m, Standard 150 m).
 5. Wann's de wëlls, eng Foto derbäisetzen (maachen oder eraussichen) an d'**Benoriichtegungen** ausschalte fir Butteker, vun deenen's de keng wëlls.
 6. Wann's de wëlls, d'**Fideliteitskaart** vum Buttek auswielen an **Kaart weisen, wann ech hei sinn** uschalten (kuck Fideliteitskaarten).
@@ -253,6 +253,7 @@ Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a m�
 | Akafen | Butteker an der Géigend: d'Distanz fir „Butteker am Ëmkrees vun xx km" | 10 km |
 | Akafen | Standuert- a Benoriichtegungs-Rechter, Toun a Wichtegkeet pro Buttek | |
 | Akafen | Benoriichtegung just am Beräich weisen | Un |
+| Akafen | Standard-Kaartenausschnëtt: wou d'Kaarten opginn, wann däi Standuert net bekannt ass (réck a zoom, dann Dësen Ausschnëtt huelen) | Net festgeluecht (ganz Welt) |
 | Backupen | Späicherplazen, Zäitplang, Zerécksetzen (kuck Backupen) | |
 | Updates & Info | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
 | Updates & Info | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
