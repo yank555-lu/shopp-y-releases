@@ -52,7 +52,7 @@ All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sce
 
 ### Spuntare
 
-- **Tocca** un articolo (o la sua casella) per segnarlo come preso. Se ne restano più di uno, Shopp-y chiede quanti ne hai presi, con la casella "Lascia gli altri nella lista" (attiva di default).
+- **Tocca** un articolo per segnarlo come preso. Se ne restano più di uno, Shopp-y chiede quanti ne hai presi, con la casella "Lascia gli altri nella lista" (attiva di default).
 - **Tocca un articolo preso** per rimetterlo tra quelli da comprare.
 - **Tieni premuto** un articolo per aprire il prodotto.
 - Un prodotto preso in un negozio è preso ovunque.
