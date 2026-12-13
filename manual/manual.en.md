@@ -140,7 +140,7 @@ A shop has a name, an address, a position on the map and a zone around it. The z
 
 1. Tap **+** (or the pencil on a shop's page).
 2. Use **Find shop on OpenStreetMap**: type a name to search around you, or tap the location button for shops near you. Picking a result fills in name, address and position.
-3. Or fill them in by hand: type the address, then drag the centre dot on the map to the entrance.
+3. Or fill them in by hand: type the address, or tap the map where the shop is (it opens on your position, or on the default map area from the settings), then drag the centre dot to the entrance.
 4. Set the zone: drag the range handle on the map or use the slider (30 to 2000 m, default 150 m).
 5. Optionally add a photo (take one or pick one) and switch **Notify** off for shops you don't want alerts from.
 6. Optionally pick the shop's **Loyalty card** and switch on **Show card while I'm here** (see Loyalty cards).
@@ -253,6 +253,7 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Shopping | Nearby shops: the distance for "Shops within xx km" | 10 km |
 | Shopping | Location and notification permissions, sound and importance per shop | |
 | Shopping | Show alert only while in the zone | On |
+| Shopping | Default map area: where maps open when your position isn't known (move and zoom, then Use this view) | Not set (whole world) |
 | Backups | Destinations, schedule, restore (see Backups) | |
 | Updates & about | Check for updates daily, Check now, Install | On |
 | Updates & about | Show the guided tour, User manual, About Shopp-y | |
