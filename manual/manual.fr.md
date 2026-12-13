@@ -140,7 +140,7 @@ Un magasin a un nom, une adresse, une position sur la carte et une zone autour. 
 
 1. Touchez **+** (ou le crayon sur la page d'un magasin).
 2. Utilisez **Trouver un magasin** sur OpenStreetMap : tapez un nom pour chercher autour de vous, ou touchez le bouton de localisation pour les magasins autour de vous. Choisir un résultat remplit nom, adresse et position.
-3. Ou remplissez à la main : tapez l'adresse, puis faites glisser le point central de la carte sur l'entrée.
+3. Ou remplissez à la main : tapez l'adresse, ou touchez la carte à l'endroit du magasin (elle s'ouvre sur votre position, ou sur la zone de carte par défaut des paramètres), puis faites glisser le point central sur l'entrée.
 4. Réglez la zone : faites glisser la poignée du rayon sur la carte ou utilisez le curseur (30 à 2000 m, 150 m par défaut).
 5. Ajoutez si vous voulez une photo (prise ou choisie) et désactivez les **Notifications** pour les magasins dont vous ne voulez pas d'alertes.
 6. Choisissez si vous voulez la **Carte de fidélité** du magasin et activez **Afficher la carte quand je suis ici** (voir Cartes de fidélité).
@@ -253,6 +253,7 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
 | Courses | Autorisations de localisation et de notification, son et importance par magasin | |
 | Courses | Alerte seulement dans la zone | Actif |
+| Courses | Zone de carte par défaut : où les cartes s'ouvrent quand votre position est inconnue (déplacez et zoomez, puis Utiliser cette vue) | Non définie (monde entier) |
 | Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
 | Mises à jour et infos | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
 | Mises à jour et infos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
