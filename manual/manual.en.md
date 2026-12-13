@@ -95,7 +95,7 @@ The Products tab is your catalog: everything you ever buy, whether it is on the 
 
 ### The product page
 
-Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, barcode, the shops that sell it, the auto-buy schedule with the next date, the **Health** section (see Health watch), and an **Open link** button. The pencil opens the edit page.
+Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, barcode, the shops that sell it, the auto-buy schedule with the next date, the **Health** section (see Health watch), and an **Open link** button. The pencil opens the edit page. Tap the photo to see it full screen: pinch to zoom, double tap to zoom in on a spot (and again to zoom back out), and close it with the round back button.
 
 ### Adding and editing
 
@@ -150,7 +150,7 @@ The map has a full-screen button. The bin icon deletes the shop and returns to t
 
 ### The shop page
 
-Tapping a shop opens its page: photo, address, distance, a map (tap it to navigate there with any maps app), and whether alerts are on with the zone size.
+Tapping a shop opens its page: photo, address, distance, a map (tap it to navigate there with any maps app), and whether alerts are on with the zone size. Tap the photo to see it full screen: pinch to zoom, double tap to zoom in on a spot (and again to zoom back out), and close it with the round back button.
 
 If the shop has a loyalty card, the page shows it with its barcode and number (tap it to show the card full screen), and whether the card is shown in the zone.
 
