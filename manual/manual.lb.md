@@ -253,7 +253,7 @@ Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a m�
 | Akafen | Butteker an der Géigend: d'Distanz fir „Butteker am Ëmkrees vun xx km" | 10 km |
 | Akafen | Standuert- a Benoriichtegungs-Rechter, Toun a Wichtegkeet pro Buttek | |
 | Akafen | Benoriichtegung just am Beräich weisen | Un |
-| Akafen | Standard-Kaartenausschnëtt: wou d'Kaarten opginn, wann däi Standuert net bekannt ass (réck a zoom, dann Dësen Ausschnëtt huelen) | Net festgeluecht (ganz Welt) |
+| Akafen | Standard-Kaartenausschnëtt: wou d'Kaarten opginn, wann däi Standuert net bekannt ass (rëckel an vergréisser, dann Speicheren) | Net festgeluecht (ganz Welt) |
 | Backupen | Späicherplazen, Zäitplang, Zerécksetzen (kuck Backupen) | |
 | Updates & Info | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
 | Updates & Info | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
