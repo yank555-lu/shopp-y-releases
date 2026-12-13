@@ -52,7 +52,7 @@ When the list opens, it picks the shop whose zone you are standing in. Otherwise
 
 ### Ticking things off
 
-- **Tap** an item (or its checkbox) to mark it picked up. If more than one is left, Shopp-y asks how many you took, with a "keep the rest on the list" box (on by default).
+- **Tap** an item to mark it picked up. If more than one is left, Shopp-y asks how many you took, with a "keep the rest on the list" box (on by default).
 - **Tap a picked-up item** to put it back on the to-buy part.
 - **Long-press** an item to open the product.
 - A product picked up in one shop is picked up everywhere.
