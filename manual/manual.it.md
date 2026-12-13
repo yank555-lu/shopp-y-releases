@@ -177,14 +177,14 @@ Tieni le tue carte fedeltà in Shopp-y e mostrale alla cassa senza frugare nel p
 1. Apri **Impostazioni > Catalogo > Carte fedeltà** e tocca **+**.
 2. Dai un nome alla carta (per esempio la catena di negozi).
 3. Tocca il pulsante di scansione in **Numero della carta** e inquadra il codice a barre della carta. Numero e tipo di codice vengono compilati. Puoi anche digitare il numero e scegliere il **Tipo di codice a barre** stampato sulla carta (EAN-13 se non sei sicuro); un'anteprima mostra il codice come apparirà.
-4. Se vuoi, aggiungi una foto della carta.
+4. Se vuoi, aggiungi una foto della carta e scegli il suo **Colore** (un colore pronto o **Personalizzato…**).
 5. Tocca la spunta per salvare.
 
 ### Usare una carta nei negozi
 
 Nella pagina di modifica di un negozio, scegli la carta in **Carta fedeltà**. Più negozi possono condividere la stessa carta, così tutti i negozi di una catena usano una sola carta.
 
-- **Nella lista:** quando nel menu è scelto un solo negozio e ha una carta, in alto appare un pulsante carta. Mostra la carta a schermo intero con codice a barre, numero e foto. Lo schermo va alla luminosità massima e resta acceso, così lo scanner della cassa può leggerlo.
+- **Nella lista:** quando nel menu è scelto un solo negozio e ha una carta, in alto appare un pulsante carta. Mostra la carta a schermo intero, disegnata come una vera carta nel suo colore su sfondo nero, sempre in orizzontale (in un verso o nell'altro). Codice a barre e numero stanno su un riquadro bianco. Tocca la carta per girarla e vedere la sua foto, se ne ha una. Lo schermo va alla luminosità massima e resta acceso, così lo scanner della cassa può leggerlo.
 - **Mostra la carta quando sono qui:** una notifica con il codice a barre della carta resta finché sei nella zona del negozio e sparisce quando esci. Toccala per aprire la carta a schermo intero. Funziona anche quando gli avvisi dei prodotti del negozio sono disattivati. Servono gli stessi permessi degli avvisi dei negozi, e appare solo quando entri nella zona.
 - Tutte le notifiche delle carte condividono un unico canale, **Carte fedeltà**, che imposti in Android in un solo punto.
 
