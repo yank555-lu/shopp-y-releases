@@ -177,14 +177,14 @@ Keep your loyalty cards in Shopp-y and show them at the checkout without digging
 1. Open **Settings > Catalog > Loyalty cards** and tap **+**.
 2. Give the card a name (for example the shop chain).
 3. Tap the scan button in **Card number** and point the camera at the card's barcode. The number and the barcode type are filled in for you. You can also type the number and pick the **Barcode type** printed on the card (EAN-13 when unsure); a preview shows the barcode as it will appear.
-4. Optionally add a photo of the card.
+4. Optionally add a photo of the card, and pick its **Colour** (a ready-made colour or **Custom…**).
 5. Tap the checkmark to save.
 
 ### Using a card in shops
 
 On a shop's edit page, pick the card under **Loyalty card**. Several shops can share the same card, so all shops of a chain use one card.
 
-- **On the list:** when one shop is picked in the shop dropdown and it has a card, a card button appears at the top. It shows the card full screen with the barcode, the number and the photo. The screen goes to full brightness and stays on, so the checkout scanner can read it.
+- **On the list:** when one shop is picked in the shop dropdown and it has a card, a card button appears at the top. It shows the card full screen, drawn like a real card in its colour on a black background, always in landscape (either way round). The barcode and number sit on a white panel. Tap the card to turn it over to its photo, if it has one. The screen goes to full brightness and stays on, so the checkout scanner can read it.
 - **Show card while I'm here:** a notification with the card's barcode stays while you are in the shop's zone and goes away when you leave. Tap it to open the card full screen. This works even when the shop's product alerts are switched off. It needs the same permissions as shop alerts, and only appears when you walk into the zone.
 - All card notifications share one notification channel, **Loyalty cards**, so you can set them up in Android in one place.
 
