@@ -253,7 +253,7 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Shopping | Nearby shops: the distance for "Shops within xx km" | 10 km |
 | Shopping | Location and notification permissions, sound and importance per shop | |
 | Shopping | Show alert only while in the zone | On |
-| Shopping | Default map area: where maps open when your position isn't known (move and zoom, then Use this view) | Not set (whole world) |
+| Shopping | Default map area: where maps open when your position isn't known (move and zoom, then Save) | Not set (whole world) |
 | Backups | Destinations, schedule, restore (see Backups) | |
 | Updates & about | Check for updates daily, Check now, Install | On |
 | Updates & about | Show the guided tour, User manual, About Shopp-y | |
