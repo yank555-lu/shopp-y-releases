@@ -52,7 +52,7 @@ Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bas
 
 ### Ofhaken
 
-- **Tipp** op eng Saach (oder säi Käschtchen), fir se als geholl ze markéieren. Wann der nach méi do sinn, freet Shopp-y, wéi vill's de geholl hues, mat dem Käschtchen „Déi aner op der Lëscht loossen" (standardméisseg un).
+- **Tipp** op eng Saach, fir se als geholl ze markéieren. Wann der nach méi do sinn, freet Shopp-y, wéi vill's de geholl hues, mat dem Käschtchen „Déi aner op der Lëscht loossen" (standardméisseg un).
 - **Tipp op eng geholl Saach**, fir se erëm op „ze kafen" ze setzen.
 - **Laang drécken** mécht den Artikel op.
 - En Artikel, deen's de an engem Buttek hëls, ass iwwerall geholl.
