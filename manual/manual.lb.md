@@ -177,14 +177,14 @@ Hal deng Fideliteitskaarten am Shopp-y a weis se un der Keess, ouni am Portemonn
 1. Maach **Astellungen > Katalog > Fideliteitskaarten** op an tipp op **+**.
 2. Gëff der Kaart en Numm (zum Beispill d'Kette vum Buttek).
 3. Tipp op de Scan-Knäppchen am Feld **Kaartennummer** a riicht d'Kamera op de Barcode vun der Kaart. D'Nummer an de Barcode-Typ ginn ausgefëllt. Du kanns d'Nummer och antippen an de **Barcode-Typ** auswielen, deen op der Kaart steet (am Zweiwel EAN-13); e Virbléck weist de Barcode, sou wéi en erschéngt.
-4. Wann's de wëlls, eng Foto vun der Kaart derbäisetzen.
+4. Wann's de wëlls, eng Foto vun der Kaart derbäisetzen, an hir **Faarf** auswielen (eng fäerdeg Faarf oder **Eegen…**).
 5. Mam Haken späicheren.
 
 ### Kaarten an de Butteker benotzen
 
 Wiel op der Ännerungssäit vun engem Buttek d'Kaart ënner **Fideliteitskaart**. E puer Butteker kënnen déi selwecht Kaart deelen, sou benotzen all Butteker vun enger Kette eng Kaart.
 
-- **Op der Lëscht:** Wann an der Auswiel ee Buttek mat enger Kaart ausgewielt ass, erschéngt uewen e Kaarte-Knäppchen. E weist d'Kaart am Vollbild mam Barcode, der Nummer an der Foto. De Schierm geet op déi voll Hellegkeet a bleift un, fir datt de Scanner un der Keess e liese kann.
+- **Op der Lëscht:** Wann an der Auswiel ee Buttek mat enger Kaart ausgewielt ass, erschéngt uewen e Kaarte-Knäppchen. E weist d'Kaart am Vollbild, gezeechent wéi eng richteg Kaart an hirer Faarf op schwaarzem Hannergrond, ëmmer am Queeschformat (an déi eng oder aner Richtung). De Barcode an d'Nummer stinn op engem wäisse Feld. Tipp op d'Kaart, fir se op hir Foto ëmzedréinen, wann se eng huet. De Schierm geet op déi voll Hellegkeet a bleift un, fir datt de Scanner un der Keess e liese kann.
 - **Kaart weisen, wann ech hei sinn:** Eng Benoriichtegung mam Barcode vun der Kaart bleift, soulaang's de am Beräich vum Buttek bass, a geet ewech, wann's de gees. Tipp drop, fir d'Kaart am Vollbild opzemaachen. Dat geet och, wann d'Benoriichtegunge fir d'Artikele vum Buttek aus sinn. Et brauch déi selwecht Rechter wéi d'Butteks-Benoriichtegungen an erschéngt just, wann's de an de Beräich kënns.
 - All Kaarte-Benoriichtegungen deelen ee Kanal, **Fideliteitskaarten**, deen's de am Android op enger Plaz astells.
 
