@@ -25,6 +25,8 @@ A short guided tour (9 pages) explains the main ideas: shops, products, the list
 | Shops | Where you buy, with position and alert zone |
 | Settings | Look and feel, list behaviour, alerts, catalog, backups, updates |
 
+Swipe left or right anywhere on a tab to move to the next or previous one.
+
 ### Permissions
 
 | Permission | Why | Without it |
@@ -213,7 +215,7 @@ Low, moderate and high follow the UK "traffic light" values, which Open Food Fac
 
 - When you put a product on the list (from 0 with the **+** button), and when you tick it off or scan it in the shop. A popup lists the warnings: **Continue anyway** goes ahead, **Cancel** stops.
 - **Warn when** chooses where this happens: saving a new product, putting a product on the list, and picking one up (tap or scan). All three are on by default.
-- Products with a warning show a small red warning sign in the List and Products tabs and on a shop's product list.
+- Products with a warning show a small red warning sign in the List and Products tabs.
 - The product page has a **Health** section with what is known: nutrients with their rating, allergens, traces and additives. What you watch is shown first, in red.
 
 ### Where the data comes from
