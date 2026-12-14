@@ -25,6 +25,8 @@ Una breve visita guidata (9 pagine) spiega l'essenziale: negozi, prodotti, lista
 | Negozi | Dove compri, con posizione e zona di avviso |
 | Impostazioni | Aspetto, comportamento della lista, avvisi, catalogo, backup, aggiornamenti |
 
+Scorri a sinistra o a destra su una scheda per passare alla successiva o alla precedente.
+
 ### Permessi
 
 | Permesso | Perché | Senza |
@@ -213,7 +215,7 @@ Basso, moderato e alto seguono i valori "semaforo" britannici, usati anche da Op
 
 - Quando metti un prodotto nella lista (da 0 con il pulsante **+**), e quando lo spunti o lo scansioni in negozio. Una finestra elenca gli avvisi: **Continua comunque** prosegue, **Annulla** si ferma.
 - **Avvisa quando** sceglie dove succede: salvando un nuovo prodotto, mettendo un prodotto nella lista e prendendolo (tocco o scansione). Tutti e tre sono attivi di default.
-- I prodotti con un avviso mostrano un piccolo segnale rosso nelle schede Lista e Prodotti e nell'elenco dei prodotti di un negozio.
+- I prodotti con un avviso mostrano un piccolo segnale rosso nelle schede Lista e Prodotti.
 - La pagina del prodotto ha una sezione **Salute** con ciò che si sa: nutrienti con il loro livello, allergeni, tracce e additivi. Ciò che controlli compare per primo, in rosso.
 
 ### Da dove vengono i dati
