@@ -272,9 +272,9 @@ Aggiungine quante vuoi in **Impostazioni > Backup > Aggiungi destinazione**; ogn
 | Tipo | Cosa inserisci |
 | --- | --- |
 | Cartella su questo telefono | Scegli una cartella (telefono, scheda SD o una cartella sincronizzata da un'altra app, es. Syncthing) |
-| Nextcloud / WebDAV | Indirizzo del server, nome utente, una password per app (Nextcloud: Impostazioni > Sicurezza), cartella facoltativa |
-| Cartella di rete (SMB) | Nome o IP del server, condivisione, cartella facoltativa, nome utente, password, dominio facoltativo |
-| Server SFTP | Server, porta (22), cartella facoltativa, nome utente, password. L'impronta del server viene accettata la prima volta e poi verificata |
+| Nextcloud / WebDAV | Indirizzo del server, nome utente, una password per app (Nextcloud: Impostazioni > Sicurezza), percorso facoltativo (es. `/backups/Shopp-y`) |
+| Cartella di rete (SMB) | Nome o IP del server, condivisione, percorso facoltativo (es. `/backups/Shopp-y`), nome utente, password, dominio facoltativo |
+| Server SFTP | Server, porta (22), percorso facoltativo (es. `/backups/Shopp-y`), nome utente, password. L'impronta del server viene accettata la prima volta e poi verificata |
 
 **Prova connessione** controlla una destinazione prima di fidarti. Le password sono cifrate con l'archivio sicuro del telefono e non fanno parte del backup; su un nuovo telefono reimposti le destinazioni.
 
