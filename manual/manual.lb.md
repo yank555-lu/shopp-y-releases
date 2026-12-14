@@ -272,9 +272,9 @@ Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > S
 | Aart | Wat's de agëss |
 | --- | --- |
 | Dossier op dësem Handy | En Dossier eraussichen (Handy, SD-Kaart, oder en Dossier, deen eng aner App synchroniséiert, z. B. Syncthing) |
-| Nextcloud / WebDAV | Server-Adress, Benotzernumm, e Passwuert fir d'App (Nextcloud: Astellungen > Sécherheet), wann's de wëlls en Dossier |
-| Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann's de wëlls en Dossier, Benotzernumm, Passwuert, wann néideg en Domain |
-| SFTP-Server | Server, Port (22), wann's de wëlls en Dossier, Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier iwwerholl an duerno gepréift |
+| Nextcloud / WebDAV | Server-Adress, Benotzernumm, e Passwuert fir d'App (Nextcloud: Astellungen > Sécherheet), wann's de wëlls e Pad (z. B. `/backups/Shopp-y`) |
+| Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann's de wëlls e Pad (z. B. `/backups/Shopp-y`), Benotzernumm, Passwuert, wann néideg en Domain |
+| SFTP-Server | Server, Port (22), wann's de wëlls e Pad (z. B. `/backups/Shopp-y`), Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier iwwerholl an duerno gepréift |
 
 **Verbindung testen** préift eng Späicherplaz, ier's de dech drop verléiss. D'Passwierder si mam séchere Späicher vum Handy verschlësselt a sinn net am Backup; op engem neien Handy riichts de d'Späicherplaze nei an.
 
