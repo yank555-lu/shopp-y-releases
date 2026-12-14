@@ -272,9 +272,9 @@ Add as many as you like in **Settings > Backups > Add destination**; every backu
 | Type | What you enter |
 | --- | --- |
 | Folder on this phone | Pick a folder (phone, SD card, or a folder another app syncs, e.g. Syncthing) |
-| Nextcloud / WebDAV | Server address, user name, an app password (Nextcloud: Settings > Security), optional folder |
-| Network share (SMB) | Server name or IP, share, optional folder, user name, password, optional domain |
-| SFTP server | Server, port (22), optional folder, user name, password. The server's fingerprint is trusted the first time and checked afterwards |
+| Nextcloud / WebDAV | Server address, user name, an app password (Nextcloud: Settings > Security), optional path (e.g. `/backups/Shopp-y`) |
+| Network share (SMB) | Server name or IP, share, optional path (e.g. `/backups/Shopp-y`), user name, password, optional domain |
+| SFTP server | Server, port (22), optional path (e.g. `/backups/Shopp-y`), user name, password. The server's fingerprint is trusted the first time and checked afterwards |
 
 **Test connection** checks a destination before you rely on it. Passwords are encrypted with the phone's secure storage and are not part of the backup, so on a new phone you set destinations up again.
 
