@@ -25,6 +25,8 @@ Ein kurzer Rundgang (9 Seiten) erklärt das Wichtigste: Geschäfte, Produkte, di
 | Geschäfte | Wo du einkaufst, mit Standort und Benachrichtigungsbereich |
 | Einstellungen | Aussehen, Verhalten der Liste, Benachrichtigungen, Katalog, Sicherungen, Updates |
 
+Wische auf einem Tab nach links oder rechts, um zum nächsten oder vorherigen zu wechseln.
+
 ### Berechtigungen
 
 | Berechtigung | Wofür | Ohne sie |
@@ -213,7 +215,7 @@ Niedrig, mittel und hoch folgen den britischen „Ampel"-Werten, die auch Open F
 
 - Wenn du ein Produkt auf die Liste setzt (von 0 mit dem Knopf **+**) und wenn du es im Geschäft abhakst oder scannst. Ein Fenster zeigt die Warnungen: **Trotzdem weiter** macht weiter, **Abbrechen** hält an.
 - **Warnen, wenn** legt fest, wo das passiert: beim Speichern eines neuen Produkts, beim Setzen auf die Liste und beim Einpacken (Tippen oder Scannen). Alle drei sind standardmäßig an.
-- Produkte mit einer Warnung zeigen ein kleines rotes Warnzeichen in den Tabs Liste und Produkte und in der Produktliste eines Geschäfts.
+- Produkte mit einer Warnung zeigen ein kleines rotes Warnzeichen in den Tabs Liste und Produkte.
 - Die Produktseite hat einen Bereich **Gesundheit** mit dem, was bekannt ist: Nährwerte mit ihrer Einstufung, Allergene, Spuren und Zusatzstoffe. Was du prüfst, steht zuerst, in Rot.
 
 ### Woher die Daten kommen
