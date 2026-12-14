@@ -272,9 +272,9 @@ Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une
 | Type | Ce que vous saisissez |
 | --- | --- |
 | Dossier sur ce téléphone | Choisir un dossier (téléphone, carte SD, ou dossier synchronisé par une autre appli, p. ex. Syncthing) |
-| Nextcloud / WebDAV | Adresse du serveur, nom d'utilisateur, un mot de passe d'application (Nextcloud : Paramètres > Sécurité), dossier facultatif |
-| Partage réseau (SMB) | Nom ou IP du serveur, partage, dossier facultatif, nom d'utilisateur, mot de passe, domaine facultatif |
-| Serveur SFTP | Serveur, port (22), dossier facultatif, nom d'utilisateur, mot de passe. L'empreinte du serveur est acceptée la première fois puis vérifiée |
+| Nextcloud / WebDAV | Adresse du serveur, nom d'utilisateur, un mot de passe d'application (Nextcloud : Paramètres > Sécurité), chemin facultatif (p. ex. `/backups/Shopp-y`) |
+| Partage réseau (SMB) | Nom ou IP du serveur, partage, chemin facultatif (p. ex. `/backups/Shopp-y`), nom d'utilisateur, mot de passe, domaine facultatif |
+| Serveur SFTP | Serveur, port (22), chemin facultatif (p. ex. `/backups/Shopp-y`), nom d'utilisateur, mot de passe. L'empreinte du serveur est acceptée la première fois puis vérifiée |
 
 **Tester la connexion** vérifie une destination avant de compter dessus. Les mots de passe sont chiffrés avec le stockage sécurisé du téléphone et ne font pas partie de la sauvegarde ; sur un nouveau téléphone, vous recréez les destinations.
 
