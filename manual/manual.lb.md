@@ -88,6 +88,7 @@ Den Tab Artikelen ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 ### D'Artikellëscht
 
 - All Zeil weist d'Foto (oder d'Kategorie-Symbol), d'Eenheet („pro Paak") an, wann automatesch kaafen un ass, wéi dacks („1 Paak all 15 Deeg").
+- De Filter **Buttek** uewen weist just d'Artikelen vun engem Buttek, vun de Butteker am Ëmkrees („Butteker am Ëmkrees vun xx km", Standard) oder **All d'Butteker**. En fänkt mam Buttek un, an deem's de bass, wéi den Tab Lëscht. D'Sich sicht ëmmer an allen Artikelen.
 - Mat **+ / -** riets setz de en Artikel op d'Akaafslëscht a sees, wéi vill.
 - Eng rout Zeil **Feelt: ...** weist Artikelen ouni Buttek, Eenheet oder Kategorie.
 - **Sortéieren** no Kategorie (Iwwerschrëften zum Zouklappen mat der Zuel, plus „All zouklappen / opklappen") oder no Numm.
@@ -154,7 +155,7 @@ Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaar
 
 Wann de Buttek eng Fideliteitskaart huet, weist d'Säit se mam Barcode an der Nummer (tipp drop fir se am Vollbild ze weisen), an ob d'Fideliteitskaart am Beräich ugewise gëtt.
 
-**Artikelen an dësem Buttek** weist alles, wat et do gëtt, no Kategorie gruppéiert wéi am Tab Artikelen, mat + / - Knäppercher. Sou fëlls de d'Lëscht schonn doheem.
+**Artikelen an dësem Buttek** mécht den Tab Artikelen op, gefiltert op dëse Buttek, mat senge + / - Knäppercher. Sou fëlls de d'Lëscht schonn doheem.
 
 ## Butteks-Benoriichtegungen
 
