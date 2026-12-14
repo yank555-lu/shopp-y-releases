@@ -88,6 +88,7 @@ L'onglet Produits est votre catalogue : tout ce que vous achetez, sur la liste o
 ### La liste des produits
 
 - Chaque ligne montre la photo (ou l'icône de catégorie), l'unité (« par paquet ») et, si l'achat automatique est actif, son rythme (« 1 paquet tous les 15 jours »).
+- Le filtre **Magasin** en haut ne montre que les produits vendus dans un magasin, dans les magasins proches (« Magasins à moins de xx km », par défaut) ou dans **Tous les magasins**. Il démarre sur le magasin où vous êtes, comme l'onglet Liste. La recherche parcourt toujours tous les produits.
 - Les boutons **+ / -** à droite mettent un produit sur la liste de courses et règlent la quantité.
 - Une ligne rouge **Manque : ...** signale les produits sans magasin, unité ou catégorie.
 - **Trier** par catégorie (en-têtes repliables avec un nombre, plus « Tout replier / déplier ») ou par nom.
@@ -154,7 +155,7 @@ Toucher un magasin ouvre sa page : photo, adresse, distance, une carte (touchez-
 
 Si le magasin a une carte de fidélité, la page l'affiche avec son code-barres et son numéro (touchez-la pour l'afficher en plein écran), et indique si la carte est affichée dans la zone.
 
-**Produits de ce magasin** liste tout ce qu'il vend, groupé par catégorie comme l'onglet Produits, avec des boutons + / -. Utilisez-le à la maison pour remplir la liste avant d'y aller.
+**Produits de ce magasin** ouvre l'onglet Produits filtré sur ce magasin, avec ses boutons + / -. Utilisez-le à la maison pour remplir la liste avant d'y aller.
 
 ## Alertes de magasin
 
