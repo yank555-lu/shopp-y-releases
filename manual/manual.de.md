@@ -88,6 +88,7 @@ Der Tab Produkte ist dein Katalog: alles, was du je kaufst, ob es auf der Liste 
 ### Die Produktliste
 
 - Jede Zeile zeigt das Foto (oder das Kategorie-Symbol), die Einheit („pro Packung") und, wenn automatisch kaufen an ist, den Plan („1 Packung alle 15 Tage").
+- Der Filter **Geschäft** oben zeigt nur die Produkte eines Geschäfts, der Geschäfte in der Nähe („Geschäfte im Umkreis von xx km", Standard) oder **Alle Geschäfte**. Er startet auf dem Geschäft, in dem du bist, wie der Tab Liste. Die Suche durchsucht immer alle Produkte.
 - Mit **+ / -** rechts setzt du ein Produkt auf die Einkaufsliste und bestimmst die Menge.
 - Eine rote Zeile **Fehlt: ...** markiert Produkte ohne Geschäft, Einheit oder Kategorie.
 - **Sortieren** nach Kategorie (einklappbare Überschriften mit Anzahl, plus „Alle zuklappen / aufklappen") oder nach Name.
@@ -154,7 +155,7 @@ Ein Tipp auf ein Geschäft öffnet seine Seite: Foto, Adresse, Entfernung, eine 
 
 Hat das Geschäft eine Kundenkarte, zeigt die Seite sie mit Barcode und Nummer (antippen für Vollbild) und ob die Karte im Bereich angezeigt wird.
 
-**Produkte in diesem Geschäft** zeigt alles, was es dort gibt, nach Kategorie gruppiert wie im Tab Produkte, mit + / - Knöpfen. So füllst du die Liste schon zu Hause.
+**Produkte in diesem Geschäft** öffnet den Tab Produkte, gefiltert auf dieses Geschäft, mit seinen + / - Knöpfen. So füllst du die Liste schon zu Hause.
 
 ## Geschäfts-Benachrichtigungen
 
