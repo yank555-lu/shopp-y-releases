@@ -25,6 +25,8 @@ E kuerze Rondgang (9 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'L�
 | Butteker | Wou's de akeefs, mat Standuert a Beräich fir d'Benoriichtegungen |
 | Astellungen | Ausgesinn, wéi d'Lëscht sech verhält, Benoriichtegungen, Katalog, Backupen, Updaten |
 
+Wësch op engem Tab no lénks oder no riets, fir op deen nächsten oder op de virege Tab ze kommen.
+
 ### Rechter
 
 | Recht | Fir wat | Ouni |
@@ -213,7 +215,7 @@ Niddreg, mëttel an héich ginn no de britesche „Verkéiersluucht"-Wäerter, d
 
 - Wann's de en Artikel op d'Lëscht setz (vun 0 aus mam Knäppchen **+**), a wann's de en am Buttek ofhaaks oder scanns. Eng Fënster weist d'Warnungen: **Trotzdeem weider** mécht weider, **Ofbriechen** hält op.
 - **Warnen, wann** leet fest, wou dat geschitt: beim Späichere vun engem neien Artikel, beim Setzen op d'Lëscht an beim Apaken (tippen oder scannen). All dräi sinn standardméisseg un.
-- Artikele mat enger Warnung weisen e klengt rout Warnzeechen an den Tabs Lëscht an Artikelen an an der Artikellëscht vun engem Buttek.
+- Artikele mat enger Warnung weisen e klengt rout Warnzeechen an den Tabs Lëscht an Artikelen.
 - D'Säit vum Artikel huet en Deel **Gesondheet** mat deem, wat bekannt ass: Nährwäerter mat hirer Astufung, Allergenen, Spueren an Zousazstoffer. Wat's de kucks, steet als éischt, a rout.
 
 ### Wou d'Donnéeë hierkommen
