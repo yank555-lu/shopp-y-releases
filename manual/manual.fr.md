@@ -25,6 +25,8 @@ Une courte visite guidée (9 pages) présente l'essentiel : magasins, produits, 
 | Magasins | Où vous achetez, avec position et zone d'alerte |
 | Paramètres | Apparence, comportement de la liste, alertes, catalogue, sauvegardes, mises à jour |
 
+Glissez vers la gauche ou la droite sur un onglet pour passer au suivant ou au précédent.
+
 ### Autorisations
 
 | Autorisation | Pourquoi | Sans elle |
@@ -213,7 +215,7 @@ Faible, modéré et élevé suivent les valeurs « feu tricolore » britanniques
 
 - Quand vous mettez un produit sur la liste (depuis 0 avec le bouton **+**), et quand vous le cochez ou le scannez au magasin. Une fenêtre liste les avertissements : **Continuer quand même** poursuit, **Annuler** arrête.
 - **Avertir quand** choisit où cela se produit : en enregistrant un nouveau produit, en mettant un produit sur la liste, et en le prenant (toucher ou scanner). Les trois sont activés par défaut.
-- Les produits avec un avertissement portent un petit signe rouge dans les onglets Liste et Produits et dans la liste des produits d'un magasin.
+- Les produits avec un avertissement portent un petit signe rouge dans les onglets Liste et Produits.
 - La page du produit a une section **Santé** avec ce qui est connu : nutriments avec leur niveau, allergènes, traces et additifs. Ce que vous surveillez apparaît en premier, en rouge.
 
 ### D'où viennent les données
