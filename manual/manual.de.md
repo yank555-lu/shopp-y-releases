@@ -272,9 +272,9 @@ Füge unter **Einstellungen > Sicherungen > Speicherort hinzufügen** so viele h
 | Art | Was du einträgst |
 | --- | --- |
 | Ordner auf diesem Handy | Einen Ordner wählen (Handy, SD-Karte oder ein Ordner, den eine andere App synchronisiert, z. B. Syncthing) |
-| Nextcloud / WebDAV | Serveradresse, Benutzername, ein App-Passwort (Nextcloud: Einstellungen > Sicherheit), optional ein Ordner |
-| Netzwerkfreigabe (SMB) | Servername oder IP, Freigabe, optional Ordner, Benutzername, Passwort, optional Domäne |
-| SFTP-Server | Server, Port (22), optional Ordner, Benutzername, Passwort. Der Fingerabdruck des Servers wird beim ersten Mal übernommen und danach geprüft |
+| Nextcloud / WebDAV | Serveradresse, Benutzername, ein App-Passwort (Nextcloud: Einstellungen > Sicherheit), optional ein Pfad (z. B. `/backups/Shopp-y`) |
+| Netzwerkfreigabe (SMB) | Servername oder IP, Freigabe, optional Pfad (z. B. `/backups/Shopp-y`), Benutzername, Passwort, optional Domäne |
+| SFTP-Server | Server, Port (22), optional Pfad (z. B. `/backups/Shopp-y`), Benutzername, Passwort. Der Fingerabdruck des Servers wird beim ersten Mal übernommen und danach geprüft |
 
 **Verbindung testen** prüft einen Speicherort, bevor du dich darauf verlässt. Passwörter sind mit dem sicheren Speicher des Handys verschlüsselt und nicht Teil der Sicherung; auf einem neuen Handy richtest du die Speicherorte neu ein.
 
