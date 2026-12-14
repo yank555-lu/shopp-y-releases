@@ -88,6 +88,7 @@ La scheda Prodotti è il tuo catalogo: tutto ciò che compri, nella lista o no.
 ### L'elenco dei prodotti
 
 - Ogni riga mostra la foto (o l'icona della categoria), l'unità ("per confezione") e, se l'acquisto automatico è attivo, la cadenza ("1 confezione ogni 15 giorni").
+- Il filtro **Negozio** in alto mostra solo i prodotti di un negozio, dei negozi vicini ("Negozi entro xx km", predefinito) o **Tutti i negozi**. Parte dal negozio in cui ti trovi, come la scheda Lista. La ricerca guarda sempre tutti i prodotti.
 - I pulsanti **+ / -** a destra mettono un prodotto nella lista della spesa e ne impostano la quantità.
 - Una riga rossa **Manca: ...** segnala i prodotti senza negozio, unità o categoria.
 - **Ordina** per categoria (intestazioni comprimibili con conteggio, più "Comprimi / espandi tutto") o per nome.
@@ -154,7 +155,7 @@ Toccando un negozio si apre la sua pagina: foto, indirizzo, distanza, una mappa 
 
 Se il negozio ha una carta fedeltà, la pagina la mostra con codice a barre e numero (toccala per vederla a schermo intero), e indica se la carta viene mostrata nella zona.
 
-**Prodotti di questo negozio** elenca tutto quello che vende, raggruppato per categoria come la scheda Prodotti, con pulsanti + / -. Usalo a casa per riempire la lista prima di andarci.
+**Prodotti di questo negozio** apre la scheda Prodotti filtrata su quel negozio, con i suoi pulsanti + / -. Usalo a casa per riempire la lista prima di andarci.
 
 ## Avvisi dei negozi
 
