@@ -88,6 +88,7 @@ The Products tab is your catalog: everything you ever buy, whether it is on the 
 ### The product list
 
 - Each row shows the photo (or category icon), the unit ("per pack") and, when auto-buy is on, its schedule ("1 pack every 15 days").
+- The **Shop** filter at the top shows only the products sold at one shop, or at all shops nearby ("Shops within xx km", the default), or **All shops**. It starts on the shop you're in, like the List tab. Searching always looks through all products.
 - The **+ / -** buttons on the right put a product on the shopping list and set how many.
 - A red **Missing: ...** line flags products without a shop, unit or category.
 - **Sort** by category (collapsible headers with a count, plus a fold/unfold-all button) or by name.
@@ -154,7 +155,7 @@ Tapping a shop opens its page: photo, address, distance, a map (tap it to naviga
 
 If the shop has a loyalty card, the page shows it with its barcode and number (tap it to show the card full screen), and whether the card is shown in the zone.
 
-**Products at this shop** lists everything that shop sells, grouped by category like the Products tab, with + / - buttons. Use it at home to fill the list before going there.
+**Products at this shop** opens the Products tab filtered on that shop, with its + / - buttons. Use it at home to fill the list before going there.
 
 ## Shop alerts
 
