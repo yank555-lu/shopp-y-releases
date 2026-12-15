@@ -58,7 +58,7 @@ When the list opens, it picks the shop whose zone you are standing in. Otherwise
 - **Tap a picked-up item** to put it back on the to-buy part.
 - **Long-press** an item to open the product.
 - A product picked up in one shop is picked up everywhere.
-- The link button on the right opens the product's web link, if it has one.
+- Each row shows the photo, the name with its category below, and on the right the quantity with the unit's short name ("1.5 kg"). The web link is on the product page (long-press).
 
 ### Scanning to tick off
 
@@ -110,7 +110,7 @@ The **+** button adds a product. Fields:
 | Photo | **Take photo** with the camera, or pick one from the phone |
 | Name | Required |
 | Category | Your own categories, each with an icon |
-| Unit | Bottle, pack, kg ... your own list. In Settings > Catalog > Units, tick "Quantities with decimals (e.g. 1.5)" for units like kg or l; others stay whole numbers |
+| Unit | Bottle, pack, kg ... your own list. In Settings > Catalog > Units, tick "Quantities with decimals (e.g. 1.5)" for units like kg or l; others stay whole numbers. A unit's **Short name** (up to 3 characters, e.g. kg, pc) is shown next to quantities on the list |
 | Web link | For products bought online |
 | Available at | Tick every shop that sells it |
 | Auto-buy | See below |
