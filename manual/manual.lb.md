@@ -98,7 +98,7 @@ Den Tab Artikelen ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 
 ### D'Säit vun engem Artikel
 
-Wann's de op en Artikel tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et en gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheet), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen.
+Wann's de op en Artikel tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et en gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheet), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
 
 ### Derbäisetzen an änneren
 
@@ -153,7 +153,7 @@ D'Kaart huet e Knäppchen fir de ganze Schierm. D'Dreckskëscht läscht de Butte
 
 ### D'Säit vun engem Buttek
 
-Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaart (tipp drop, fir mat iergendenger Kaarten-App dohinner ze navigéieren), an ob d'Benoriichtegungen un sinn, mat der Gréisst vum Beräich. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen.
+Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaart (tipp drop, fir mat iergendenger Kaarten-App dohinner ze navigéieren), an ob d'Benoriichtegungen un sinn, mat der Gréisst vum Beräich. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
 
 Wann de Buttek eng Fideliteitskaart huet, weist d'Säit se mam Barcode an der Nummer (tipp drop fir se am Vollbild ze weisen), an ob d'Fideliteitskaart am Beräich ugewise gëtt.
 
