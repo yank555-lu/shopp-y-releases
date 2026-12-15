@@ -58,7 +58,7 @@ Le champ **Magasin** en haut filtre la liste :
 - **Touchez un article pris** pour le remettre dans ce qu'il reste à acheter.
 - **Un appui long** ouvre le produit.
 - Un produit pris dans un magasin est pris partout.
-- Le bouton lien à droite ouvre le lien web du produit, s'il en a un.
+- Chaque ligne montre la photo, le nom avec sa catégorie dessous, et à droite la quantité avec l'abréviation de l'unité (« 1,5 kg »). Le lien web est sur la page du produit (appui long).
 
 ### Scanner pour cocher
 
@@ -110,7 +110,7 @@ Le bouton **+** ajoute un produit. Champs :
 | Photo | **Prendre une photo** avec l'appareil, ou en choisir une sur le téléphone |
 | Nom | Obligatoire |
 | Catégorie | Vos propres catégories, chacune avec une icône |
-| Unité | Bouteille, paquet, kg ... votre propre liste. Dans Paramètres > Catalogue > Unités, cochez « Quantités avec décimales (p. ex. 1,5) » pour kg ou l ; les autres restent en nombres entiers |
+| Unité | Bouteille, paquet, kg ... votre propre liste. Dans Paramètres > Catalogue > Unités, cochez « Quantités avec décimales (p. ex. 1,5) » pour kg ou l ; les autres restent en nombres entiers. L'**Abréviation** d'une unité (3 caractères max., p. ex. kg, pc) s'affiche à côté des quantités sur la liste |
 | Lien web | Pour les produits achetés en ligne |
 | Disponible chez | Cochez chaque magasin qui le vend |
 | Achat automatique | Voir ci-dessous |
