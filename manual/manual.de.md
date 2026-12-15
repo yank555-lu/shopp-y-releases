@@ -98,7 +98,7 @@ Der Tab Produkte ist dein Katalog: alles, was du je kaufst, ob es auf der Liste 
 
 ### Die Produktseite
 
-Ein Tipp auf ein Produkt öffnet seine Seite zum Lesen: Foto, ein Zähler „Auf der Einkaufsliste", Kategorie, Einheit, Barcode, die Geschäfte, in denen es das gibt, der automatische Kaufplan mit dem nächsten Datum, der Bereich **Gesundheit** (siehe Gesundheits-Check) und ein Knopf **Link öffnen**. Der Stift öffnet die Bearbeitung. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf schließen.
+Ein Tipp auf ein Produkt öffnet seine Seite zum Lesen: Foto, ein Zähler „Auf der Einkaufsliste", Kategorie, Einheit, Barcode, die Geschäfte, in denen es das gibt, der automatische Kaufplan mit dem nächsten Datum, der Bereich **Gesundheit** (siehe Gesundheits-Check) und ein Knopf **Link öffnen**. Der Stift öffnet die Bearbeitung. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf oder durch Herunterziehen des Fotos schließen. Nach unten wischen ganz oben auf der Seite schließt auch die Seite.
 
 ### Anlegen und bearbeiten
 
@@ -153,7 +153,7 @@ Die Karte hat einen Vollbild-Knopf. Der Mülleimer löscht das Geschäft und bri
 
 ### Die Seite eines Geschäfts
 
-Ein Tipp auf ein Geschäft öffnet seine Seite: Foto, Adresse, Entfernung, eine Karte (antippen, um mit einer beliebigen Karten-App hinzunavigieren) und ob Benachrichtigungen an sind, mit der Größe des Bereichs. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf schließen.
+Ein Tipp auf ein Geschäft öffnet seine Seite: Foto, Adresse, Entfernung, eine Karte (antippen, um mit einer beliebigen Karten-App hinzunavigieren) und ob Benachrichtigungen an sind, mit der Größe des Bereichs. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf oder durch Herunterziehen des Fotos schließen. Nach unten wischen ganz oben auf der Seite schließt auch die Seite.
 
 Hat das Geschäft eine Kundenkarte, zeigt die Seite sie mit Barcode und Nummer (antippen für Vollbild) und ob die Karte im Bereich angezeigt wird.
 
