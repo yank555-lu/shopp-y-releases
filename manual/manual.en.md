@@ -50,7 +50,7 @@ The **Shop** dropdown at the top filters the list:
 - **Shops within xx km** shows only items sold at a shop within the distance set in Settings (1 to 200 km, default 10). It only appears when the phone knows where it is.
 - **A single shop** (listed nearest first, with its distance) shows only what that shop sells.
 
-When the list opens, it picks the shop whose zone you are standing in. Otherwise it picks "Shops within xx km" when your position is known, and "All shops" when it isn't. Opening the list from a shop alert shows that shop. Products with no shop appear only under "All shops".
+When the list opens, it picks the shop whose zone you are standing in. Otherwise it picks "Shops within xx km" when your position is known, and "All shops" when it isn't. Opening the list from a shop alert shows that shop. When you walk into a shop's zone, or come back to the app while in one, the list switches to that shop. A shop stays in the dropdown while it has items on the list, picked-up ones included, so it doesn't jump away when you pick the last item. Products with no shop appear only under "All shops".
 
 ### Ticking things off
 
