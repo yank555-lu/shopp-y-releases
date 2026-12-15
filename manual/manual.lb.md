@@ -58,7 +58,7 @@ Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bas
 - **Tipp op eng geholl Saach**, fir se erëm op „ze kafen" ze setzen.
 - **Laang drécken** mécht den Artikel op.
 - En Artikel, deen's de an engem Buttek hëls, ass iwwerall geholl.
-- De Link-Knäppchen riets mécht de Weblink vum Artikel op, wann en een huet.
+- All Zeil weist d'Foto, den Numm mat der Kategorie drënner, a riets d'Quantitéit mat der Ofkierzung vun der Eenheet („1.5 kg"). De Weblink ass op der Säit vum Artikel (laang drécken).
 
 ### Scanne fir ofzehaken
 
@@ -110,7 +110,7 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Foto | **Foto maachen** mat der Kamera, oder eng vum Handy eraussichen |
 | Numm | Muss ausgefëllt ginn |
 | Kategorie | Deng eege Kategorien, all mat engem Symbol |
-| Eenheet | Fläsch, Paak, kg ... deng eege Lëscht. An den Astellungen > Katalog > Eenheeten „Quantitéiten mat Komma (z. B. 1.5)" fir kg oder l ukräizen; déi aner bleiwen ganz Zuelen |
+| Eenheet | Fläsch, Paak, kg ... deng eege Lëscht. An den Astellungen > Katalog > Eenheeten „Quantitéiten mat Komma (z. B. 1.5)" fir kg oder l ukräizen; déi aner bleiwen ganz Zuelen. D'**Ofkierzung** vun enger Eenheet (bis 3 Zeechen, z. B. kg, St.) steet op der Lëscht nieft der Quantitéit |
 | Weblink | Fir Artikelen, déi's de online kéefs |
 | Ze kréien bei | All Buttek uhaken, wou et e gëtt |
 | Automatesch kaafen | Kuck hei ënnendrënner |
