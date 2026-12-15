@@ -58,7 +58,7 @@ Beim Öffnen wählt die Liste das Geschäft, in dessen Bereich du gerade bist. S
 - **Tippe auf einen genommenen Artikel**, um ihn wieder auf „zu kaufen" zu setzen.
 - **Lange drücken** öffnet das Produkt.
 - Ein Produkt, das du in einem Geschäft nimmst, ist überall genommen.
-- Der Link-Knopf rechts öffnet den Weblink des Produkts, falls es einen hat.
+- Jede Zeile zeigt das Foto, den Namen mit der Kategorie darunter und rechts die Menge mit dem Kurznamen der Einheit („1,5 kg"). Der Weblink ist auf der Produktseite (lange drücken).
 
 ### Scannen zum Abhaken
 
@@ -110,7 +110,7 @@ Mit **+** legst du ein Produkt an. Felder:
 | Foto | **Foto aufnehmen** mit der Kamera oder eins vom Handy auswählen |
 | Name | Pflichtfeld |
 | Kategorie | Deine eigenen Kategorien, jede mit Symbol |
-| Einheit | Flasche, Packung, kg ... deine eigene Liste. Unter Einstellungen > Katalog > Einheiten „Mengen mit Nachkommastellen (z. B. 1,5)" für kg oder l ankreuzen; andere bleiben ganze Zahlen |
+| Einheit | Flasche, Packung, kg ... deine eigene Liste. Unter Einstellungen > Katalog > Einheiten „Mengen mit Nachkommastellen (z. B. 1,5)" für kg oder l ankreuzen; andere bleiben ganze Zahlen. Der **Kurzname** einer Einheit (bis 3 Zeichen, z. B. kg, St.) steht auf der Liste neben der Menge |
 | Weblink | Für Produkte, die du online kaufst |
 | Erhältlich bei | Jedes Geschäft anhaken, das es führt |
 | Automatisch kaufen | Siehe unten |
