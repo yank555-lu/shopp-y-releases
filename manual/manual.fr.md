@@ -50,7 +50,7 @@ Le champ **Magasin** en haut filtre la liste :
 - **Magasins à moins de xx km** montre seulement les articles vendus dans un magasin à la distance réglée dans les Paramètres (1 à 200 km, 10 par défaut). Visible seulement si le téléphone connaît sa position.
 - **Un seul magasin** (le plus proche d'abord, avec sa distance) montre seulement ce qu'il vend.
 
-À l'ouverture, la liste choisit le magasin dans la zone duquel vous vous trouvez. Sinon, elle choisit « Magasins à moins de xx km » si votre position est connue, et « Tous les magasins » sinon. Ouverte depuis une alerte de magasin, elle montre ce magasin. Les produits sans magasin n'apparaissent que sous « Tous les magasins ».
+À l'ouverture, la liste choisit le magasin dans la zone duquel vous vous trouvez. Sinon, elle choisit « Magasins à moins de xx km » si votre position est connue, et « Tous les magasins » sinon. Ouverte depuis une alerte de magasin, elle montre ce magasin. Quand vous entrez dans la zone d'un magasin, ou revenez dans l'app en s'y trouvant, la liste passe à ce magasin. Un magasin reste dans la liste déroulante tant qu'il a des articles sur la liste, y compris ceux déjà pris : il ne disparaît donc pas quand vous prenez le dernier. Les produits sans magasin n'apparaissent que sous « Tous les magasins ».
 
 ### Cocher
 
