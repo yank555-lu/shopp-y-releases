@@ -50,7 +50,7 @@ Il campo **Negozio** in alto filtra la lista:
 - **Negozi entro xx km** mostra solo gli articoli venduti in un negozio entro la distanza impostata (da 1 a 200 km, predefinito 10). Compare solo se il telefono conosce la sua posizione.
 - **Un solo negozio** (il più vicino per primo, con la distanza) mostra solo quello che vende.
 
-All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sceglie "Negozi entro xx km" se la posizione è nota, e "Tutti i negozi" se non lo è. Aperta da un avviso di negozio, mostra quel negozio. I prodotti senza negozio compaiono solo sotto "Tutti i negozi".
+All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sceglie "Negozi entro xx km" se la posizione è nota, e "Tutti i negozi" se non lo è. Aperta da un avviso di negozio, mostra quel negozio. Quando entri nella zona di un negozio, o torni nell'app mentre ci sei, la lista passa a quel negozio. Un negozio resta nel menu finché ha articoli sulla lista, anche quelli già presi: non sparisce quindi quando prendi l'ultimo. I prodotti senza negozio compaiono solo sotto "Tutti i negozi".
 
 ### Spuntare
 
