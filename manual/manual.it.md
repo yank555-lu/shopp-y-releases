@@ -58,7 +58,7 @@ All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sce
 - **Tocca un articolo preso** per rimetterlo tra quelli da comprare.
 - **Tieni premuto** un articolo per aprire il prodotto.
 - Un prodotto preso in un negozio è preso ovunque.
-- Il pulsante link a destra apre il link web del prodotto, se ne ha uno.
+- Ogni riga mostra la foto, il nome con la categoria sotto, e a destra la quantità con l'abbreviazione dell'unità ("1,5 kg"). Il link web è nella pagina del prodotto (pressione lunga).
 
 ### Scansionare per spuntare
 
@@ -110,7 +110,7 @@ Il pulsante **+** aggiunge un prodotto. Campi:
 | Foto | **Scatta foto** con la fotocamera, o scegline una dal telefono |
 | Nome | Obbligatorio |
 | Categoria | Le tue categorie, ognuna con un'icona |
-| Unità | Bottiglia, confezione, kg ... la tua lista. In Impostazioni > Catalogo > Unità, spunta "Quantità con decimali (es. 1,5)" per kg o l; le altre restano numeri interi |
+| Unità | Bottiglia, confezione, kg ... la tua lista. In Impostazioni > Catalogo > Unità, spunta "Quantità con decimali (es. 1,5)" per kg o l; le altre restano numeri interi. L'**Abbreviazione** di un'unità (max. 3 caratteri, es. kg, pz) appare accanto alle quantità nella lista |
 | Link web | Per i prodotti comprati online |
 | Disponibile presso | Spunta ogni negozio che lo vende |
 | Acquisto automatico | Vedi sotto |
