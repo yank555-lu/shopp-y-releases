@@ -50,7 +50,7 @@ D'Feld **Buttek** uewen filtert d'Lëscht:
 - **Butteker am Ëmkrees vun xx km** weist just Saachen aus Butteker bannent der Distanz aus den Astellungen (1 bis 200 km, Standard 10). Gëtt just gewisen, wann den Handy weess, wou e grad ass.
 - **Een eenzege Buttek** (deen nooste fir d'éischt, mat senger Distanz) weist just dat, wat et do gëtt.
 
-Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bass. Soss hëlt se „Butteker am Ëmkrees vun xx km", wann däi Standuert bekannt ass, an „All d'Butteker", wann net. Wann's de d'Lëscht iwwer eng Butteks-Benoriichtegung opmaachs, weist se dee Buttek. Artikelen ouni Buttek stinn just ënner „All d'Butteker".
+Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bass. Soss hëlt se „Butteker am Ëmkrees vun xx km", wann däi Standuert bekannt ass, an „All d'Butteker", wann net. Wann's de d'Lëscht iwwer eng Butteks-Benoriichtegung opmaachs, weist se dee Buttek. Wann's de an de Beräich vun engem Buttek kënns, oder do an d'App zeréckgees, wiesselt d'Lëscht op dee Buttek. E Buttek bleift an der Auswiel, soulaang en Artikelen op der Lëscht huet, och déi, déi scho geholl sinn: e verschwënnt also net, wann's de deen leschten Artikel hëls. Artikelen ouni Buttek stinn just ënner „All d'Butteker".
 
 ### Ofhaken
 
