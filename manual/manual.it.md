@@ -91,7 +91,7 @@ La scheda Prodotti è il tuo catalogo: tutto ciò che compri, nella lista o no.
 
 - Ogni riga mostra la foto (o l'icona della categoria), l'unità ("per confezione") e, se l'acquisto automatico è attivo, la cadenza ("1 confezione ogni 15 giorni").
 - Il filtro **Negozio** in alto mostra solo i prodotti di un negozio, dei negozi vicini ("Negozi entro xx km", predefinito) o **Tutti i negozi**. Parte dal negozio in cui ti trovi, come la scheda Lista. La ricerca guarda sempre tutti i prodotti.
-- I pulsanti **+ / -** a destra mettono un prodotto nella lista della spesa e ne impostano la quantità.
+- I pulsanti **+ / -** a destra mettono un prodotto nella lista della spesa e ne impostano la quantità. Tocca il numero per scriverla (es. 500 g). Fino a 999; le unità con "Quantità con decimali" accettano anche 1,5 o 0,25.
 - Una riga rossa **Manca: ...** segnala i prodotti senza negozio, unità o categoria.
 - **Ordina** per categoria (intestazioni comprimibili con conteggio, più "Comprimi / espandi tutto") o per nome.
 - **Cerca** (lente) trova nome, codice a barre, categoria, unità e nomi dei negozi, senza badare a maiuscole o accenti. Più parole restringono: "cactus latte" trova il latte venduto da Cactus.
@@ -110,7 +110,7 @@ Il pulsante **+** aggiunge un prodotto. Campi:
 | Foto | **Scatta foto** con la fotocamera, o scegline una dal telefono |
 | Nome | Obbligatorio |
 | Categoria | Le tue categorie, ognuna con un'icona |
-| Unità | Bottiglia, confezione, kg ... la tua lista |
+| Unità | Bottiglia, confezione, kg ... la tua lista. In Impostazioni > Catalogo > Unità, spunta "Quantità con decimali (es. 1,5)" per kg o l; le altre restano numeri interi |
 | Link web | Per i prodotti comprati online |
 | Disponibile presso | Spunta ogni negozio che lo vende |
 | Acquisto automatico | Vedi sotto |
