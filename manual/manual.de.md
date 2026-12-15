@@ -50,7 +50,7 @@ Das Feld **Geschäft** oben filtert die Liste:
 - **Geschäfte im Umkreis von xx km** zeigt nur Artikel aus Geschäften innerhalb der Entfernung aus den Einstellungen (1 bis 200 km, Standard 10). Nur sichtbar, wenn das Handy seinen Standort kennt.
 - **Ein einzelnes Geschäft** (nächstes zuerst, mit Entfernung) zeigt nur, was es dort gibt.
 
-Beim Öffnen wählt die Liste das Geschäft, in dessen Bereich du gerade bist. Sonst wählt sie „Geschäfte im Umkreis von xx km", wenn dein Standort bekannt ist, und „Alle Geschäfte", wenn nicht. Öffnest du die Liste über eine Geschäfts-Benachrichtigung, zeigt sie dieses Geschäft. Produkte ohne Geschäft erscheinen nur unter „Alle Geschäfte".
+Beim Öffnen wählt die Liste das Geschäft, in dessen Bereich du gerade bist. Sonst wählt sie „Geschäfte im Umkreis von xx km", wenn dein Standort bekannt ist, und „Alle Geschäfte", wenn nicht. Öffnest du die Liste über eine Geschäfts-Benachrichtigung, zeigt sie dieses Geschäft. Betrittst du den Bereich eines Geschäfts oder kehrst dort in die App zurück, wechselt die Liste zu diesem Geschäft. Ein Geschäft bleibt in der Auswahl, solange es Artikel auf der Liste hat, auch schon genommene: Es verschwindet also nicht, wenn du den letzten Artikel nimmst. Produkte ohne Geschäft erscheinen nur unter „Alle Geschäfte".
 
 ### Abhaken
 
