@@ -98,7 +98,7 @@ L'onglet Produits est votre catalogue : tout ce que vous achetez, sur la liste o
 
 ### La page d'un produit
 
-Toucher un produit ouvre sa page en lecture : photo, un compteur « Sur la liste de courses », catégorie, unité, code-barres, les magasins qui le vendent, le rythme d'achat automatique avec la prochaine date, la section **Santé** (voir Veille santé), et un bouton **Ouvrir le lien**. Le crayon ouvre la modification. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond.
+Toucher un produit ouvre sa page en lecture : photo, un compteur « Sur la liste de courses », catégorie, unité, code-barres, les magasins qui le vendent, le rythme d'achat automatique avec la prochaine date, la section **Santé** (voir Veille santé), et un bouton **Ouvrir le lien**. Le crayon ouvre la modification. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond ou en tirant la photo vers le bas. Glisser vers le bas en haut de la page ferme aussi la page.
 
 ### Ajouter et modifier
 
@@ -153,7 +153,7 @@ La carte a un bouton plein écran. La corbeille supprime le magasin et vous ram�
 
 ### La page d'un magasin
 
-Toucher un magasin ouvre sa page : photo, adresse, distance, une carte (touchez-la pour y aller avec n'importe quelle appli de cartes), et si les alertes sont actives, avec la taille de la zone. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond.
+Toucher un magasin ouvre sa page : photo, adresse, distance, une carte (touchez-la pour y aller avec n'importe quelle appli de cartes), et si les alertes sont actives, avec la taille de la zone. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond ou en tirant la photo vers le bas. Glisser vers le bas en haut de la page ferme aussi la page.
 
 Si le magasin a une carte de fidélité, la page l'affiche avec son code-barres et son numéro (touchez-la pour l'afficher en plein écran), et indique si la carte est affichée dans la zone.
 
