@@ -167,7 +167,7 @@ Wann's de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lësch
 - All Buttek huet säin eegene Benoriichtegungskanal, sou kanns de Toun a Wichtegkeet am Android astellen (**Astellungen > Akafen > Butteks-Benoriichtegungen > Toun a Wichtegkeet pro Buttek**).
 - E Buttek mat ausgeschalte **Benoriichtegungen** mellt sech ni.
 - **Benoriichtegung just am Beräich weisen** (standardméisseg un) hëlt d'Benoriichtegung ewech, wann's de gees, oder wann do näischt méi ze kafen ass. Aus: Se bleift, bis du se ewechwëschs.
-- **Benoriichtegung zréckbréngen, wann's ewechgewëscht gouf** (un, just mat der Astellung driwwer) a **Fideliteitskaart zréckbréngen, wann's ewechgewëscht gouf** (un): Méi nei Android-Versioune loossen all Benoriichtegung ewechwëschen. Domat kënnt eng Benoriichtegung oder Kaart, déi's de aus Versinn ewechgewëscht hues, direkt erëm, soulaang's de am Buttek bass. Am Beräich mécht en Tipp op d'Benoriichtegung d'Lëscht op a léisst se stoen.
+- **Benoriichtegung zréckbréngen, wann se ewechgewëscht gouf** (un, just mat der Astellung driwwer) a **Fideliteitskaart zréckbréngen, wann se ewechgewëscht gouf** (un): Méi nei Android-Versioune loossen all Benoriichtegung ewechwëschen. Domat kënnt eng Benoriichtegung oder Kaart, déi's de aus Versinn ewechgewëscht hues, direkt erëm, soulaang's de am Buttek bass. Am Beräich mécht en Tipp op d'Benoriichtegung d'Lëscht op a léisst se stoen.
 - **Löschen, beim verloosen vum Buttek** läscht déi geholl Saache vun deem Buttek, wann's de erausgees.
 
 D'Benoriichtegunge sinn net méi genee wéi de Standuert vum Handy: Gëff engem Buttek e Beräich vu mindestens 100 bis 150 m.
