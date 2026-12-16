@@ -167,6 +167,7 @@ Betrittst du den Bereich eines Geschäfts, das etwas von deiner Liste führt, ze
 - Jedes Geschäft hat einen eigenen Benachrichtigungskanal, so kannst du Ton und Wichtigkeit in Android einstellen (**Einstellungen > Einkaufen > Geschäfts-Benachrichtigungen > Ton und Wichtigkeit pro Geschäft**).
 - Ein Geschäft mit ausgeschalteten **Benachrichtigungen** meldet sich nie.
 - **Hinweis nur im Bereich anzeigen** (standardmäßig an) entfernt die Benachrichtigung, wenn du gehst oder dort nichts mehr zu kaufen ist. Aus: Sie bleibt, bis du sie wegwischst.
+- **Benachrichtigung zurückholen, wenn weggewischt** (an, nur mit der Einstellung darüber) und **Kundenkarte zurückholen, wenn weggewischt** (an): Neuere Android-Versionen lassen jede Benachrichtigung wegwischen. Damit erscheint eine versehentlich weggewischte Benachrichtigung oder Karte sofort wieder, solange du im Geschäft bist. Im Bereich öffnet ein Tippen auf die Benachrichtigung die Liste und lässt sie stehen.
 - **Beim Verlassen eines Geschäfts entfernen** entfernt beim Hinausgehen die genommenen Artikel dieses Geschäfts.
 
 Benachrichtigungen sind nur so genau wie der Standort des Handys: Gib einem Geschäft einen Bereich von mindestens 100 bis 150 m.
@@ -256,6 +257,7 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Einkaufen | Geschäfte in der Nähe: die Entfernung für „Geschäfte im Umkreis von xx km" | 10 km |
 | Einkaufen | Standort- und Benachrichtigungs-Berechtigungen, Ton und Wichtigkeit pro Geschäft | |
 | Einkaufen | Hinweis nur im Bereich anzeigen | An |
+| Einkaufen | Benachrichtigung / Kundenkarte zurückholen, wenn weggewischt | An |
 | Einkaufen | Standard-Kartenbereich: wo Karten öffnen, wenn deine Position unbekannt ist (verschieben und zoomen, dann Speichern) | Nicht festgelegt (ganze Welt) |
 | Sicherungen | Speicherorte, Zeitplan, Wiederherstellen (siehe Sicherungen) | |
 | Updates & Info | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
