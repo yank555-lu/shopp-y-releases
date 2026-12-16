@@ -58,7 +58,7 @@ Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bas
 - **Tipp op eng geholl Saach**, fir se erëm op „ze kafen" ze setzen.
 - **Laang drécken** mécht den Artikel op.
 - En Artikel, deen's de an engem Buttek hëls, ass iwwerall geholl.
-- All Zeil weist d'Foto, den Numm mat der Kategorie drënner, a riets d'Quantitéit mat der Ofkierzung vun der Eenheet („1.5 kg"). De Weblink ass op der Säit vum Artikel (laang drécken).
+- All Zeil weist d'Foto, den Numm mat der Kategorie gro drënner (feelt bei „No Kategorie gruppéiert“, well d'Iwwerschrëft se schonn nennt), a riets d'Quantitéit mat der Ofkierzung vun der Eenheet („1.5 kg"). De Weblink ass op der Säit vum Artikel (laang drécken).
 
 ### Scanne fir ofzehaken
 
