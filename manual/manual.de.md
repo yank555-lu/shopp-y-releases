@@ -58,7 +58,7 @@ Beim Öffnen wählt die Liste das Geschäft, in dessen Bereich du gerade bist. S
 - **Tippe auf einen genommenen Artikel**, um ihn wieder auf „zu kaufen" zu setzen.
 - **Lange drücken** öffnet das Produkt.
 - Ein Produkt, das du in einem Geschäft nimmst, ist überall genommen.
-- Jede Zeile zeigt das Foto, den Namen mit der Kategorie darunter und rechts die Menge mit dem Kurznamen der Einheit („1,5 kg"). Der Weblink ist auf der Produktseite (lange drücken).
+- Jede Zeile zeigt das Foto, den Namen mit der Kategorie grau darunter (fehlt bei „Nach Kategorie gruppiert“, da die Überschrift sie schon nennt) und rechts die Menge mit dem Kurznamen der Einheit („1,5 kg"). Der Weblink ist auf der Produktseite (lange drücken).
 
 ### Scannen zum Abhaken
 
