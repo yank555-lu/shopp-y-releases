@@ -58,7 +58,7 @@ All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sce
 - **Tocca un articolo preso** per rimetterlo tra quelli da comprare.
 - **Tieni premuto** un articolo per aprire il prodotto.
 - Un prodotto preso in un negozio è preso ovunque.
-- Ogni riga mostra la foto, il nome con la categoria sotto, e a destra la quantità con l'abbreviazione dell'unità ("1,5 kg"). Il link web è nella pagina del prodotto (pressione lunga).
+- Ogni riga mostra la foto, il nome con la categoria sotto in grigio (assente in "Raggruppato per categoria", dove il titolo la indica già), e a destra la quantità con l'abbreviazione dell'unità ("1,5 kg"). Il link web è nella pagina del prodotto (pressione lunga).
 
 ### Scansionare per spuntare
 
