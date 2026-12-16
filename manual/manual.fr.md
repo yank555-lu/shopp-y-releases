@@ -167,6 +167,7 @@ Quand vous entrez dans la zone d'un magasin qui vend quelque chose de votre list
 - Chaque magasin a son propre canal de notification : réglez son son et son importance dans Android (**Paramètres > Courses > Alertes de magasin > Son et importance par magasin**).
 - Un magasin dont les **Notifications** sont désactivées n'alerte jamais.
 - **Alerte seulement dans la zone** (actif par défaut) retire l'alerte quand vous partez, ou quand il n'y a plus rien à acheter là. Désactivé : l'alerte reste jusqu'à ce que vous la balayiez.
+- **Remettre l'alerte si elle est balayée** (actif, seulement avec le réglage ci-dessus) et **Remettre la carte de fidélité si elle est balayée** (actif) : les versions récentes d'Android permettent de balayer toute notification. Avec ces réglages, une alerte ou une carte balayée par erreur réapparaît aussitôt tant que vous êtes dans le magasin. Dans la zone, toucher l'alerte ouvre la liste et laisse l'alerte en place.
 - **Effacer en quittant un magasin** retire les articles pris de ce magasin quand vous sortez.
 
 Les alertes ne sont pas plus précises que la position du téléphone : donnez à un magasin une zone d'au moins 100 à 150 m.
@@ -256,6 +257,7 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Courses | Magasins à proximité : la distance de « Magasins à moins de xx km » | 10 km |
 | Courses | Autorisations de localisation et de notification, son et importance par magasin | |
 | Courses | Alerte seulement dans la zone | Actif |
+| Courses | Remettre l'alerte / la carte de fidélité si balayée | Actif |
 | Courses | Zone de carte par défaut : où les cartes s'ouvrent quand votre position est inconnue (déplacez et zoomez, puis Enregistrer) | Non définie (monde entier) |
 | Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
 | Mises à jour et infos | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
