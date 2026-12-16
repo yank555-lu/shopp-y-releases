@@ -58,7 +58,7 @@ Le champ **Magasin** en haut filtre la liste :
 - **Touchez un article pris** pour le remettre dans ce qu'il reste à acheter.
 - **Un appui long** ouvre le produit.
 - Un produit pris dans un magasin est pris partout.
-- Chaque ligne montre la photo, le nom avec sa catégorie dessous, et à droite la quantité avec l'abréviation de l'unité (« 1,5 kg »). Le lien web est sur la page du produit (appui long).
+- Chaque ligne montre la photo, le nom avec sa catégorie dessous en gris (absente en « Groupé par catégorie », où le titre la donne déjà), et à droite la quantité avec l'abréviation de l'unité (« 1,5 kg »). Le lien web est sur la page du produit (appui long).
 
 ### Scanner pour cocher
 
