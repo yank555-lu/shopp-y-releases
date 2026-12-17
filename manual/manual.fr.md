@@ -89,9 +89,9 @@ L'onglet Produits est votre catalogue : tout ce que vous achetez, sur la liste o
 
 ### La liste des produits
 
-- Chaque ligne montre la photo (ou l'icône de catégorie), l'unité (« par paquet ») et, si l'achat automatique est actif, son rythme (« 1 paquet tous les 15 jours »).
+- Chaque ligne montre la photo (ou l'icône de catégorie), l'unité (« par paquet », ou « par 300 g » si le produit a une quantité habituelle) et, si l'achat automatique est actif, son rythme (« 1 paquet tous les 15 jours »).
 - Le filtre **Magasin** en haut ne montre que les produits vendus dans un magasin, dans les magasins proches (« Magasins à moins de xx km », par défaut) ou dans **Tous les magasins**. Il démarre sur le magasin où vous êtes, comme l'onglet Liste. La recherche parcourt toujours tous les produits.
-- Les boutons **+ / -** à droite mettent un produit sur la liste de courses et règlent la quantité. Touchez le nombre pour la saisir (p. ex. 500 g). Jusqu'à 999 ; les unités marquées « Quantités avec décimales » acceptent aussi 1,5 ou 0,25. Pour celles-ci, le bouton panier ouvre directement la fenêtre de saisie, et seul le nombre est affiché (sans + / -) ; touchez-le pour le changer.
+- Le bouton panier à droite met la **quantité habituelle** du produit sur la liste de courses (1, sauf si vous en choisissez une autre, p. ex. 300 g), et **+ / -** ajoutent ou enlèvent cette quantité. En dessous, le produit quitte la liste. Touchez le nombre pour le saisir. Jusqu'à 9999 ; les unités marquées « Quantités avec décimales » acceptent aussi 1,5 ou 0,25. Pour les unités marquées « Quantités seulement saisies » (p. ex. grammes), le panier ouvre directement la fenêtre de saisie et seul le nombre est affiché, sans + / - ; touchez-le pour le changer.
 - Une ligne rouge **Manque : ...** signale les produits sans magasin, unité ou catégorie.
 - **Trier** par catégorie (en-têtes repliables avec un nombre, plus « Tout replier / déplier ») ou par nom.
 - **Rechercher** (loupe) trouve le nom, le code-barres, la catégorie, l'unité et les noms de magasins, sans tenir compte des majuscules ni des accents. Plusieurs mots affinent : « cactus lait » trouve le lait vendu chez Cactus.
@@ -110,7 +110,8 @@ Le bouton **+** ajoute un produit. Champs :
 | Photo | **Prendre une photo** avec l'appareil, ou en choisir une sur le téléphone |
 | Nom | Obligatoire |
 | Catégorie | Vos propres catégories, chacune avec une icône |
-| Unité | Bouteille, paquet, kg ... votre propre liste. Dans Paramètres > Catalogue > Unités, cochez « Quantités avec décimales (p. ex. 1,5) » pour kg ou l ; les autres restent en nombres entiers. L'**Abréviation** d'une unité (3 caractères max., p. ex. kg, pc) s'affiche à côté des quantités sur la liste |
+| Unité | Bouteille, paquet, kg ... votre propre liste. Dans Paramètres > Catalogue > Unités, cochez « Quantités avec décimales (p. ex. 1,5) » pour kg ou l ; les autres restent en nombres entiers. L'**Abréviation** d'une unité (3 caractères max., p. ex. kg, pc) s'affiche à côté des quantités sur la liste. Cochez « Quantités seulement saisies » pour les unités où + / - n'ont pas de sens (p. ex. grammes) |
+| Quantité habituelle | Ce que le bouton panier met sur la liste et que + / - ajoutent ou enlèvent, p. ex. 300 g de viande. 1 par défaut |
 | Lien web | Pour les produits achetés en ligne |
 | Disponible chez | Cochez chaque magasin qui le vend |
 | Achat automatique | Voir ci-dessous |
