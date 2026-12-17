@@ -98,7 +98,7 @@ La scheda Prodotti è il tuo catalogo: tutto ciò che compri, nella lista o no.
 
 ### La pagina del prodotto
 
-Toccando un prodotto si apre la sua pagina in lettura: foto, un contatore "Nella lista della spesa", categoria, unità, codice a barre, i negozi che lo vendono, la cadenza dell'acquisto automatico con la prossima data, la sezione **Salute** (vedi Controllo salute) e un pulsante **Apri link**. La matita apre la modifica. Tocca la foto per vederla a schermo intero: pizzica per ingrandire, tocca due volte per ingrandire un punto (e di nuovo per tornare indietro), e chiudila con il pulsante indietro rotondo o trascinando la foto verso il basso. Scorrere verso il basso in cima alla pagina chiude anche la pagina.
+Toccando un prodotto si apre la sua pagina in lettura: foto, un contatore "Nella lista della spesa", categoria, unità, quantità abituale, codice a barre, i negozi che lo vendono, la cadenza dell'acquisto automatico con la prossima data, la sezione **Salute** (vedi Controllo salute) e un pulsante **Apri link**. La matita apre la modifica. Tocca la foto per vederla a schermo intero: pizzica per ingrandire, tocca due volte per ingrandire un punto (e di nuovo per tornare indietro), e chiudila con il pulsante indietro rotondo o trascinando la foto verso il basso. Scorrere verso il basso in cima alla pagina chiude anche la pagina.
 
 ### Aggiungere e modificare
 
