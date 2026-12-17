@@ -98,7 +98,7 @@ L'onglet Produits est votre catalogue : tout ce que vous achetez, sur la liste o
 
 ### La page d'un produit
 
-Toucher un produit ouvre sa page en lecture : photo, un compteur « Sur la liste de courses », catégorie, unité, quantité habituelle, code-barres, les magasins qui le vendent, le rythme d'achat automatique avec la prochaine date, la section **Santé** (voir Veille santé), et un bouton **Ouvrir le lien**. Le crayon ouvre la modification. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond ou en tirant la photo vers le bas. Glisser vers le bas en haut de la page ferme aussi la page.
+Toucher un produit ouvre sa page en lecture : photo, un compteur « Sur la liste de courses », catégorie, unité, quantité habituelle, le rythme d'achat automatique avec la prochaine date, code-barres, les magasins qui le vendent, la section **Santé** (voir Veille santé), et un bouton **Ouvrir le lien**. Le crayon ouvre la modification. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond ou en tirant la photo vers le bas. Glisser vers le bas en haut de la page ferme aussi la page.
 
 ### Ajouter et modifier
 
@@ -112,9 +112,9 @@ Le bouton **+** ajoute un produit. Champs :
 | Catégorie | Vos propres catégories, chacune avec une icône |
 | Unité | Bouteille, paquet, kg ... votre propre liste. Dans Paramètres > Catalogue > Unités, cochez « Quantités avec décimales (p. ex. 1,5) » pour kg ou l ; les autres restent en nombres entiers. L'**Abréviation** d'une unité (3 caractères max., p. ex. kg, pc) s'affiche à côté des quantités sur la liste. Cochez « Quantités seulement saisies » pour les unités où + / - n'ont pas de sens (p. ex. grammes) |
 | Quantité habituelle | Ce que le bouton panier met sur la liste et que + / - ajoutent ou enlèvent, p. ex. 300 g de viande. 1 par défaut |
+| Achat automatique | Voir ci-dessous |
 | Lien web | Pour les produits achetés en ligne |
 | Disponible chez | Choisissez un magasin dans la liste (le plus proche d'abord) et touchez **+** ; recommencez pour chaque magasin qui le vend. La corbeille retire un magasin |
-| Achat automatique | Voir ci-dessous |
 | Santé | Sucres, sel, matières grasses, acides gras saturés, boisson, allergènes, traces, additifs. Remplis par la recherche ; à compléter ou corriger à la main (voir Veille santé) |
 
 Pour un nouveau produit, la recherche remplit tout de suite les champs vides, et une fenêtre liste les champs qui contiennent déjà autre chose. Pour un produit existant, la fenêtre liste chaque changement, données de santé comprises, avec l'ancienne et la nouvelle valeur (un champ vide affiche « – »). Les champs modifiés à la main sont décochés au départ, les autres cochés. Annuler garde vos valeurs ; le code-barres, lui, est toujours gardé. Pour les produits avec code-barres, les valeurs modifiées à la main apparaissent dans la couleur d'accent avec une petite marque de stylo qui gribouille (les photos ont un fin cadre), sur la page de modification et la page du produit ; une note « saisi manuellement » en bas explique la marque. Les produits dont Open Food Facts ne connaît pas le code-barres n'ont pas de marques ; leur page indique « Absent d'Open Food Facts » sous le code-barres, et l'actualisation hebdomadaire continue de vérifier. Reprendre une valeur d'Open Food Facts enlève la marque.
