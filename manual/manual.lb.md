@@ -98,7 +98,7 @@ Den Tab Artikelen ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 
 ### D'Säit vun engem Artikel
 
-Wann's de op en Artikel tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, üblech Quantitéit, Barcode, d'Butteker wou et en gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheet), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
+Wann's de op en Artikel tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, üblech Quantitéit, wéi dacks en automatesch kaf gëtt mam nächsten Datum, Barcode, d'Butteker wou et en gëtt, den Deel **Gesondheet** (kuck Gesondheet), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
 
 ### Derbäisetzen an änneren
 
@@ -112,9 +112,9 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Kategorie | Deng eege Kategorien, all mat engem Symbol |
 | Eenheet | Fläsch, Paak, kg ... deng eege Lëscht. An den Astellungen > Katalog > Eenheeten „Quantitéiten mat Komma (z. B. 1.5)" fir kg oder l ukräizen; déi aner bleiwen ganz Zuelen. D'**Ofkierzung** vun enger Eenheet (bis 3 Zeechen, z. B. kg, St.) steet op der Lëscht nieft der Quantitéit. „Quantitéiten just manuell erfassbar" ukräizen, wou + / - wéineg Sënn hunn (z. B. Gramm) |
 | Üblech Quantitéit | Wat de Weenchen-Knäppchen op d'Lëscht setzt an + / - derbäisetzen oder ewechhuelen, z. B. 300 g Fleesch. Standard 1 |
+| Automatesch kaafen | Kuck hei ënnendrënner |
 | Weblink | Fir Artikelen, déi's de online kéefs |
 | Ze kréien bei | E Buttek an der Auswiel wielen (deen nooste fir d'éischt) an op **+** tippen; fir all Buttek widderhuelen, wou et e gëtt. D'Dreckskëscht hëlt e Buttek ewech |
-| Automatesch kaafen | Kuck hei ënnendrënner |
 | Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; manuell ergänzen oder verbesseren (kuck Gesondheet) |
 
 Bei engem neien Artikel fëllt d'Nokucke eidel Felder direkt aus, an eng Fënster weist d'Felder, an deenen schonn eppes anescht steet. Bei engem Artikel, deen et schonn gëtt, weist d'Fënster all Ännerung, och d'Gesondheetsdonnéeën, mam alen an dem neie Wäert (eidel Felder weisen „–“). Felder, déi's de manuell geännert hues, sinn am Ufank net ugehaakt, déi aner schonn. Ofbriechen hält deng Wäerter; de Barcode selwer bleift ëmmer. Bei Artikelen mat Barcode stinn d'Wäerter, déi's de manuell geännert hues, an der Akzentfaarf mat engem klenge Bic, dee krizzelt (Fotoe kréien en dënnen Rumm), op der Säit fir z'änneren an op der Artikelsäit; en Hiweis „manuell agin“ ënnen erkläert d'Zeechen. Artikelen, deenen hire Barcode Open Food Facts net kennt, kréie keng Markéierungen; op hirer Säit steet „Net an Open Food Facts“ ënner dem Barcode, an d'wëchentlech Aktualiséierung kuckt weider no. Wann's de e Wäert erëm vun Open Food Facts iwwerhëls, verschwënnt d'Markéierung.
