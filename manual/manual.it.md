@@ -292,6 +292,8 @@ Aggiungine quante vuoi in **Impostazioni > Backup > Aggiungi destinazione**; ogn
 
 Nell'elenco di ripristino, i backup fatti dopo una modifica sono segnati "(dopo una modifica)".
 
+Dopo ogni backup, l'app riprende il file da ogni destinazione e lo verifica come farebbe un ripristino, senza cambiare nulla: tutto ciò che è nell'app deve essere nel backup, niente di più, e ogni prodotto, negozio, impostazione e foto deve essere identico. Se è così, la destinazione mostra "verificato ✓" accanto all'ora (anche nel riepilogo delle Impostazioni). Altrimenti il backup conta come fallito e dice cosa è diverso, es. "Verifica fallita: Prodotti: 2 mancanti".
+
 Il campo **Destinazione** in cima a una destinazione mostra il percorso completo dove vanno i suoi backup. Ogni destinazione mostra quando sono riusciti l'ultimo backup giornaliero e l'ultimo backup dopo le modifiche, o perché l'ultimo è fallito. In una destinazione puoi spuntare quali backup automatici ci vanno: **Backup giornaliero** e/o **Backup dopo le modifiche** (entrambi attivi di default), per esempio solo i backup notturni per un server di casa irraggiungibile di giorno. **Esegui backup ora** va dove vanno i backup giornalieri (a tutte le destinazioni attive se nessuna ha il backup giornaliero spuntato).
 
 ### Ripristinare
