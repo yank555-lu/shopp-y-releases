@@ -98,7 +98,7 @@ The Products tab is your catalog: everything you ever buy, whether it is on the 
 
 ### The product page
 
-Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, barcode, the shops that sell it, the auto-buy schedule with the next date, the **Health** section (see Health watch), and an **Open link** button. The pencil opens the edit page. Tap the photo to see it full screen: pinch to zoom, double tap to zoom in on a spot (and again to zoom back out), and close it with the round back button or by pulling the photo down. Swiping down at the top of the page closes the page too.
+Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, usual quantity, barcode, the shops that sell it, the auto-buy schedule with the next date, the **Health** section (see Health watch), and an **Open link** button. The pencil opens the edit page. Tap the photo to see it full screen: pinch to zoom, double tap to zoom in on a spot (and again to zoom back out), and close it with the round back button or by pulling the photo down. Swiping down at the top of the page closes the page too.
 
 ### Adding and editing
 
