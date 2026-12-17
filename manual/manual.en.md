@@ -91,7 +91,7 @@ The Products tab is your catalog: everything you ever buy, whether it is on the 
 
 - Each row shows the photo (or category icon), the unit ("per pack") and, when auto-buy is on, its schedule ("1 pack every 15 days").
 - The **Shop** filter at the top shows only the products sold at one shop, or at all shops nearby ("Shops within xx km", the default), or **All shops**. It starts on the shop you're in, like the List tab. Searching always looks through all products.
-- The **+ / -** buttons on the right put a product on the shopping list and set how many. Tap the number to type it instead (e.g. 500 g). Up to 999; units marked "Quantities with decimals" also take amounts like 1.5 or 0.25.
+- The **+ / -** buttons on the right put a product on the shopping list and set how many. Tap the number to type it instead (e.g. 500 g). Up to 999; units marked "Quantities with decimals" also take quantities like 1.5 or 0.25. For those, the cart button opens the popup to type the quantity straight away, and only the number is shown (no + / -); tap it to change it.
 - A red **Missing: ...** line flags products without a shop, unit or category.
 - **Sort** by category (collapsible headers with a count, plus a fold/unfold-all button) or by name.
 - **Search** (magnifier) matches name, barcode, category, unit and shop names, ignoring capitals and accents. Several words narrow the search: "cactus milk" finds milk sold at Cactus.
