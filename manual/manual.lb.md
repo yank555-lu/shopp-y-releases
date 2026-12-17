@@ -98,7 +98,7 @@ Den Tab Artikelen ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 
 ### D'Säit vun engem Artikel
 
-Wann's de op en Artikel tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, Barcode, d'Butteker wou et en gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheet), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
+Wann's de op en Artikel tipps, geet seng Säit zum Liesen op: Foto, en Zieler „Op der Akaafslëscht", Kategorie, Eenheet, üblech Quantitéit, Barcode, d'Butteker wou et en gëtt, wéi dacks en automatesch kaf gëtt mam nächsten Datum, den Deel **Gesondheet** (kuck Gesondheet), an e Knäppchen **Link opmaachen**. De Bläistëft mécht d'Ännere op. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
 
 ### Derbäisetzen an änneren
 
