@@ -98,7 +98,7 @@ La scheda Prodotti è il tuo catalogo: tutto ciò che compri, nella lista o no.
 
 ### La pagina del prodotto
 
-Toccando un prodotto si apre la sua pagina in lettura: foto, un contatore "Nella lista della spesa", categoria, unità, quantità abituale, codice a barre, i negozi che lo vendono, la cadenza dell'acquisto automatico con la prossima data, la sezione **Salute** (vedi Controllo salute) e un pulsante **Apri link**. La matita apre la modifica. Tocca la foto per vederla a schermo intero: pizzica per ingrandire, tocca due volte per ingrandire un punto (e di nuovo per tornare indietro), e chiudila con il pulsante indietro rotondo o trascinando la foto verso il basso. Scorrere verso il basso in cima alla pagina chiude anche la pagina.
+Toccando un prodotto si apre la sua pagina in lettura: foto, un contatore "Nella lista della spesa", categoria, unità, quantità abituale, la cadenza dell'acquisto automatico con la prossima data, codice a barre, i negozi che lo vendono, la sezione **Salute** (vedi Controllo salute) e un pulsante **Apri link**. La matita apre la modifica. Tocca la foto per vederla a schermo intero: pizzica per ingrandire, tocca due volte per ingrandire un punto (e di nuovo per tornare indietro), e chiudila con il pulsante indietro rotondo o trascinando la foto verso il basso. Scorrere verso il basso in cima alla pagina chiude anche la pagina.
 
 ### Aggiungere e modificare
 
@@ -112,9 +112,9 @@ Il pulsante **+** aggiunge un prodotto. Campi:
 | Categoria | Le tue categorie, ognuna con un'icona |
 | Unità | Bottiglia, confezione, kg ... la tua lista. In Impostazioni > Catalogo > Unità, spunta "Quantità con decimali (es. 1,5)" per kg o l; le altre restano numeri interi. L'**Abbreviazione** di un'unità (max. 3 caratteri, es. kg, pz) appare accanto alle quantità nella lista. Spunta "Quantità solo da digitare" per le unità dove + / - hanno poco senso (es. grammi) |
 | Quantità abituale | Ciò che il pulsante carrello mette nella lista e che + / - aggiungono o tolgono, es. 300 g di carne. 1 di default |
+| Acquisto automatico | Vedi sotto |
 | Link web | Per i prodotti comprati online |
 | Disponibile presso | Scegli un negozio nel menu (il più vicino per primo) e tocca **+**; ripeti per ogni negozio che lo vende. Il cestino toglie un negozio |
-| Acquisto automatico | Vedi sotto |
 | Salute | Zuccheri, sale, grassi, grassi saturi, bevanda, allergeni, tracce, additivi. Compilati dalla ricerca; da completare o correggere a mano (vedi Controllo salute) |
 
 Per un nuovo prodotto, la ricerca riempie subito i campi vuoti, e una finestra elenca i campi che contengono già qualcos'altro. Per un prodotto esistente, la finestra elenca ogni modifica, dati di salute compresi, con il valore vecchio e quello nuovo (i campi vuoti mostrano "–"). I campi modificati a mano partono non spuntati, gli altri spuntati. Annulla mantiene i tuoi valori; il codice a barre viene sempre mantenuto. Per i prodotti con codice a barre, i valori modificati a mano appaiono nel colore d'accento con un piccolo segno di penna che scarabocchia (le foto hanno una cornice sottile), nella pagina di modifica e in quella del prodotto; una nota "inserito manualmente" in fondo spiega il segno. I prodotti il cui codice a barre non è noto a Open Food Facts non hanno segni; la loro pagina mostra "Non presente in Open Food Facts" sotto il codice a barre, e l'aggiornamento settimanale continua a controllare. Riprendere un valore da Open Food Facts toglie il segno.
