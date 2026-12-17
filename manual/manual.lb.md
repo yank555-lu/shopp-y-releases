@@ -91,7 +91,7 @@ Den Tab Artikelen ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 
 - All Zeil weist d'Foto (oder d'Kategorie-Symbol), d'Eenheet („pro Paak") an, wann automatesch kaafen un ass, wéi dacks („1 Paak all 15 Deeg").
 - De Filter **Buttek** uewen weist just d'Artikelen vun engem Buttek, vun de Butteker am Ëmkrees („Butteker am Ëmkrees vun xx km", Standard) oder **All d'Butteker**. En fänkt mam Buttek un, an deem's de bass, wéi den Tab Lëscht. D'Sich sicht ëmmer an allen Artikelen.
-- Mat **+ / -** riets setz de en Artikel op d'Akaafslëscht a sees, wéi vill. Tipp op d'Zuel, fir se anzetippen (z. B. 500 g). Bis 999; Eenheeten mat „Quantitéiten mat Komma" huelen och 1.5 oder 0.25.
+- Mat **+ / -** riets setz de en Artikel op d'Akaafslëscht a sees, wéi vill. Tipp op d'Zuel, fir se anzetippen (z. B. 500 g). Bis 999; Eenheeten mat „Quantitéiten mat Komma" huelen och 1.5 oder 0.25. Bei deenen mécht de Weenchen-Knäppchen direkt d'Fënster zum Antippen op, an et gëtt just d'Zuel gewisen (ouni + / -); tipp drop, fir se z'änneren.
 - Eng rout Zeil **Feelt: ...** weist Artikelen ouni Buttek, Eenheet oder Kategorie.
 - **Sortéieren** no Kategorie (Iwwerschrëften zum Zouklappen mat der Zuel, plus „All zouklappen / opklappen") oder no Numm.
 - **Sichen** (Lupp) fënnt Numm, Barcode, Kategorie, Eenheet an d'Nimm vun de Butteker, egal ob grouss oder kleng geschriwwen, mat oder ouni Akzenter. Méi Wierder maachen d'Sich méi enk: „cactus mëllech" fënnt Mëllech, déi et am Cactus gëtt.
