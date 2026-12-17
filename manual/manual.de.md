@@ -292,6 +292,8 @@ Füge unter **Einstellungen > Sicherungen > Speicherort hinzufügen** so viele h
 
 In der Liste zum Wiederherstellen sind Sicherungen nach einer Änderung mit „(nach einer Änderung)" markiert.
 
+Nach jeder Sicherung holt die App die Datei aus jedem Ziel zurück und prüft sie wie beim Wiederherstellen, ohne etwas zu ändern: Alles in der App muss in der Sicherung sein, nicht mehr, und jedes Produkt, Geschäft, jede Einstellung und jedes Foto muss gleich sein. Dann zeigt das Ziel „geprüft ✓" neben der Uhrzeit (auch in der Übersicht der Einstellungen). Sonst gilt die Sicherung als fehlgeschlagen und nennt den Unterschied, z. B. „Prüfung fehlgeschlagen: Produkte: 2 fehlen".
+
 Das Feld **Ziel** oben in einem Speicherort zeigt den vollständigen Pfad, wohin seine Sicherungen gehen. Jeder Speicherort zeigt, wann die letzte tägliche Sicherung und die letzte Sicherung nach Änderungen geklappt haben, oder warum die letzte fehlschlug. In einem Speicherort kannst du ankreuzen, welche automatischen Sicherungen dorthin gehen: **Tägliche Sicherung** und/oder **Nach Änderungen sichern** (beide standardmäßig an), zum Beispiel nur nächtliche Sicherungen für einen Server zu Hause, der tagsüber nicht erreichbar ist. **Jetzt sichern** geht dorthin, wo die täglichen Sicherungen hingehen (an alle aktiven Speicherorte, wenn bei keinem die tägliche Sicherung angehakt ist).
 
 ### Wiederherstellen
