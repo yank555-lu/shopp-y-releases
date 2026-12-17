@@ -292,6 +292,8 @@ Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une
 
 Dans la liste de restauration, les sauvegardes faites après une modification sont marquées « (après une modification) ».
 
+Après chaque sauvegarde, l'appli récupère le fichier dans chaque destination et le vérifie comme le ferait une restauration, sans rien changer : tout ce qui est dans l'appli doit être dans la sauvegarde, rien de plus, et chaque produit, magasin, réglage et photo doit être identique. Si c'est le cas, la destination affiche « vérifié ✓ » à côté de l'heure (aussi dans le résumé des Paramètres). Sinon, la sauvegarde compte comme échouée et dit ce qui diffère, p. ex. « Vérification échouée : Produits : 2 manquant(s) ».
+
 Le champ **Destination** en haut d'une destination affiche le chemin complet où vont ses sauvegardes. Chaque destination indique quand sa dernière sauvegarde quotidienne et sa dernière sauvegarde après modifications ont réussi, ou pourquoi la dernière a échoué. Dans une destination, vous pouvez cocher quelles sauvegardes automatiques y vont : **Sauvegarde quotidienne** et/ou **Sauvegarder après les modifications** (les deux cochées par défaut), par exemple seulement les sauvegardes de nuit pour un serveur à la maison injoignable la journée. **Sauvegarder maintenant** va là où vont les sauvegardes quotidiennes (vers toutes les destinations actives si aucune n'a Sauvegarde quotidienne cochée).
 
 ### Restaurer
