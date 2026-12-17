@@ -58,7 +58,7 @@ When the list opens, it picks the shop whose zone you are standing in. Otherwise
 - **Tap a picked-up item** to put it back on the to-buy part.
 - **Long-press** an item to open the product.
 - A product picked up in one shop is picked up everywhere.
-- Each row shows the photo, the name with its category below in grey (left out in "Grouped by category", where the heading already names it), and on the right the quantity with the unit's short name ("1.5 kg"). The web link is on the product page (long-press).
+- Each row shows the photo, the name with its category below in grey (left out in "Grouped by category", where the heading already names it), and on the right the quantity with the unit's short name ("1.5 kg") in a rounded box. The web link is on the product page (long-press).
 
 ### Scanning to tick off
 
