@@ -113,7 +113,7 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Eenheet | Fläsch, Paak, kg ... deng eege Lëscht. An den Astellungen > Katalog > Eenheeten „Quantitéiten mat Komma (z. B. 1.5)" fir kg oder l ukräizen; déi aner bleiwen ganz Zuelen. D'**Ofkierzung** vun enger Eenheet (bis 3 Zeechen, z. B. kg, St.) steet op der Lëscht nieft der Quantitéit. „Quantitéiten just manuell erfassbar" ukräizen, wou + / - wéineg Sënn hunn (z. B. Gramm) |
 | Üblech Quantitéit | Wat de Weenchen-Knäppchen op d'Lëscht setzt an + / - derbäisetzen oder ewechhuelen, z. B. 300 g Fleesch. Standard 1 |
 | Weblink | Fir Artikelen, déi's de online kéefs |
-| Ze kréien bei | All Buttek uhaken, wou et e gëtt |
+| Ze kréien bei | E Buttek an der Auswiel wielen (deen nooste fir d'éischt) an op **+** tippen; fir all Buttek widderhuelen, wou et e gëtt. D'Dreckskëscht hëlt e Buttek ewech |
 | Automatesch kaafen | Kuck hei ënnendrënner |
 | Gesondheet | Zocker, Salz, Fett, gesättegt Fettsaieren, Gedrënks, Allergenen, Spueren, Zousazstoffer. Gëtt beim Nokucken ausgefëllt; manuell ergänzen oder verbesseren (kuck Gesondheet) |
 
