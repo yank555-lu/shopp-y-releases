@@ -292,6 +292,8 @@ Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > S
 
 An der Lëscht fir zeréckzesetzen sinn d'Backupen no enger Ännerung mat „(no enger Ännerung)" markéiert.
 
+No all Backup hëlt d'App de Fichier aus all Zil zeréck a kontrolléiert en, wéi beim Zerécksetzen, ouni eppes z'änneren: Alles an der App muss am Backup sinn, net méi, an all Artikel, Buttek, Astellung a Foto muss gläich sinn. Wann dat stëmmt, weist d'Zil „kontrolléiert ✓" nieft der Zäit (och an der Iwwersiicht vun den Astellungen). Wann net, gëllt de Backup als feelgeschloen a seet, wat anescht ass, z. B. „Kontroll feelgeschloen: Artikelen: 2 feelen".
+
 D'Feld **Zil** uewen an enger Späicherplaz weist de ganze Wee, wou hir Backupe higinn. All Späicherplaz weist, wéini de leschten deegleche Backup an de leschte Backup no Ännerungen geklappt hunn, oder firwat de leschte net geklappt huet. An enger Späicherplaz kanns de ukräizen, wéi eng automatesch Backupen dohi ginn: **All Dag e Backup** an/oder **No Ännerungen sécheren** (allebéid standardméisseg un), z. B. just d'Backupen an der Nuecht fir e Server doheem, deen een iwwer Dag net erreeche kann. **Elo sécheren** geet dohin, wou déi deeglech Backupen higinn (op all aktiv Späicherplazen, wann bei kenger den deeglechen Backup ugehaakt ass).
 
 ### Zerécksetzen
