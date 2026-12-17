@@ -89,9 +89,9 @@ Den Tab Artikelen ass däi Katalog: alles wat's de iergendwann kéefs, egal ob e
 
 ### D'Artikellëscht
 
-- All Zeil weist d'Foto (oder d'Kategorie-Symbol), d'Eenheet („pro Paak") an, wann automatesch kaafen un ass, wéi dacks („1 Paak all 15 Deeg").
+- All Zeil weist d'Foto (oder d'Kategorie-Symbol), d'Eenheet („pro Paak", oder „je 300 g", wann den Artikel eng üblech Quantitéit huet) an, wann automatesch kaafen un ass, wéi dacks („1 Paak all 15 Deeg").
 - De Filter **Buttek** uewen weist just d'Artikelen vun engem Buttek, vun de Butteker am Ëmkrees („Butteker am Ëmkrees vun xx km", Standard) oder **All d'Butteker**. En fänkt mam Buttek un, an deem's de bass, wéi den Tab Lëscht. D'Sich sicht ëmmer an allen Artikelen.
-- Mat **+ / -** riets setz de en Artikel op d'Akaafslëscht a sees, wéi vill. Tipp op d'Zuel, fir se anzetippen (z. B. 500 g). Bis 999; Eenheeten mat „Quantitéiten mat Komma" huelen och 1.5 oder 0.25. Bei deenen mécht de Weenchen-Knäppchen direkt d'Fënster zum Antippen op, an et gëtt just d'Zuel gewisen (ouni + / -); tipp drop, fir se z'änneren.
+- De Weenchen-Knäppchen riets setzt déi **üblech Quantitéit** vum Artikel op d'Akaafslëscht (1, ausser du stells eng aner an, z. B. 300 g), an **+ / -** setzen esou vill derbäi oder huelen et ewech. Drënner kënnt den Artikel vun der Lëscht erof. Tipp op d'Zuel, fir se anzetippen. Bis 9999; Eenheeten mat „Quantitéiten mat Komma" huelen och 1.5 oder 0.25. Bei Eenheeten mat „Quantitéiten just manuell erfassbar" (z. B. Gramm) mécht de Weenchen direkt d'Fënster zum Antippen op, an et gëtt just d'Zuel gewisen, ouni + / -; tipp drop, fir se z'änneren.
 - Eng rout Zeil **Feelt: ...** weist Artikelen ouni Buttek, Eenheet oder Kategorie.
 - **Sortéieren** no Kategorie (Iwwerschrëften zum Zouklappen mat der Zuel, plus „All zouklappen / opklappen") oder no Numm.
 - **Sichen** (Lupp) fënnt Numm, Barcode, Kategorie, Eenheet an d'Nimm vun de Butteker, egal ob grouss oder kleng geschriwwen, mat oder ouni Akzenter. Méi Wierder maachen d'Sich méi enk: „cactus mëllech" fënnt Mëllech, déi et am Cactus gëtt.
@@ -110,7 +110,8 @@ Mam **+** setz de en Artikel derbäi. Felder:
 | Foto | **Foto maachen** mat der Kamera, oder eng vum Handy eraussichen |
 | Numm | Muss ausgefëllt ginn |
 | Kategorie | Deng eege Kategorien, all mat engem Symbol |
-| Eenheet | Fläsch, Paak, kg ... deng eege Lëscht. An den Astellungen > Katalog > Eenheeten „Quantitéiten mat Komma (z. B. 1.5)" fir kg oder l ukräizen; déi aner bleiwen ganz Zuelen. D'**Ofkierzung** vun enger Eenheet (bis 3 Zeechen, z. B. kg, St.) steet op der Lëscht nieft der Quantitéit |
+| Eenheet | Fläsch, Paak, kg ... deng eege Lëscht. An den Astellungen > Katalog > Eenheeten „Quantitéiten mat Komma (z. B. 1.5)" fir kg oder l ukräizen; déi aner bleiwen ganz Zuelen. D'**Ofkierzung** vun enger Eenheet (bis 3 Zeechen, z. B. kg, St.) steet op der Lëscht nieft der Quantitéit. „Quantitéiten just manuell erfassbar" ukräizen, wou + / - wéineg Sënn hunn (z. B. Gramm) |
+| Üblech Quantitéit | Wat de Weenchen-Knäppchen op d'Lëscht setzt an + / - derbäisetzen oder ewechhuelen, z. B. 300 g Fleesch. Standard 1 |
 | Weblink | Fir Artikelen, déi's de online kéefs |
 | Ze kréien bei | All Buttek uhaken, wou et e gëtt |
 | Automatesch kaafen | Kuck hei ënnendrënner |
