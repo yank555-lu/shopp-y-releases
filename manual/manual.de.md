@@ -98,7 +98,7 @@ Der Tab Produkte ist dein Katalog: alles, was du je kaufst, ob es auf der Liste 
 
 ### Die Produktseite
 
-Ein Tipp auf ein Produkt öffnet seine Seite zum Lesen: Foto, ein Zähler „Auf der Einkaufsliste", Kategorie, Einheit, übliche Menge, Barcode, die Geschäfte, in denen es das gibt, der automatische Kaufplan mit dem nächsten Datum, der Bereich **Gesundheit** (siehe Gesundheits-Check) und ein Knopf **Link öffnen**. Der Stift öffnet die Bearbeitung. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf oder durch Herunterziehen des Fotos schließen. Nach unten wischen ganz oben auf der Seite schließt auch die Seite.
+Ein Tipp auf ein Produkt öffnet seine Seite zum Lesen: Foto, ein Zähler „Auf der Einkaufsliste", Kategorie, Einheit, übliche Menge, der automatische Kaufplan mit dem nächsten Datum, Barcode, die Geschäfte, in denen es das gibt, der Bereich **Gesundheit** (siehe Gesundheits-Check) und ein Knopf **Link öffnen**. Der Stift öffnet die Bearbeitung. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf oder durch Herunterziehen des Fotos schließen. Nach unten wischen ganz oben auf der Seite schließt auch die Seite.
 
 ### Anlegen und bearbeiten
 
@@ -112,9 +112,9 @@ Mit **+** legst du ein Produkt an. Felder:
 | Kategorie | Deine eigenen Kategorien, jede mit Symbol |
 | Einheit | Flasche, Packung, kg ... deine eigene Liste. Unter Einstellungen > Katalog > Einheiten „Mengen mit Nachkommastellen (z. B. 1,5)" für kg oder l ankreuzen; andere bleiben ganze Zahlen. Der **Kurzname** einer Einheit (bis 3 Zeichen, z. B. kg, St.) steht auf der Liste neben der Menge. „Mengen nur eintippen" ankreuzen, wo + / - wenig Sinn haben (z. B. Gramm) |
 | Übliche Menge | Was der Einkaufswagen-Knopf auf die Liste setzt und + / - dazugeben oder wegnehmen, z. B. 300 g Fleisch. Standard 1 |
+| Automatisch kaufen | Siehe unten |
 | Weblink | Für Produkte, die du online kaufst |
 | Erhältlich bei | Ein Geschäft im Auswahlfeld wählen (nächstes zuerst) und **+** tippen; für jedes Geschäft wiederholen, das es führt. Der Mülleimer entfernt ein Geschäft |
-| Automatisch kaufen | Siehe unten |
 | Gesundheit | Zucker, Salz, Fett, gesättigte Fettsäuren, Getränk, Allergene, Spuren, Zusatzstoffe. Vom Nachschlagen ausgefüllt; von Hand ergänzen oder korrigieren (siehe Gesundheits-Check) |
 
 Bei einem neuen Produkt füllt das Nachschlagen leere Felder sofort, und ein Fenster listet die Felder auf, in denen schon etwas anderes steht. Bei einem vorhandenen Produkt listet das Fenster jede Änderung auf, auch die Gesundheitsdaten, mit altem und neuem Wert (leere Felder zeigen „–“). Von Hand geänderte Felder sind zunächst nicht angehakt, die anderen schon. Abbrechen behält deine Werte; der Barcode selbst bleibt immer erhalten. Bei Produkten mit Barcode erscheinen von Hand geänderte Werte in der Akzentfarbe mit einem kleinen Kritzel-Stift (Fotos bekommen einen dünnen Rahmen), auf der Bearbeiten-Seite und der Produktseite; ein Hinweis „manuell eingegeben“ unten erklärt das Zeichen. Produkte, deren Barcode Open Food Facts nicht kennt, bekommen keine Markierungen; ihre Seite zeigt „Nicht in Open Food Facts“ unter dem Barcode, und die wöchentliche Aktualisierung prüft weiter. Übernimmst du einen Wert wieder aus Open Food Facts, verschwindet die Markierung.
