@@ -113,7 +113,7 @@ Mit **+** legst du ein Produkt an. Felder:
 | Einheit | Flasche, Packung, kg ... deine eigene Liste. Unter Einstellungen > Katalog > Einheiten „Mengen mit Nachkommastellen (z. B. 1,5)" für kg oder l ankreuzen; andere bleiben ganze Zahlen. Der **Kurzname** einer Einheit (bis 3 Zeichen, z. B. kg, St.) steht auf der Liste neben der Menge. „Mengen nur eintippen" ankreuzen, wo + / - wenig Sinn haben (z. B. Gramm) |
 | Übliche Menge | Was der Einkaufswagen-Knopf auf die Liste setzt und + / - dazugeben oder wegnehmen, z. B. 300 g Fleisch. Standard 1 |
 | Weblink | Für Produkte, die du online kaufst |
-| Erhältlich bei | Jedes Geschäft anhaken, das es führt |
+| Erhältlich bei | Ein Geschäft im Auswahlfeld wählen (nächstes zuerst) und **+** tippen; für jedes Geschäft wiederholen, das es führt. Der Mülleimer entfernt ein Geschäft |
 | Automatisch kaufen | Siehe unten |
 | Gesundheit | Zucker, Salz, Fett, gesättigte Fettsäuren, Getränk, Allergene, Spuren, Zusatzstoffe. Vom Nachschlagen ausgefüllt; von Hand ergänzen oder korrigieren (siehe Gesundheits-Check) |
 
