@@ -89,9 +89,9 @@ Der Tab Produkte ist dein Katalog: alles, was du je kaufst, ob es auf der Liste 
 
 ### Die Produktliste
 
-- Jede Zeile zeigt das Foto (oder das Kategorie-Symbol), die Einheit („pro Packung") und, wenn automatisch kaufen an ist, den Plan („1 Packung alle 15 Tage").
+- Jede Zeile zeigt das Foto (oder das Kategorie-Symbol), die Einheit („pro Packung", oder „je 300 g", wenn das Produkt eine übliche Menge hat) und, wenn automatisch kaufen an ist, den Plan („1 Packung alle 15 Tage").
 - Der Filter **Geschäft** oben zeigt nur die Produkte eines Geschäfts, der Geschäfte in der Nähe („Geschäfte im Umkreis von xx km", Standard) oder **Alle Geschäfte**. Er startet auf dem Geschäft, in dem du bist, wie der Tab Liste. Die Suche durchsucht immer alle Produkte.
-- Mit **+ / -** rechts setzt du ein Produkt auf die Einkaufsliste und bestimmst die Menge. Tippe auf die Zahl, um sie einzugeben (z. B. 500 g). Bis 999; Einheiten mit „Mengen mit Nachkommastellen" erlauben auch 1,5 oder 0,25. Bei diesen öffnet der Einkaufswagen-Knopf direkt das Eingabefenster, und es wird nur die Zahl angezeigt (ohne + / -); tippe darauf, um sie zu ändern.
+- Der Einkaufswagen-Knopf rechts setzt die **übliche Menge** des Produkts auf die Einkaufsliste (1, außer du stellst eine andere ein, z. B. 300 g), und **+ / -** geben so viel dazu oder nehmen es weg. Darunter verschwindet das Produkt von der Liste. Tippe auf die Zahl, um sie einzugeben. Bis 9999; Einheiten mit „Mengen mit Nachkommastellen" erlauben auch 1,5 oder 0,25. Bei Einheiten mit „Mengen nur eintippen" (z. B. Gramm) öffnet der Einkaufswagen direkt das Eingabefenster, und es wird nur die Zahl angezeigt, ohne + / -; tippe darauf, um sie zu ändern.
 - Eine rote Zeile **Fehlt: ...** markiert Produkte ohne Geschäft, Einheit oder Kategorie.
 - **Sortieren** nach Kategorie (einklappbare Überschriften mit Anzahl, plus „Alle zuklappen / aufklappen") oder nach Name.
 - **Suchen** (Lupe) findet Name, Barcode, Kategorie, Einheit und Geschäftsnamen, ohne auf Groß- und Kleinschreibung oder Akzente zu achten. Mehrere Wörter grenzen ein: „cactus milch" findet Milch, die es bei Cactus gibt.
@@ -110,7 +110,8 @@ Mit **+** legst du ein Produkt an. Felder:
 | Foto | **Foto aufnehmen** mit der Kamera oder eins vom Handy auswählen |
 | Name | Pflichtfeld |
 | Kategorie | Deine eigenen Kategorien, jede mit Symbol |
-| Einheit | Flasche, Packung, kg ... deine eigene Liste. Unter Einstellungen > Katalog > Einheiten „Mengen mit Nachkommastellen (z. B. 1,5)" für kg oder l ankreuzen; andere bleiben ganze Zahlen. Der **Kurzname** einer Einheit (bis 3 Zeichen, z. B. kg, St.) steht auf der Liste neben der Menge |
+| Einheit | Flasche, Packung, kg ... deine eigene Liste. Unter Einstellungen > Katalog > Einheiten „Mengen mit Nachkommastellen (z. B. 1,5)" für kg oder l ankreuzen; andere bleiben ganze Zahlen. Der **Kurzname** einer Einheit (bis 3 Zeichen, z. B. kg, St.) steht auf der Liste neben der Menge. „Mengen nur eintippen" ankreuzen, wo + / - wenig Sinn haben (z. B. Gramm) |
+| Übliche Menge | Was der Einkaufswagen-Knopf auf die Liste setzt und + / - dazugeben oder wegnehmen, z. B. 300 g Fleisch. Standard 1 |
 | Weblink | Für Produkte, die du online kaufst |
 | Erhältlich bei | Jedes Geschäft anhaken, das es führt |
 | Automatisch kaufen | Siehe unten |
