@@ -98,7 +98,7 @@ The Products tab is your catalog: everything you ever buy, whether it is on the 
 
 ### The product page
 
-Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, usual quantity, barcode, the shops that sell it, the auto-buy schedule with the next date, the **Health** section (see Health watch), and an **Open link** button. The pencil opens the edit page. Tap the photo to see it full screen: pinch to zoom, double tap to zoom in on a spot (and again to zoom back out), and close it with the round back button or by pulling the photo down. Swiping down at the top of the page closes the page too.
+Tapping a product opens its page in read mode: photo, an "On the shopping list" counter, category, unit, usual quantity, the auto-buy schedule with the next date, barcode, the shops that sell it, the **Health** section (see Health watch), and an **Open link** button. The pencil opens the edit page. Tap the photo to see it full screen: pinch to zoom, double tap to zoom in on a spot (and again to zoom back out), and close it with the round back button or by pulling the photo down. Swiping down at the top of the page closes the page too.
 
 ### Adding and editing
 
@@ -112,9 +112,9 @@ The **+** button adds a product. Fields:
 | Category | Your own categories, each with an icon |
 | Unit | Bottle, pack, kg ... your own list. In Settings > Catalog > Units, tick "Quantities with decimals (e.g. 1.5)" for units like kg or l; others stay whole numbers. A unit's **Short name** (up to 3 characters, e.g. kg, pc) is shown next to quantities on the list. Tick "Quantities only typed in" for units where + / - make little sense (e.g. grams) |
 | Usual quantity | What the cart button puts on the list and + / - add or remove, e.g. 300 g of meat. 1 by default |
+| Auto-buy | See below |
 | Web link | For products bought online |
 | Available at | Pick a shop in the dropdown (nearest first) and tap **+**; repeat for every shop that sells it. The bin removes a shop |
-| Auto-buy | See below |
 | Health | Sugars, salt, fat, saturated fat, drink, allergens, traces, additives. Filled in by the lookup; fill in or correct by hand (see Health watch) |
 
 For a new product, a barcode lookup fills empty fields straight away, and a popup lists the fields that already hold something different. For a product that already exists, the popup lists every change, health data included, with its old and new value (empty fields show "–"). Fields you changed by hand start unticked, the others ticked. Cancel keeps your values; the barcode itself is always kept. For products with a barcode, values you changed by hand are shown in the accent colour with a small pen-scribble mark (photos get a thin frame), on the edit page and the product page; a note "entered manually" at the bottom explains the mark. Products whose barcode Open Food Facts doesn't know get no marks; their page says "Not in Open Food Facts" under the barcode, and the weekly refresh keeps checking. Taking a value from Open Food Facts again removes the mark.
