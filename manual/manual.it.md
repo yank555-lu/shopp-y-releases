@@ -113,7 +113,7 @@ Il pulsante **+** aggiunge un prodotto. Campi:
 | Unità | Bottiglia, confezione, kg ... la tua lista. In Impostazioni > Catalogo > Unità, spunta "Quantità con decimali (es. 1,5)" per kg o l; le altre restano numeri interi. L'**Abbreviazione** di un'unità (max. 3 caratteri, es. kg, pz) appare accanto alle quantità nella lista. Spunta "Quantità solo da digitare" per le unità dove + / - hanno poco senso (es. grammi) |
 | Quantità abituale | Ciò che il pulsante carrello mette nella lista e che + / - aggiungono o tolgono, es. 300 g di carne. 1 di default |
 | Link web | Per i prodotti comprati online |
-| Disponibile presso | Spunta ogni negozio che lo vende |
+| Disponibile presso | Scegli un negozio nel menu (il più vicino per primo) e tocca **+**; ripeti per ogni negozio che lo vende. Il cestino toglie un negozio |
 | Acquisto automatico | Vedi sotto |
 | Salute | Zuccheri, sale, grassi, grassi saturi, bevanda, allergeni, tracce, additivi. Compilati dalla ricerca; da completare o correggere a mano (vedi Controllo salute) |
 
