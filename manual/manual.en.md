@@ -113,7 +113,7 @@ The **+** button adds a product. Fields:
 | Unit | Bottle, pack, kg ... your own list. In Settings > Catalog > Units, tick "Quantities with decimals (e.g. 1.5)" for units like kg or l; others stay whole numbers. A unit's **Short name** (up to 3 characters, e.g. kg, pc) is shown next to quantities on the list. Tick "Quantities only typed in" for units where + / - make little sense (e.g. grams) |
 | Usual quantity | What the cart button puts on the list and + / - add or remove, e.g. 300 g of meat. 1 by default |
 | Web link | For products bought online |
-| Available at | Tick every shop that sells it |
+| Available at | Pick a shop in the dropdown (nearest first) and tap **+**; repeat for every shop that sells it. The bin removes a shop |
 | Auto-buy | See below |
 | Health | Sugars, salt, fat, saturated fat, drink, allergens, traces, additives. Filled in by the lookup; fill in or correct by hand (see Health watch) |
 
