@@ -91,7 +91,7 @@ L'onglet Produits est votre catalogue : tout ce que vous achetez, sur la liste o
 
 - Chaque ligne montre la photo (ou l'icône de catégorie), l'unité (« par paquet ») et, si l'achat automatique est actif, son rythme (« 1 paquet tous les 15 jours »).
 - Le filtre **Magasin** en haut ne montre que les produits vendus dans un magasin, dans les magasins proches (« Magasins à moins de xx km », par défaut) ou dans **Tous les magasins**. Il démarre sur le magasin où vous êtes, comme l'onglet Liste. La recherche parcourt toujours tous les produits.
-- Les boutons **+ / -** à droite mettent un produit sur la liste de courses et règlent la quantité. Touchez le nombre pour la saisir (p. ex. 500 g). Jusqu'à 999 ; les unités marquées « Quantités avec décimales » acceptent aussi 1,5 ou 0,25.
+- Les boutons **+ / -** à droite mettent un produit sur la liste de courses et règlent la quantité. Touchez le nombre pour la saisir (p. ex. 500 g). Jusqu'à 999 ; les unités marquées « Quantités avec décimales » acceptent aussi 1,5 ou 0,25. Pour celles-ci, le bouton panier ouvre directement la fenêtre de saisie, et seul le nombre est affiché (sans + / -) ; touchez-le pour le changer.
 - Une ligne rouge **Manque : ...** signale les produits sans magasin, unité ou catégorie.
 - **Trier** par catégorie (en-têtes repliables avec un nombre, plus « Tout replier / déplier ») ou par nom.
 - **Rechercher** (loupe) trouve le nom, le code-barres, la catégorie, l'unité et les noms de magasins, sans tenir compte des majuscules ni des accents. Plusieurs mots affinent : « cactus lait » trouve le lait vendu chez Cactus.
