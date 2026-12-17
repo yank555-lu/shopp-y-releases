@@ -113,7 +113,7 @@ Le bouton **+** ajoute un produit. Champs :
 | Unité | Bouteille, paquet, kg ... votre propre liste. Dans Paramètres > Catalogue > Unités, cochez « Quantités avec décimales (p. ex. 1,5) » pour kg ou l ; les autres restent en nombres entiers. L'**Abréviation** d'une unité (3 caractères max., p. ex. kg, pc) s'affiche à côté des quantités sur la liste. Cochez « Quantités seulement saisies » pour les unités où + / - n'ont pas de sens (p. ex. grammes) |
 | Quantité habituelle | Ce que le bouton panier met sur la liste et que + / - ajoutent ou enlèvent, p. ex. 300 g de viande. 1 par défaut |
 | Lien web | Pour les produits achetés en ligne |
-| Disponible chez | Cochez chaque magasin qui le vend |
+| Disponible chez | Choisissez un magasin dans la liste (le plus proche d'abord) et touchez **+** ; recommencez pour chaque magasin qui le vend. La corbeille retire un magasin |
 | Achat automatique | Voir ci-dessous |
 | Santé | Sucres, sel, matières grasses, acides gras saturés, boisson, allergènes, traces, additifs. Remplis par la recherche ; à compléter ou corriger à la main (voir Veille santé) |
 
