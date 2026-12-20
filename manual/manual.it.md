@@ -299,6 +299,8 @@ Dopo ogni backup, l'app riprende il file da ogni destinazione e lo verifica come
 
 Il campo **Destinazione** in cima a una destinazione mostra il percorso completo dove vanno i suoi backup. Ogni destinazione mostra quando sono riusciti l'ultimo backup giornaliero e l'ultimo backup dopo le modifiche, o perché l'ultimo è fallito. In una destinazione puoi spuntare quali backup automatici ci vanno: **Backup giornaliero** e/o **Backup dopo le modifiche** (entrambi attivi di default), per esempio solo i backup notturni per un server di casa irraggiungibile di giorno. **Esegui backup ora** va dove vanno i backup giornalieri (a tutte le destinazioni attive se nessuna ha il backup giornaliero spuntato).
 
+Per le destinazioni di rete (Nextcloud, SMB, SFTP), ogni tipo spuntato ha una scelta **Connessione**: **Dati mobili, anche in roaming**, **Dati mobili, non in roaming** (predefinito) o **Solo Wi-Fi**. Per esempio i backup notturni anche in roaming, ma quelli dopo le modifiche solo senza roaming. Quando un backup è dovuto e la connessione non è consentita, quella destinazione aspetta e fa il backup da sola appena lo è, con i dati più recenti; aspetta solo il più recente. Nel frattempo la destinazione mostra «in attesa del Wi-Fi» o simile. Le cartelle locali vengono salvate subito. **Esegui backup ora** ignora queste scelte.
+
 ### Ripristinare
 
 **Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni di backup restano come sono.
