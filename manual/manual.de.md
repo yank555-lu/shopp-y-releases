@@ -148,7 +148,8 @@ Ein Geschäft hat einen Namen, eine Adresse, einen Punkt auf der Karte und einen
 4. Bereich einstellen: den Radius-Griff auf der Karte ziehen oder den Schieberegler nutzen (30 bis 2000 m, Standard 150 m).
 5. Optional ein Foto hinzufügen (aufnehmen oder auswählen) und **Benachrichtigungen** ausschalten, wenn du von diesem Geschäft keine willst.
 6. Optional die **Kundenkarte** des Geschäfts wählen und **Karte anzeigen, wenn ich hier bin** einschalten (siehe Kundenkarten).
-7. Mit dem Häkchen speichern.
+7. Optional eine **Notiz** schreiben, etwa Öffnungszeiten oder eine Telefonnummer. Ist dieses Geschäft in der Liste gewählt, zeigt ein (i)-Knopf oben die Notiz.
+8. Mit dem Häkchen speichern.
 
 Die Karten zeigen deinen Standort als blauen Punkt in einem hellblauen Kreis, so groß wie die Genauigkeit des Standorts. Der Knopf unten rechts bringt die Karte zu deinem Standort.
 
@@ -156,7 +157,7 @@ Die Karte hat einen Vollbild-Knopf. Der Mülleimer löscht das Geschäft und bri
 
 ### Die Seite eines Geschäfts
 
-Ein Tipp auf ein Geschäft öffnet seine Seite: Foto, Adresse, Entfernung, eine Karte (antippen, um mit einer beliebigen Karten-App hinzunavigieren) und ob Benachrichtigungen an sind, mit der Größe des Bereichs. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf oder durch Herunterziehen des Fotos schließen. Nach unten wischen ganz oben auf der Seite schließt auch die Seite.
+Ein Tipp auf ein Geschäft öffnet seine Seite: Foto, Adresse, Entfernung, die Notiz, eine Karte (antippen, um mit einer beliebigen Karten-App hinzunavigieren) und ob Benachrichtigungen an sind, mit der Größe des Bereichs. Tippe auf das Foto, um es im Vollbild zu sehen: mit zwei Fingern zoomen, doppelt tippen, um eine Stelle zu vergrößern (und noch einmal, um zurückzugehen), und mit dem runden Zurück-Knopf oder durch Herunterziehen des Fotos schließen. Nach unten wischen ganz oben auf der Seite schließt auch die Seite.
 
 Hat das Geschäft eine Kundenkarte, zeigt die Seite sie mit Barcode und Nummer (antippen für Vollbild) und ob die Karte im Bereich angezeigt wird.
 
