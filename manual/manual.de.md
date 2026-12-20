@@ -146,9 +146,9 @@ Ein Geschäft hat einen Namen, eine Adresse, einen Punkt auf der Karte und einen
 2. Nutze **Geschäft finden** auf OpenStreetMap: Tippe einen Namen ein, um in deiner Umgebung zu suchen, oder tippe auf den Standort-Knopf für Geschäfte in deiner Nähe. Ein Treffer füllt Name, Adresse und Position aus.
 3. Oder trage alles von Hand ein: Adresse eintippen oder auf der Karte an die Stelle des Geschäfts tippen (sie öffnet an deiner Position oder am Standard-Kartenbereich aus den Einstellungen), dann den Mittelpunkt zum Eingang ziehen.
 4. Bereich einstellen: den Radius-Griff auf der Karte ziehen oder den Schieberegler nutzen (30 bis 2000 m, Standard 150 m).
-5. Optional ein Foto hinzufügen (aufnehmen oder auswählen) und **Benachrichtigungen** ausschalten, wenn du von diesem Geschäft keine willst.
+5. Optional eine **Notiz** schreiben, etwa Öffnungszeiten oder eine Telefonnummer. Ist dieses Geschäft in der Liste gewählt, zeigt ein (i)-Knopf oben die Notiz.
 6. Optional die **Kundenkarte** des Geschäfts wählen und **Karte anzeigen, wenn ich hier bin** einschalten (siehe Kundenkarten).
-7. Optional eine **Notiz** schreiben, etwa Öffnungszeiten oder eine Telefonnummer. Ist dieses Geschäft in der Liste gewählt, zeigt ein (i)-Knopf oben die Notiz.
+7. Optional ein Foto hinzufügen (aufnehmen oder auswählen) und **Benachrichtigungen** ausschalten, wenn du von diesem Geschäft keine willst.
 8. Mit dem Häkchen speichern.
 
 Die Karten zeigen deinen Standort als blauen Punkt in einem hellblauen Kreis, so groß wie die Genauigkeit des Standorts. Der Knopf unten rechts bringt die Karte zu deinem Standort.
