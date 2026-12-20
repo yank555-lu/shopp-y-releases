@@ -146,9 +146,9 @@ A shop has a name, an address, a position on the map and a zone around it. The z
 2. Use **Find shop on OpenStreetMap**: type a name to search around you, or tap the location button for shops near you. Picking a result fills in name, address and position.
 3. Or fill them in by hand: type the address, or tap the map where the shop is (it opens on your position, or on the default map area from the settings), then drag the centre dot to the entrance.
 4. Set the zone: drag the range handle on the map or use the slider (30 to 2000 m, default 150 m).
-5. Optionally add a photo (take one or pick one) and switch **Notify** off for shops you don't want alerts from.
+5. Optionally write a **Note**, such as opening hours or a phone number. When this shop is picked on the List, an (i) button at the top shows the note.
 6. Optionally pick the shop's **Loyalty card** and switch on **Show card while I'm here** (see Loyalty cards).
-7. Optionally write a **Note**, such as opening hours or a phone number. When this shop is picked on the List, an (i) button at the top shows the note.
+7. Optionally add a photo (take one or pick one) and switch **Notify** off for shops you don't want alerts from.
 8. Tap the checkmark to save.
 
 The maps show your position as a blue dot, inside a light blue circle as big as the position's precision. The button in the bottom right corner moves the map to your position.
