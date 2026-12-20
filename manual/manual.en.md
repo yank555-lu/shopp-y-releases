@@ -168,7 +168,7 @@ When you enter a shop's zone and that shop sells something on your list, Shopp-y
 - Each shop has its own notification channel, so you can set its sound and importance in Android (**Settings > Shopping > Shop alerts > Sound and importance per shop**).
 - A shop with **Notify** switched off never alerts.
 - **Show alert only while in the zone** (on by default) removes the alert when you leave, or when nothing is left to buy there. Off: the alert stays until you swipe it away.
-- **Bring back the alert if swiped away** (on, only with the setting above) and **Bring back the loyalty card if swiped away** (on): newer Android versions let you swipe any notification away. With these on, an alert or card swiped away by mistake reappears straight away while you're still in the shop. While in the zone, tapping the alert opens the list and leaves the alert in place.
+- **Bring back the alert if swiped away** (on, only with the setting above) and **Bring back the loyalty card if swiped away** (on): newer Android versions let you swipe any notification away. With these on, an alert or card swiped away by mistake reappears straight away while you're still in the shop. The app first checks your position: if you've already left, the alert and card go away as if you'd left the zone. When you change a shop's position or range, the app also checks where you are: outside the new zone its alert and card go away, inside they appear. While in the zone, tapping the alert opens the list and leaves the alert in place.
 - **Clear when leaving a shop** removes that shop's picked-up items as you walk out.
 
 Alerts are only as precise as the phone's location: give a shop a zone of at least 100 to 150 m.
