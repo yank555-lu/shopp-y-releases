@@ -185,7 +185,7 @@ Bewahre deine Kundenkarten in Shopp-y auf und zeige sie an der Kasse, ohne im Po
 1. Öffne **Einstellungen > Katalog > Kundenkarten** und tippe auf **+**.
 2. Gib der Karte einen Namen (zum Beispiel die Ladenkette).
 3. Tippe auf den Scan-Knopf im Feld **Kartennummer** und richte die Kamera auf den Barcode der Karte. Nummer und Barcode-Typ werden ausgefüllt. Du kannst die Nummer auch eintippen und den **Barcode-Typ** wählen, der auf der Karte steht (im Zweifel EAN-13); eine Vorschau zeigt den Barcode so, wie er erscheinen wird.
-4. Optional ein Foto der Karte hinzufügen und ihre **Farbe** wählen (eine fertige Farbe oder **Eigene…**).
+4. Optional ein Foto der Karte hinzufügen und ihre **Farbe** wählen (eine fertige Farbe oder **Eigene…**). Zeigt das Foto den Barcode, liest die App ihn: Eine leere Kartennummer wird ausgefüllt, eine andere Nummer wird mit **Übernehmen** angeboten.
 5. Mit dem Häkchen speichern.
 
 ### Karten in Geschäften benutzen
