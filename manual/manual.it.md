@@ -150,6 +150,8 @@ Un negozio ha un nome, un indirizzo, una posizione sulla mappa e una zona intorn
 6. Se vuoi, scegli la **Carta fedeltà** del negozio e attiva **Mostra la carta quando sono qui** (vedi Carte fedeltà).
 7. Tocca la spunta per salvare.
 
+Le mappe mostrano la tua posizione come un punto blu, dentro un cerchio azzurro grande quanto la precisione della posizione. Il pulsante in basso a destra sposta la mappa sulla tua posizione.
+
 La mappa ha un pulsante a schermo intero. Il cestino elimina il negozio e torna all'elenco; i prodotti restano, perdono solo quel negozio.
 
 ### La pagina del negozio
