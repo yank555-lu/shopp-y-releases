@@ -148,7 +148,8 @@ E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De
 4. De Beräich astellen: de Radius-Grëff op der Kaart zéien oder de Schiibregler benotzen (30 bis 2000 m, Standard 150 m).
 5. Wann's de wëlls, eng Foto derbäisetzen (maachen oder eraussichen) an d'**Benoriichtegungen** ausschalte fir Butteker, vun deenen's de keng wëlls.
 6. Wann's de wëlls, d'**Fideliteitskaart** vum Buttek auswielen an **Kaart weisen, wann ech hei sinn** uschalten (kuck Fideliteitskaarten).
-7. Mam Haken späicheren.
+7. Wann's de wëlls, eng **Notiz** schreiwen, z. B. Ëffnungszäiten oder eng Telefonsnummer. Wann dëse Buttek op der Lëscht gewielt ass, weist en (i)-Knäppchen uewen d'Notiz.
+8. Mam Haken späicheren.
 
 D'Kaarten weisen däin Standuert als bloe Punkt an engem hellbloe Krees, esou grouss wéi d'Genauegkeet vum Standuert. De Knäppchen ënne riets bréngt d'Kaart op däin Standuert.
 
@@ -156,7 +157,7 @@ D'Kaart huet e Knäppchen fir de ganze Schierm. D'Dreckskëscht läscht de Butte
 
 ### D'Säit vun engem Buttek
 
-Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, eng Kaart (tipp drop, fir mat iergendenger Kaarten-App dohinner ze navigéieren), an ob d'Benoriichtegungen un sinn, mat der Gréisst vum Beräich. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
+Wann's de op e Buttek tipps, geet seng Säit op: Foto, Adress, Distanz, d'Notiz, eng Kaart (tipp drop, fir mat iergendenger Kaarten-App dohinner ze navigéieren), an ob d'Benoriichtegungen un sinn, mat der Gréisst vum Beräich. Tipp op d'Foto, fir se am Vollbild ze gesinn: mat zwee Fanger zoomen, duebel tippen, fir eng Plaz méi grouss ze maachen (an nach eng Kéier, fir zréckzegoen), a mam ronnen Zréck-Knäppchen zoumaachen oder d'Foto erof zéien. No ënne wëschen, ganz uewen op der Säit, mécht d'Säit och zou.
 
 Wann de Buttek eng Fideliteitskaart huet, weist d'Säit se mam Barcode an der Nummer (tipp drop fir se am Vollbild ze weisen), an ob d'Fideliteitskaart am Beräich ugewise gëtt.
 
