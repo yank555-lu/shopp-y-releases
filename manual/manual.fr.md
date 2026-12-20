@@ -185,7 +185,7 @@ Gardez vos cartes de fidélité dans Shopp-y et montrez-les à la caisse sans fo
 1. Ouvrez **Paramètres > Catalogue > Cartes de fidélité** et touchez **+**.
 2. Donnez un nom à la carte (par exemple l'enseigne).
 3. Touchez le bouton de scan dans **Numéro de carte** et visez le code-barres de la carte. Le numéro et le type de code-barres sont remplis pour vous. Vous pouvez aussi taper le numéro et choisir le **Type de code-barres** imprimé sur la carte (EAN-13 en cas de doute) ; un aperçu montre le code-barres tel qu'il apparaîtra.
-4. Ajoutez si vous voulez une photo de la carte, et choisissez sa **Couleur** (une couleur toute prête ou **Personnalisée…**).
+4. Ajoutez si vous voulez une photo de la carte, et choisissez sa **Couleur** (une couleur toute prête ou **Personnalisée…**). Si la photo montre le code-barres, l'application le lit : un numéro de carte vide est rempli, et un numéro différent est proposé avec **Utiliser**.
 5. Touchez la coche pour enregistrer.
 
 ### Utiliser une carte dans les magasins
