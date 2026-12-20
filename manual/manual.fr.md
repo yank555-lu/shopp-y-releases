@@ -150,6 +150,8 @@ Un magasin a un nom, une adresse, une position sur la carte et une zone autour. 
 6. Choisissez si vous voulez la **Carte de fidélité** du magasin et activez **Afficher la carte quand je suis ici** (voir Cartes de fidélité).
 7. Touchez la coche pour enregistrer.
 
+Les cartes montrent votre position par un point bleu, dans un cercle bleu clair aussi grand que la précision de la position. Le bouton en bas à droite déplace la carte sur votre position.
+
 La carte a un bouton plein écran. La corbeille supprime le magasin et vous ramène à la liste ; les produits restent, ils perdent seulement ce magasin.
 
 ### La page d'un magasin
