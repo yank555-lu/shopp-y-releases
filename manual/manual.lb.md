@@ -150,6 +150,8 @@ E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De
 6. Wann's de wëlls, d'**Fideliteitskaart** vum Buttek auswielen an **Kaart weisen, wann ech hei sinn** uschalten (kuck Fideliteitskaarten).
 7. Mam Haken späicheren.
 
+D'Kaarten weisen däin Standuert als bloe Punkt an engem hellbloe Krees, esou grouss wéi d'Genauegkeet vum Standuert. De Knäppchen ënne riets bréngt d'Kaart op däin Standuert.
+
 D'Kaart huet e Knäppchen fir de ganze Schierm. D'Dreckskëscht läscht de Buttek a bréngt dech zeréck op d'Lëscht; d'Artikele bleiwen, si verléieren just dee Buttek.
 
 ### D'Säit vun engem Buttek
