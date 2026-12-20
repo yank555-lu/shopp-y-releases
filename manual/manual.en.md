@@ -299,6 +299,8 @@ After every backup, the app fetches the file back from each destination and chec
 
 The **Destination** field at the top of a destination shows the full path where its backups go. Each destination shows when its last daily backup and its last backup after changes worked, or why the last one failed. In a destination you can tick which automatic backups go there: **Daily backup** and/or **Back up after changes** (both on by default), for example only nightly backups for a home server that is out of reach during the day. **Back up now** goes where daily backups go (to every active destination if none has Daily backup ticked).
 
+For network destinations (Nextcloud, SMB, SFTP), each ticked kind has a **Connection** choice: **Mobile data, even when roaming**, **Mobile data, not when roaming** (default) or **Wi-Fi only**. For example nightly backups even when roaming, but backups after changes only without roaming. When a backup comes due and the connection isn't allowed, that destination waits and backs up by itself as soon as it is, with the newest data; only the newest one waits. Meanwhile the destination shows "waiting for Wi-Fi" or similar. Local folders back up straight away. **Back up now** ignores these choices.
+
 ### Restoring
 
 **Restore** lists the backups found in a destination, or lets you pick **A file...** anywhere on the phone. The backup is checked first; then all current products, shops, categories, units, photos and settings are replaced by it. Backup destinations stay as they are.
