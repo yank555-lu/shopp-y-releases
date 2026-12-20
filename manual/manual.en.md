@@ -185,7 +185,7 @@ Keep your loyalty cards in Shopp-y and show them at the checkout without digging
 1. Open **Settings > Catalog > Loyalty cards** and tap **+**.
 2. Give the card a name (for example the shop chain).
 3. Tap the scan button in **Card number** and point the camera at the card's barcode. The number and the barcode type are filled in for you. You can also type the number and pick the **Barcode type** printed on the card (EAN-13 when unsure); a preview shows the barcode as it will appear.
-4. Optionally add a photo of the card, and pick its **Colour** (a ready-made colour or **Custom…**).
+4. Optionally add a photo of the card, and pick its **Colour** (a ready-made colour or **Custom…**). When the photo shows the barcode, the app reads it: an empty card number is filled in, and a different one is offered with **Use**.
 5. Tap the checkmark to save.
 
 ### Using a card in shops
