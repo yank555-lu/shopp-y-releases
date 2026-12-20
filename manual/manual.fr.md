@@ -148,7 +148,8 @@ Un magasin a un nom, une adresse, une position sur la carte et une zone autour. 
 4. Réglez la zone : faites glisser la poignée du rayon sur la carte ou utilisez le curseur (30 à 2000 m, 150 m par défaut).
 5. Ajoutez si vous voulez une photo (prise ou choisie) et désactivez les **Notifications** pour les magasins dont vous ne voulez pas d'alertes.
 6. Choisissez si vous voulez la **Carte de fidélité** du magasin et activez **Afficher la carte quand je suis ici** (voir Cartes de fidélité).
-7. Touchez la coche pour enregistrer.
+7. Écrivez si vous voulez une **Note**, par exemple les horaires ou un numéro de téléphone. Quand ce magasin est choisi dans la Liste, un bouton (i) en haut affiche la note.
+8. Touchez la coche pour enregistrer.
 
 Les cartes montrent votre position par un point bleu, dans un cercle bleu clair aussi grand que la précision de la position. Le bouton en bas à droite déplace la carte sur votre position.
 
@@ -156,7 +157,7 @@ La carte a un bouton plein écran. La corbeille supprime le magasin et vous ram�
 
 ### La page d'un magasin
 
-Toucher un magasin ouvre sa page : photo, adresse, distance, une carte (touchez-la pour y aller avec n'importe quelle appli de cartes), et si les alertes sont actives, avec la taille de la zone. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond ou en tirant la photo vers le bas. Glisser vers le bas en haut de la page ferme aussi la page.
+Toucher un magasin ouvre sa page : photo, adresse, distance, la note, une carte (touchez-la pour y aller avec n'importe quelle appli de cartes), et si les alertes sont actives, avec la taille de la zone. Touchez la photo pour l'afficher en plein écran : pincez pour zoomer, touchez deux fois pour zoomer sur un endroit (et encore deux fois pour revenir), et fermez-la avec le bouton retour rond ou en tirant la photo vers le bas. Glisser vers le bas en haut de la page ferme aussi la page.
 
 Si le magasin a une carte de fidélité, la page l'affiche avec son code-barres et son numéro (touchez-la pour l'afficher en plein écran), et indique si la carte est affichée dans la zone.
 
