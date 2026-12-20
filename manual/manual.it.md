@@ -148,7 +148,8 @@ Un negozio ha un nome, un indirizzo, una posizione sulla mappa e una zona intorn
 4. Imposta la zona: trascina la maniglia del raggio sulla mappa o usa il cursore (da 30 a 2000 m, predefinito 150 m).
 5. Se vuoi, aggiungi una foto (scattata o scelta) e disattiva le **Notifiche** per i negozi da cui non vuoi avvisi.
 6. Se vuoi, scegli la **Carta fedeltà** del negozio e attiva **Mostra la carta quando sono qui** (vedi Carte fedeltà).
-7. Tocca la spunta per salvare.
+7. Se vuoi, scrivi una **Nota**, per esempio gli orari o un numero di telefono. Quando questo negozio è scelto nella Lista, un pulsante (i) in alto mostra la nota.
+8. Tocca la spunta per salvare.
 
 Le mappe mostrano la tua posizione come un punto blu, dentro un cerchio azzurro grande quanto la precisione della posizione. Il pulsante in basso a destra sposta la mappa sulla tua posizione.
 
@@ -156,7 +157,7 @@ La mappa ha un pulsante a schermo intero. Il cestino elimina il negozio e torna 
 
 ### La pagina del negozio
 
-Toccando un negozio si apre la sua pagina: foto, indirizzo, distanza, una mappa (toccala per andarci con qualsiasi app di mappe) e se gli avvisi sono attivi, con la grandezza della zona. Tocca la foto per vederla a schermo intero: pizzica per ingrandire, tocca due volte per ingrandire un punto (e di nuovo per tornare indietro), e chiudila con il pulsante indietro rotondo o trascinando la foto verso il basso. Scorrere verso il basso in cima alla pagina chiude anche la pagina.
+Toccando un negozio si apre la sua pagina: foto, indirizzo, distanza, la nota, una mappa (toccala per andarci con qualsiasi app di mappe) e se gli avvisi sono attivi, con la grandezza della zona. Tocca la foto per vederla a schermo intero: pizzica per ingrandire, tocca due volte per ingrandire un punto (e di nuovo per tornare indietro), e chiudila con il pulsante indietro rotondo o trascinando la foto verso il basso. Scorrere verso il basso in cima alla pagina chiude anche la pagina.
 
 Se il negozio ha una carta fedeltà, la pagina la mostra con codice a barre e numero (toccala per vederla a schermo intero), e indica se la carta viene mostrata nella zona.
 
