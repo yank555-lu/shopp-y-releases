@@ -299,6 +299,8 @@ Nach jeder Sicherung holt die App die Datei aus jedem Ziel zurück und prüft si
 
 Das Feld **Ziel** oben in einem Speicherort zeigt den vollständigen Pfad, wohin seine Sicherungen gehen. Jeder Speicherort zeigt, wann die letzte tägliche Sicherung und die letzte Sicherung nach Änderungen geklappt haben, oder warum die letzte fehlschlug. In einem Speicherort kannst du ankreuzen, welche automatischen Sicherungen dorthin gehen: **Tägliche Sicherung** und/oder **Nach Änderungen sichern** (beide standardmäßig an), zum Beispiel nur nächtliche Sicherungen für einen Server zu Hause, der tagsüber nicht erreichbar ist. **Jetzt sichern** geht dorthin, wo die täglichen Sicherungen hingehen (an alle aktiven Speicherorte, wenn bei keinem die tägliche Sicherung angehakt ist).
 
+Bei Netzwerk-Speicherorten (Nextcloud, SMB, SFTP) hat jede angehakte Art eine Auswahl **Verbindung**: **Mobile Daten, auch beim Roaming**, **Mobile Daten, außer beim Roaming** (Standard) oder **Nur im WLAN**. Zum Beispiel nächtliche Sicherungen auch beim Roaming, aber Sicherungen nach Änderungen nur ohne Roaming. Ist eine Sicherung fällig und die Verbindung nicht erlaubt, wartet dieser Speicherort und sichert von selbst, sobald sie es ist, mit den neuesten Daten; nur die neueste wartet. Solange zeigt der Speicherort „wartet auf WLAN“ o. Ä. Lokale Ordner werden sofort gesichert. **Jetzt sichern** beachtet diese Auswahl nicht.
+
 ### Wiederherstellen
 
 **Wiederherstellen** zeigt die Sicherungen an einem Speicherort oder lässt dich **Einer Datei...** irgendwo auf dem Handy wählen. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle aktuellen Produkte, Geschäfte, Kategorien, Einheiten, Fotos und Einstellungen. Die Speicherorte bleiben, wie sie sind.
