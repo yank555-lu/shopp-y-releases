@@ -147,7 +147,7 @@ Un negozio ha un nome, un indirizzo, una posizione sulla mappa e una zona intorn
 3. Oppure compila a mano: scrivi l'indirizzo, o tocca la mappa dove si trova il negozio (si apre sulla tua posizione, o sulla zona predefinita delle impostazioni), poi trascina il punto centrale sull'ingresso.
 4. Imposta la zona: trascina la maniglia del raggio sulla mappa o usa il cursore (da 30 a 2000 m, predefinito 150 m).
 5. Se vuoi, scrivi una **Nota**, per esempio gli orari o un numero di telefono. Quando questo negozio è scelto nella Lista, un pulsante (i) in alto mostra la nota.
-6. Se vuoi, scegli la **Carta fedeltà** del negozio e attiva **Mostra la carta quando sono qui** (vedi Carte fedeltà).
+6. Se vuoi, scegli la **Carta fedeltà** del negozio. **Mostra la carta quando sono qui** si attiva da solo quando ne scegli una; disattivalo se non ti serve (vedi Carte fedeltà).
 7. Se vuoi, aggiungi una foto (scattata o scelta) e disattiva le **Notifiche** per i negozi da cui non vuoi avvisi.
 8. Tocca la spunta per salvare.
 
