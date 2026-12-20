@@ -150,6 +150,8 @@ Ein Geschäft hat einen Namen, eine Adresse, einen Punkt auf der Karte und einen
 6. Optional die **Kundenkarte** des Geschäfts wählen und **Karte anzeigen, wenn ich hier bin** einschalten (siehe Kundenkarten).
 7. Mit dem Häkchen speichern.
 
+Die Karten zeigen deinen Standort als blauen Punkt in einem hellblauen Kreis, so groß wie die Genauigkeit des Standorts. Der Knopf unten rechts bringt die Karte zu deinem Standort.
+
 Die Karte hat einen Vollbild-Knopf. Der Mülleimer löscht das Geschäft und bringt dich zur Liste zurück; die Produkte bleiben, sie verlieren nur dieses Geschäft.
 
 ### Die Seite eines Geschäfts
