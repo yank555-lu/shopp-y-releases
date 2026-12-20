@@ -168,7 +168,7 @@ Quando entri nella zona di un negozio che vende qualcosa della tua lista, Shopp-
 - Ogni negozio ha il suo canale di notifica, così puoi impostarne suono e importanza in Android (**Impostazioni > Spesa > Avvisi dei negozi > Suono e importanza per negozio**).
 - Un negozio con le **Notifiche** disattivate non avvisa mai.
 - **Avviso solo nella zona** (attivo di default) toglie l'avviso quando esci, o quando lì non c'è più niente da comprare. Disattivato: l'avviso resta finché non lo scorri via.
-- **Riporta l'avviso se scartato** (attivo, solo con l'impostazione sopra) e **Riporta la carta fedeltà se scartata** (attivo): le versioni recenti di Android permettono di scorrere via ogni notifica. Così un avviso o una carta scartati per errore riappaiono subito finché sei nel negozio. Nella zona, toccare l'avviso apre la lista e lo lascia al suo posto.
+- **Riporta l'avviso se scartato** (attivo, solo con l'impostazione sopra) e **Riporta la carta fedeltà se scartata** (attivo): le versioni recenti di Android permettono di scorrere via ogni notifica. Così un avviso o una carta scartati per errore riappaiono subito finché sei nel negozio. L'app controlla prima la tua posizione: se sei già uscito, avviso e carta spariscono come se avessi lasciato la zona. Quando cambi la posizione o il raggio di un negozio, l'app controlla anche dove sei: fuori dalla nuova zona avviso e carta spariscono, dentro appaiono. Nella zona, toccare l'avviso apre la lista e lo lascia al suo posto.
 - **Rimuovi quando lascio un negozio** toglie gli articoli presi di quel negozio quando esci.
 
 Gli avvisi sono precisi quanto la posizione del telefono: dai a un negozio una zona di almeno 100-150 m.
