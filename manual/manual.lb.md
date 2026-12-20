@@ -299,6 +299,8 @@ No all Backup hëlt d'App de Fichier aus all Zil zeréck a kontrolléiert en, w�
 
 D'Feld **Zil** uewen an enger Späicherplaz weist de ganze Wee, wou hir Backupe higinn. All Späicherplaz weist, wéini de leschten deegleche Backup an de leschte Backup no Ännerungen geklappt hunn, oder firwat de leschte net geklappt huet. An enger Späicherplaz kanns de ukräizen, wéi eng automatesch Backupen dohi ginn: **All Dag e Backup** an/oder **No Ännerungen sécheren** (allebéid standardméisseg un), z. B. just d'Backupen an der Nuecht fir e Server doheem, deen een iwwer Dag net erreeche kann. **Elo sécheren** geet dohin, wou déi deeglech Backupen higinn (op all aktiv Späicherplazen, wann bei kenger den deeglechen Backup ugehaakt ass).
 
+Bei Späicherplazen am Netz (Nextcloud, SMB, SFTP) huet all ugehaakten Typ eng Auswiel **Verbindung**: **Mobil Donnéeën, och am Roaming**, **Mobil Donnéeën, ausser am Roaming** (Standard) oder **Just am WLAN**. Zum Beispill Backupen an der Nuecht och am Roaming, mä Backupen no Ännerungen just ouni Roaming. Wann e Backup fälleg ass an d'Verbindung net erlaabt ass, waart dës Späicherplaz a mécht de Backup vu selwer, soubal se et ass, mat den neisten Donnéeën; just deen neisten waart. Sou laang weist d'Späicherplaz „waart op WLAN“ oder ähnlech. Lokal Dossiere gi direkt geséchert. **Elo sécheren** ignoréiert dës Auswiel.
+
 ### Zerécksetzen
 
 **Zerécksetzen** weist d'Backupen op enger Späicherplaz, oder léisst dech **Enger Datei...** iergendwou um Handy eraussichen. De Backup gëtt fir d'éischt gepréift; dann ersetzt en all déi aktuell Artikelen, Butteker, Kategorien, Eenheeten, Fotoen an Astellungen. D'Späicherplaze bleiwen, wéi se sinn.
