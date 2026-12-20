@@ -185,7 +185,7 @@ Tieni le tue carte fedeltà in Shopp-y e mostrale alla cassa senza frugare nel p
 1. Apri **Impostazioni > Catalogo > Carte fedeltà** e tocca **+**.
 2. Dai un nome alla carta (per esempio la catena di negozi).
 3. Tocca il pulsante di scansione in **Numero della carta** e inquadra il codice a barre della carta. Numero e tipo di codice vengono compilati. Puoi anche digitare il numero e scegliere il **Tipo di codice a barre** stampato sulla carta (EAN-13 se non sei sicuro); un'anteprima mostra il codice come apparirà.
-4. Se vuoi, aggiungi una foto della carta e scegli il suo **Colore** (un colore pronto o **Personalizzato…**).
+4. Se vuoi, aggiungi una foto della carta e scegli il suo **Colore** (un colore pronto o **Personalizzato…**). Se la foto mostra il codice a barre, l'app lo legge: un numero vuoto viene compilato, e un numero diverso viene proposto con **Usa**.
 5. Tocca la spunta per salvare.
 
 ### Usare una carta nei negozi
