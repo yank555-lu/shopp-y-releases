@@ -147,7 +147,7 @@ E Buttek huet en Numm, eng Adress, e Punkt op der Kaart an e Beräich dorëm. De
 3. Oder fëll alles manuell aus: d'Adress antippen, oder op der Kaart op d'Plaz vum Buttek tippen (si geet op dengem Standuert op, oder um Standard-Kaartenausschnëtt aus den Astellungen), dann de Mëttelpunkt op d'Entrée zéien.
 4. De Beräich astellen: de Radius-Grëff op der Kaart zéien oder de Schiibregler benotzen (30 bis 2000 m, Standard 150 m).
 5. Wann's de wëlls, eng **Notiz** schreiwen, z. B. Ëffnungszäiten oder eng Telefonsnummer. Wann dëse Buttek op der Lëscht gewielt ass, weist en (i)-Knäppchen uewen d'Notiz.
-6. Wann's de wëlls, d'**Fideliteitskaart** vum Buttek auswielen an **Kaart weisen, wann ech hei sinn** uschalten (kuck Fideliteitskaarten).
+6. Wann's de wëlls, d'**Fideliteitskaart** vum Buttek auswielen. **Kaart weisen, wann ech hei sinn** schalt sech dobäi vu selwer un; schalt et aus, wann's de et net wëlls (kuck Fideliteitskaarten).
 7. Wann's de wëlls, eng Foto derbäisetzen (maachen oder eraussichen) an d'**Benoriichtegungen** ausschalte fir Butteker, vun deenen's de keng wëlls.
 8. Mam Haken späicheren.
 
