@@ -147,7 +147,7 @@ Ein Geschäft hat einen Namen, eine Adresse, einen Punkt auf der Karte und einen
 3. Oder trage alles von Hand ein: Adresse eintippen oder auf der Karte an die Stelle des Geschäfts tippen (sie öffnet an deiner Position oder am Standard-Kartenbereich aus den Einstellungen), dann den Mittelpunkt zum Eingang ziehen.
 4. Bereich einstellen: den Radius-Griff auf der Karte ziehen oder den Schieberegler nutzen (30 bis 2000 m, Standard 150 m).
 5. Optional eine **Notiz** schreiben, etwa Öffnungszeiten oder eine Telefonnummer. Ist dieses Geschäft in der Liste gewählt, zeigt ein (i)-Knopf oben die Notiz.
-6. Optional die **Kundenkarte** des Geschäfts wählen und **Karte anzeigen, wenn ich hier bin** einschalten (siehe Kundenkarten).
+6. Optional die **Kundenkarte** des Geschäfts wählen. **Karte anzeigen, wenn ich hier bin** schaltet sich dabei von selbst ein; schalte es aus, wenn du es nicht willst (siehe Kundenkarten).
 7. Optional ein Foto hinzufügen (aufnehmen oder auswählen) und **Benachrichtigungen** ausschalten, wenn du von diesem Geschäft keine willst.
 8. Mit dem Häkchen speichern.
 
