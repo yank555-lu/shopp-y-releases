@@ -185,7 +185,7 @@ Hal deng Fideliteitskaarten am Shopp-y a weis se un der Keess, ouni am Portemonn
 1. Maach **Astellungen > Katalog > Fideliteitskaarten** op an tipp op **+**.
 2. Gëff der Kaart en Numm (zum Beispill d'Kette vum Buttek).
 3. Tipp op de Scan-Knäppchen am Feld **Kaartennummer** a riicht d'Kamera op de Barcode vun der Kaart. D'Nummer an de Barcode-Typ ginn ausgefëllt. Du kanns d'Nummer och antippen an de **Barcode-Typ** auswielen, deen op der Kaart steet (am Zweiwel EAN-13); e Virbléck weist de Barcode, sou wéi en erschéngt.
-4. Wann's de wëlls, eng Foto vun der Kaart derbäisetzen, an hir **Faarf** auswielen (eng fäerdeg Faarf oder **Eegen…**).
+4. Wann's de wëlls, eng Foto vun der Kaart derbäisetzen, an hir **Faarf** auswielen (eng fäerdeg Faarf oder **Eegen…**). Wann d'Foto de Barcode weist, liest d'App en: eng eidel Kaartennummer gëtt ausgefëllt, an eng aner Nummer gëtt mat **Iwwerhuelen** ugebueden.
 5. Mam Haken späicheren.
 
 ### Kaarten an de Butteker benotzen
