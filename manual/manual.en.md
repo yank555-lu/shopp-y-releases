@@ -150,6 +150,8 @@ A shop has a name, an address, a position on the map and a zone around it. The z
 6. Optionally pick the shop's **Loyalty card** and switch on **Show card while I'm here** (see Loyalty cards).
 7. Tap the checkmark to save.
 
+The maps show your position as a blue dot, inside a light blue circle as big as the position's precision. The button in the bottom right corner moves the map to your position.
+
 The map has a full-screen button. The bin icon deletes the shop and returns to the list; products stay, they just lose that shop.
 
 ### The shop page
