@@ -55,7 +55,7 @@ When the list opens, it picks the shop whose zone you are standing in. Otherwise
 ### Ticking things off
 
 - **Tap** an item to mark it picked up. If more than one is left, Shopp-y asks how many you took, with a "keep the rest on the list" box (on by default).
-- **Tap a picked-up item** to put it back on the to-buy part.
+- **Tap a picked-up item** to put it back on the to-buy part. Shopp-y asks first, so a stray tap doesn't undo it.
 - **Long-press** an item to open the product.
 - A product picked up in one shop is picked up everywhere.
 - Each row shows the photo, the name with its category below in grey (left out in "Grouped by category", where the heading already names it), and on the right the quantity with the unit's short name ("1.5 kg") in a rounded box. The web link is on the product page (long-press).
