@@ -55,7 +55,7 @@ All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sce
 ### Spuntare
 
 - **Tocca** un articolo per segnarlo come preso. Se ne restano più di uno, Shopp-y chiede quanti ne hai presi, con la casella "Lascia gli altri nella lista" (attiva di default).
-- **Tocca un articolo preso** per rimetterlo tra quelli da comprare. Shopp-y chiede prima, così un tocco per sbaglio non annulla nulla.
+- **Tocca un articolo preso** per rimetterlo tra quelli da comprare. Shopp-y chiede prima, così un tocco per sbaglio non annulla nulla; se ne hai presi più di uno, scegli anche quanti rimettere.
 - **Tieni premuto** un articolo per aprire il prodotto.
 - Un prodotto preso in un negozio è preso ovunque.
 - Ogni riga mostra la foto, il nome con la categoria sotto in grigio (assente in "Raggruppato per categoria", dove il titolo la indica già), e a destra la quantità con l'abbreviazione dell'unità ("1,5 kg") in un riquadro arrotondato. Il link web è nella pagina del prodotto (pressione lunga).
