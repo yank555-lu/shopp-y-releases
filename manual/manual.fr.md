@@ -55,7 +55,7 @@ Le champ **Magasin** en haut filtre la liste :
 ### Cocher
 
 - **Touchez** un article pour le marquer comme pris. S'il en reste plusieurs, Shopp-y demande combien vous en avez pris, avec la case « Garder les restants sur la liste » (cochée par défaut).
-- **Touchez un article pris** pour le remettre dans ce qu'il reste à acheter.
+- **Touchez un article pris** pour le remettre dans ce qu'il reste à acheter. Shopp-y demande d'abord, pour qu'un toucher par erreur n'annule rien.
 - **Un appui long** ouvre le produit.
 - Un produit pris dans un magasin est pris partout.
 - Chaque ligne montre la photo, le nom avec sa catégorie dessous en gris (absente en « Groupé par catégorie », où le titre la donne déjà), et à droite la quantité avec l'abréviation de l'unité (« 1,5 kg ») dans une case arrondie. Le lien web est sur la page du produit (appui long).
