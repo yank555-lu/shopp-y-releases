@@ -55,7 +55,7 @@ Beim Öffnen wählt die Liste das Geschäft, in dessen Bereich du gerade bist. S
 ### Abhaken
 
 - **Tippe** auf einen Artikel, um ihn als genommen zu markieren. Sind noch mehrere übrig, fragt Shopp-y, wie viele du genommen hast, mit dem Kästchen „Die restlichen auf der Liste lassen" (standardmäßig an).
-- **Tippe auf einen genommenen Artikel**, um ihn wieder auf „zu kaufen" zu setzen. Shopp-y fragt vorher nach, damit ein versehentliches Tippen nichts rückgängig macht.
+- **Tippe auf einen genommenen Artikel**, um ihn wieder auf „zu kaufen" zu setzen. Shopp-y fragt vorher nach, damit ein versehentliches Tippen nichts rückgängig macht; hast du mehrere genommen, wählst du auch, wie viele zurückgehen.
 - **Lange drücken** öffnet das Produkt.
 - Ein Produkt, das du in einem Geschäft nimmst, ist überall genommen.
 - Jede Zeile zeigt das Foto, den Namen mit der Kategorie grau darunter (fehlt bei „Nach Kategorie gruppiert“, da die Überschrift sie schon nennt) und rechts die Menge mit dem Kurznamen der Einheit („1,5 kg") in einem abgerundeten Feld. Der Weblink ist auf der Produktseite (lange drücken).
