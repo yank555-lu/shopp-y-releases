@@ -279,11 +279,11 @@ Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a m�
 | Updates & Info | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
 | Updates & Info | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
 
-All d'Astellunge kommen an de Backup, ausser d'Späicherplaze vun de Backupe selwer.
+All d'Astellunge kommen an de Backup, och d'Späicherplaze vun de Backupen, mee ouni hir Passwierder.
 
 ## Backupen an zerécksetzen
 
-All Backup ass eng Zip-Datei mam Numm `shoppy-JJJJMMDD-HHMMSS.zip` (`shoppy-auto-JJJJMMDD-HHMMSS.zip`, wann en no enger Ännerung gemaach gouf). Dran ass eng liesbar YAML-Datei (`shoppy.yaml`) mat allen Artikelen, Butteker, Kategorien, Eenheeten, dem Stand vun der Lëscht, den automateschen Ankeef an den Astellungen (och d'Sprooch an den Update-Schalter), plus en Dossier `images/` mat alle Fotoen.
+All Backup ass eng Zip-Datei mam Numm `shoppy-JJJJMMDD-HHMMSS.zip` (`shoppy-auto-JJJJMMDD-HHMMSS.zip`, wann en no enger Ännerung gemaach gouf). Dran ass eng liesbar YAML-Datei (`shoppy.yaml`) mat allen Artikelen, Butteker, Kategorien, Eenheeten, dem Stand vun der Lëscht, den automateschen Ankeef, den Astellungen (och d'Sprooch an den Update-Schalter) an denge Späicherplazen, plus en Dossier `images/` mat alle Fotoen.
 
 ### Späicherplazen
 
@@ -296,7 +296,7 @@ Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > S
 | Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann's de wëlls e Pad (z. B. `/backups/Shopp-y`), Benotzernumm, Passwuert, wann néideg en Domain |
 | SFTP-Server | Server, Port (22), wann's de wëlls e Pad (z. B. `/backups/Shopp-y`), Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier iwwerholl an duerno gepréift |
 
-**Verbindung testen** préift eng Späicherplaz, ier's de dech drop verléiss. D'Passwierder si mam séchere Späicher vum Handy verschlësselt a sinn net am Backup; op engem neien Handy riichts de d'Späicherplaze nei an.
+**Verbindung testen** préift eng Späicherplaz, ier's de dech drop verléiss. D'Passwierder si mam séchere Späicher vum Handy verschlësselt a sinn net am Backup. D'Datei selwer ass net verschlësselt: wien se opmécht, kann d'Serveradress an de Benotzernumm vun enger Späicherplaz liesen.
 
 ### Wéini e Backup gemaach gëtt
 
@@ -315,7 +315,7 @@ Bei Späicherplazen am Netz (Nextcloud, SMB, SFTP) huet all ugehaakten Typ eng A
 
 ### Zerécksetzen
 
-**Zerécksetzen** weist d'Backupen op enger Späicherplaz, oder léisst dech **Enger Datei...** iergendwou um Handy eraussichen. De Backup gëtt fir d'éischt gepréift; dann ersetzt en all déi aktuell Artikelen, Butteker, Kategorien, Eenheeten, Fotoen an Astellungen. D'Späicherplaze bleiwen, wéi se sinn.
+**Zerécksetzen** weist d'Backupen op enger Späicherplaz, oder léisst dech **Enger Datei...** iergendwou um Handy eraussichen. De Backup gëtt fir d'éischt gepréift; dann ersetzt en all déi aktuell Artikelen, Butteker, Kategorien, Eenheeten, Fotoen an Astellungen. Späicherplazen, déi um Apparat schonn ageriicht sinn, bleiwen, wéi se sinn; déi, déi feelen, kommen ausgeschalt dobäi. Dréck op eng, fir hiert Passwuert anzeginn (oder den Dossier nei ze wielen), da schalt se sech an. Schalt se op engem zweeten Apparat just an, wann deen och do säi Backup maache soll: Apparater, déi sech een Dossier deelen, läschen och déi eeler Backupe vun deenen aneren.
 
 ## Tipps
 
@@ -324,5 +324,5 @@ Bei Späicherplazen am Netz (Nextcloud, SMB, SFTP) huet all ugehaakten Typ eng A
 - **Neien Artikel am Buttek:** am Tab Lëscht scannen. Shopp-y leet en mam Barcode, den Infoen aus Open Food Facts an dem Buttek, an deem's de bass, un.
 - **Net geplangten Ankaf:** am Tab Lëscht scannen; e gëtt schonn ofgehaakt derbäigesat, an d'App bitt un, de Buttek ze verlinken, an deem's de bass.
 - **Artikele fannen, wou eppes feelt**, un der rouder Zeil **Feelt** am Tab Artikelen, oder se sichen.
-- **Neien Handy:** Shopp-y installéieren, de leschte Backup mat **Enger Datei...** zerécksetzen, dann d'Späicherplazen nei ariichten.
+- **Neien Handy:** Shopp-y installéieren, de leschte Backup mat **Enger Datei...** zerécksetzen, dann op all Späicherplaz drécken an d'Passwuert aginn oder den Dossier wielen.
 - **No engem Ofstuerz:** beim nächste Start weist Shopp-y, wat schifgaangen ass. Tipp op **Kopéieren** a schéck d'Detailer weider, fir datt de Feeler gefléckt ka ginn. Vu sech aus gëtt näischt geschéckt.
