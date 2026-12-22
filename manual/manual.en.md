@@ -279,7 +279,7 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Updates & about | Check for updates daily, Check now, Install | On |
 | Updates & about | Show the guided tour, User manual, About Shopp-y | |
 
-All settings are saved in backups, and so are the backup destinations, without their passwords.
+All settings are saved in backups, and so are the backup destinations, but their passwords only if you encrypt the backups.
 
 ## Backups and restore
 
@@ -296,7 +296,15 @@ Add as many as you like in **Settings > Backups > Add destination**; every backu
 | Network share (SMB) | Server name or IP, share, optional path (e.g. `/backups/Shopp-y`), user name, password, optional domain |
 | SFTP server | Server, port (22), optional path (e.g. `/backups/Shopp-y`), user name, password. The server's fingerprint is trusted the first time and checked afterwards |
 
-**Test connection** checks a destination before you rely on it. Passwords are encrypted with the phone's secure storage and are not part of the backup. The file itself is not encrypted, so whoever opens it can read a destination's server address and user name.
+**Test connection** checks a destination before you rely on it. Passwords are encrypted with the phone's secure storage and are only part of a backup if you encrypt it (see below). An unencrypted one still shows a destination's server address and user name to whoever opens it.
+
+### Encryption
+
+By default, anyone who gets a backup file can read it. Switch on **Settings > Backups > Encrypt backups** and choose a password (at least 8 characters, typed twice), and new backups can only be opened with it. Their names end in `.zip.age`. The passwords of your destinations are then included, so on a new phone you only need this one.
+
+**Write the password down somewhere safe.** Without it, nobody can open your backups, not even you. If you change it, older backups keep the password they were made with. Backups made before you switched encryption on stay unencrypted until newer ones push them out.
+
+An encrypted backup also opens on a computer, without Shopp-y, with the free tool [age](https://age-encryption.org): `age -d -o backup.zip shoppy-….zip.age`.
 
 ### When backups run
 
@@ -315,7 +323,7 @@ For network destinations (Nextcloud, SMB, SFTP), each ticked kind has a **Connec
 
 ### Restoring
 
-**Restore** lists the backups found in a destination, or lets you pick **A file...** anywhere on the phone. The backup is checked first; then all current products, shops, categories, units, photos and settings are replaced by it. Backup destinations already set up on the device stay as they are; the ones missing are added, switched off. Tap one to enter its password (or choose the folder again) and it switches on. On a second device, only switch them on if you want it to back up there too: devices sharing one folder also delete each other's older backups.
+**Restore** lists the backups found in a destination, or lets you pick **A file...** anywhere on the phone. For an encrypted backup, the app uses your current password or asks for the one it was made with. The backup is checked first; then all current products, shops, categories, units, photos and settings are replaced by it. Backup destinations already set up on the device stay as they are; the ones missing are added, switched off. From an encrypted backup they come with their password, so just switch them on. Otherwise tap one to enter its password; local folders always have to be chosen again. On a second device, only switch them on if you want it to back up there too: devices sharing one folder also delete each other's older backups.
 
 ## Tips
 
@@ -324,5 +332,5 @@ For network destinations (Nextcloud, SMB, SFTP), each ticked kind has a **Connec
 - **New product in the shop:** scan it from the List tab. Shopp-y creates it with the barcode, Open Food Facts details and the shop you're in already filled in.
 - **Unplanned buy:** scan it from the List tab and it is added already picked up, with an offer to link the shop you're in.
 - **Find incomplete products** by the red **Missing** line in the Products tab, or search for them.
-- **Moving to a new phone:** install Shopp-y, restore the latest backup with **A file...**, then tap each backup destination to enter its password or choose its folder.
+- **Moving to a new phone:** install Shopp-y, restore the latest backup with **A file...**, then switch the backup destinations on again (see Restoring).
 - **After a crash:** the next time Shopp-y starts, it shows what went wrong. Tap **Copy** and send the details along, so the problem can be fixed. Nothing is sent by itself.
