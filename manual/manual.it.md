@@ -12,6 +12,18 @@ Shopp-y non è sul Play Store. Installa l'APK dell'ultima versione dalla [pagina
 
 Poi l'app si aggiorna da sola. Cerca una nuova versione quando la apri (al massimo ogni 3 ore) e una volta al giorno. Per ogni nuova versione compare una notifica una sola volta; toccandola si apre **Impostazioni > Aggiornamenti e info**, dove la scarichi e la installi. Lì puoi anche controllare a mano o disattivare la ricerca.
 
+### Passare dal vecchio Shopp-y al nuovo
+
+Shopp-y ha un nuovo nome interno, quindi per Android è un'altra app. Un vecchio Shopp-y non può aggiornarsi al nuovo: l'aggiornamento finisce con un errore. Il passaggio va fatto una volta su ogni dispositivo:
+
+1. Nel vecchio Shopp-y fai un backup (**Impostazioni > Backup > Esegui backup ora**) e controlla che indichi "verificato ✓".
+2. Installa il nuovo dalla [pagina delle versioni](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Ora sul telefono ci sono entrambe le app; la nuova parte vuota.
+3. Nella nuova, ripristina quel backup con **Un file...** e controlla che ci sia tutto.
+4. Disinstalla il vecchio Shopp-y. Fino ad allora entrambe mandano gli avvisi dei negozi.
+5. Nella nuova, reimposta le destinazioni di backup con le loro password e consenti posizione e notifiche.
+
+Se i tuoi backup vanno solo su un server, copia prima il file più recente sul telefono, oppure aggiungi quella destinazione nella nuova app e ripristina da lì.
+
 ### Primo avvio
 
 Una breve visita guidata (9 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, controllo salute, avvisi, impostazioni e backup. Puoi rivederla quando vuoi da **Impostazioni > Aggiornamenti e info > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Aggiornamenti e info > Manuale d'uso**.
