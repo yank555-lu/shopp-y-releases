@@ -279,7 +279,7 @@ Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a m�
 | Updates & Info | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
 | Updates & Info | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
 
-All d'Astellunge kommen an de Backup, och d'Späicherplaze vun de Backupen, mee ouni hir Passwierder.
+All d'Astellunge kommen an de Backup, och d'Späicherplaze vun de Backupen, hir Passwierder awer nëmmen, wann's de d'Backupe verschlëssels.
 
 ## Backupen an zerécksetzen
 
@@ -296,7 +296,15 @@ Setz der esou vill derbäi wéi's de wëlls, ënner **Astellungen > Backupen > S
 | Netzwierk-Dossier (SMB) | Servernumm oder IP, Fräigab, wann's de wëlls e Pad (z. B. `/backups/Shopp-y`), Benotzernumm, Passwuert, wann néideg en Domain |
 | SFTP-Server | Server, Port (22), wann's de wëlls e Pad (z. B. `/backups/Shopp-y`), Benotzernumm, Passwuert. De Fangerofdrock vum Server gëtt déi éischte Kéier iwwerholl an duerno gepréift |
 
-**Verbindung testen** préift eng Späicherplaz, ier's de dech drop verléiss. D'Passwierder si mam séchere Späicher vum Handy verschlësselt a sinn net am Backup. D'Datei selwer ass net verschlësselt: wien se opmécht, kann d'Serveradress an de Benotzernumm vun enger Späicherplaz liesen.
+**Verbindung testen** préift eng Späicherplaz, ier's de dech drop verléiss. D'Passwierder si mam séchere Späicher vum Handy verschlësselt a sinn nëmmen am Backup, wann's de e verschlëssels (kuck hei drënner). An engem net verschlësselte Backup kann jiddereen, deen en opmécht, d'Serveradress an de Benotzernumm vun enger Späicherplaz liesen.
+
+### Verschlësselung
+
+Normalerweis kann jiddereen, deen eng Backup-Datei kritt, se liesen. Schalt **Astellungen > Backupen > Backupe verschlësselen** an a lee e Passwuert fest (mindestens 8 Zeechen, zweemol aginn), da ginn nei Backupen nëmmen domat op. Hir Nimm hale mat `.zip.age` op. D'Passwierder vun denge Späicherplaze sinn dann och dobäi, sou datt's de op engem neien Handy just dat eent brauchs.
+
+**Schreif d'Passwuert op eng sécher Plaz op.** Ouni dat kritt keen deng Backupen op, och du net. Wann's de et änners, behalen eeler Backupen d'Passwuert, mat deem se gemaach goufen. Backupen, déi virum Aschalte gemaach goufen, bleiwen onverschlësselt, bis se vun neie verdrängt ginn.
+
+E verschlësselte Backup geet och um Computer op, ouni Shopp-y, mam gratis Programm [age](https://age-encryption.org): `age -d -o backup.zip shoppy-….zip.age`.
 
 ### Wéini e Backup gemaach gëtt
 
@@ -315,7 +323,7 @@ Bei Späicherplazen am Netz (Nextcloud, SMB, SFTP) huet all ugehaakten Typ eng A
 
 ### Zerécksetzen
 
-**Zerécksetzen** weist d'Backupen op enger Späicherplaz, oder léisst dech **Enger Datei...** iergendwou um Handy eraussichen. De Backup gëtt fir d'éischt gepréift; dann ersetzt en all déi aktuell Artikelen, Butteker, Kategorien, Eenheeten, Fotoen an Astellungen. Späicherplazen, déi um Apparat schonn ageriicht sinn, bleiwen, wéi se sinn; déi, déi feelen, kommen ausgeschalt dobäi. Dréck op eng, fir hiert Passwuert anzeginn (oder den Dossier nei ze wielen), da schalt se sech an. Schalt se op engem zweeten Apparat just an, wann deen och do säi Backup maache soll: Apparater, déi sech een Dossier deelen, läschen och déi eeler Backupe vun deenen aneren.
+**Zerécksetzen** weist d'Backupen op enger Späicherplaz, oder léisst dech **Enger Datei...** iergendwou um Handy eraussichen. Bei engem verschlësselte Backup hëlt d'App däin aktuellt Passwuert oder freet no deem, mat deem e gemaach gouf. De Backup gëtt fir d'éischt gepréift; dann ersetzt en all déi aktuell Artikelen, Butteker, Kategorien, Eenheeten, Fotoen an Astellungen. Späicherplazen, déi um Apparat schonn ageriicht sinn, bleiwen, wéi se sinn; déi, déi feelen, kommen ausgeschalt dobäi. Aus engem verschlësselte Backup bréngen se hiert Passwuert mat, da schalt se einfach an. Soss dréck op eng, fir hiert Passwuert anzeginn; lokal Dossiere musse ëmmer nei gewielt ginn. Schalt se op engem zweeten Apparat just an, wann deen och do säi Backup maache soll: Apparater, déi sech een Dossier deelen, läschen och déi eeler Backupe vun deenen aneren.
 
 ## Tipps
 
@@ -324,5 +332,5 @@ Bei Späicherplazen am Netz (Nextcloud, SMB, SFTP) huet all ugehaakten Typ eng A
 - **Neien Artikel am Buttek:** am Tab Lëscht scannen. Shopp-y leet en mam Barcode, den Infoen aus Open Food Facts an dem Buttek, an deem's de bass, un.
 - **Net geplangten Ankaf:** am Tab Lëscht scannen; e gëtt schonn ofgehaakt derbäigesat, an d'App bitt un, de Buttek ze verlinken, an deem's de bass.
 - **Artikele fannen, wou eppes feelt**, un der rouder Zeil **Feelt** am Tab Artikelen, oder se sichen.
-- **Neien Handy:** Shopp-y installéieren, de leschte Backup mat **Enger Datei...** zerécksetzen, dann op all Späicherplaz drécken an d'Passwuert aginn oder den Dossier wielen.
+- **Neien Handy:** Shopp-y installéieren, de leschte Backup mat **Enger Datei...** zerécksetzen, dann d'Späicherplazen erëm aschalten (kuck Zerécksetzen).
 - **No engem Ofstuerz:** beim nächste Start weist Shopp-y, wat schifgaangen ass. Tipp op **Kopéieren** a schéck d'Detailer weider, fir datt de Feeler gefléckt ka ginn. Vu sech aus gëtt näischt geschéckt.
