@@ -279,11 +279,11 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Updates & Info | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
 | Updates & Info | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
 
-Alle Einstellungen werden mitgesichert, außer den Speicherorten der Sicherungen selbst.
+Alle Einstellungen werden mitgesichert, auch die Speicherorte der Sicherungen, aber ohne ihre Passwörter.
 
 ## Sicherungen und Wiederherstellen
 
-Jede Sicherung ist eine ZIP-Datei namens `shoppy-JJJJMMTT-HHMMSS.zip` (`shoppy-auto-JJJJMMTT-HHMMSS.zip`, wenn sie nach einer Änderung entsteht). Sie enthält eine lesbare YAML-Datei (`shoppy.yaml`) mit allen Produkten, Geschäften, Kategorien, Einheiten, dem Stand der Liste, automatischen Käufen und Einstellungen (auch Sprache und Update-Schalter), dazu einen Ordner `images/` mit allen Fotos.
+Jede Sicherung ist eine ZIP-Datei namens `shoppy-JJJJMMTT-HHMMSS.zip` (`shoppy-auto-JJJJMMTT-HHMMSS.zip`, wenn sie nach einer Änderung entsteht). Sie enthält eine lesbare YAML-Datei (`shoppy.yaml`) mit allen Produkten, Geschäften, Kategorien, Einheiten, dem Stand der Liste, automatischen Käufen, Einstellungen (auch Sprache und Update-Schalter) und deinen Speicherorten, dazu einen Ordner `images/` mit allen Fotos.
 
 ### Speicherorte
 
@@ -296,7 +296,7 @@ Füge unter **Einstellungen > Sicherungen > Speicherort hinzufügen** so viele h
 | Netzwerkfreigabe (SMB) | Servername oder IP, Freigabe, optional Pfad (z. B. `/backups/Shopp-y`), Benutzername, Passwort, optional Domäne |
 | SFTP-Server | Server, Port (22), optional Pfad (z. B. `/backups/Shopp-y`), Benutzername, Passwort. Der Fingerabdruck des Servers wird beim ersten Mal übernommen und danach geprüft |
 
-**Verbindung testen** prüft einen Speicherort, bevor du dich darauf verlässt. Passwörter sind mit dem sicheren Speicher des Handys verschlüsselt und nicht Teil der Sicherung; auf einem neuen Handy richtest du die Speicherorte neu ein.
+**Verbindung testen** prüft einen Speicherort, bevor du dich darauf verlässt. Passwörter sind mit dem sicheren Speicher des Handys verschlüsselt und nicht Teil der Sicherung. Die Datei selbst ist nicht verschlüsselt: Wer sie öffnet, kann Serveradresse und Benutzernamen eines Speicherorts lesen.
 
 ### Wann gesichert wird
 
@@ -315,7 +315,7 @@ Bei Netzwerk-Speicherorten (Nextcloud, SMB, SFTP) hat jede angehakte Art eine Au
 
 ### Wiederherstellen
 
-**Wiederherstellen** zeigt die Sicherungen an einem Speicherort oder lässt dich **Einer Datei...** irgendwo auf dem Handy wählen. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle aktuellen Produkte, Geschäfte, Kategorien, Einheiten, Fotos und Einstellungen. Die Speicherorte bleiben, wie sie sind.
+**Wiederherstellen** zeigt die Sicherungen an einem Speicherort oder lässt dich **Einer Datei...** irgendwo auf dem Handy wählen. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle aktuellen Produkte, Geschäfte, Kategorien, Einheiten, Fotos und Einstellungen. Speicherorte, die auf dem Gerät schon eingerichtet sind, bleiben, wie sie sind; fehlende kommen ausgeschaltet dazu. Tippe einen an, um sein Passwort einzugeben (oder den Ordner neu zu wählen), dann schaltet er sich ein. Schalte sie auf einem zweiten Gerät nur ein, wenn es auch dort sichern soll: Geräte mit einem gemeinsamen Ordner löschen auch die älteren Sicherungen der anderen.
 
 ## Tipps
 
@@ -324,5 +324,5 @@ Bei Netzwerk-Speicherorten (Nextcloud, SMB, SFTP) hat jede angehakte Art eine Au
 - **Neues Produkt im Geschäft:** im Tab Liste scannen. Shopp-y legt es mit Barcode, Angaben von Open Food Facts und dem Geschäft, in dem du bist, an.
 - **Ungeplanter Kauf:** im Tab Liste scannen; es wird schon abgehakt hinzugefügt, mit dem Angebot, das Geschäft zu verknüpfen, in dem du bist.
 - **Unvollständige Produkte finden** an der roten Zeile **Fehlt** im Tab Produkte, oder danach suchen.
-- **Neues Handy:** Shopp-y installieren, die letzte Sicherung mit **Einer Datei...** wiederherstellen, dann die Speicherorte neu einrichten.
+- **Neues Handy:** Shopp-y installieren, die letzte Sicherung mit **Einer Datei...** wiederherstellen, dann jeden Speicherort antippen und sein Passwort eingeben oder den Ordner wählen.
 - **Nach einem Absturz:** beim nächsten Start zeigt Shopp-y, was schiefgelaufen ist. Tippe auf **Kopieren** und schick die Angaben weiter, damit der Fehler behoben werden kann. Von selbst wird nichts gesendet.
