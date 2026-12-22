@@ -279,11 +279,11 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Updates & about | Check for updates daily, Check now, Install | On |
 | Updates & about | Show the guided tour, User manual, About Shopp-y | |
 
-All settings are saved in backups, except the backup destinations themselves.
+All settings are saved in backups, and so are the backup destinations, without their passwords.
 
 ## Backups and restore
 
-Each backup is one zip file named `shoppy-YYYYMMDD-HHMMSS.zip` (`shoppy-auto-YYYYMMDD-HHMMSS.zip` when made after a change). It holds a readable YAML file (`shoppy.yaml`) with all products, shops, categories, units, list state, auto-buy and settings (including language and the update switch), plus an `images/` folder with every photo.
+Each backup is one zip file named `shoppy-YYYYMMDD-HHMMSS.zip` (`shoppy-auto-YYYYMMDD-HHMMSS.zip` when made after a change). It holds a readable YAML file (`shoppy.yaml`) with all products, shops, categories, units, list state, auto-buy and settings (including language and the update switch) and your backup destinations, plus an `images/` folder with every photo.
 
 ### Destinations
 
@@ -296,7 +296,7 @@ Add as many as you like in **Settings > Backups > Add destination**; every backu
 | Network share (SMB) | Server name or IP, share, optional path (e.g. `/backups/Shopp-y`), user name, password, optional domain |
 | SFTP server | Server, port (22), optional path (e.g. `/backups/Shopp-y`), user name, password. The server's fingerprint is trusted the first time and checked afterwards |
 
-**Test connection** checks a destination before you rely on it. Passwords are encrypted with the phone's secure storage and are not part of the backup, so on a new phone you set destinations up again.
+**Test connection** checks a destination before you rely on it. Passwords are encrypted with the phone's secure storage and are not part of the backup. The file itself is not encrypted, so whoever opens it can read a destination's server address and user name.
 
 ### When backups run
 
@@ -315,7 +315,7 @@ For network destinations (Nextcloud, SMB, SFTP), each ticked kind has a **Connec
 
 ### Restoring
 
-**Restore** lists the backups found in a destination, or lets you pick **A file...** anywhere on the phone. The backup is checked first; then all current products, shops, categories, units, photos and settings are replaced by it. Backup destinations stay as they are.
+**Restore** lists the backups found in a destination, or lets you pick **A file...** anywhere on the phone. The backup is checked first; then all current products, shops, categories, units, photos and settings are replaced by it. Backup destinations already set up on the device stay as they are; the ones missing are added, switched off. Tap one to enter its password (or choose the folder again) and it switches on. On a second device, only switch them on if you want it to back up there too: devices sharing one folder also delete each other's older backups.
 
 ## Tips
 
@@ -324,5 +324,5 @@ For network destinations (Nextcloud, SMB, SFTP), each ticked kind has a **Connec
 - **New product in the shop:** scan it from the List tab. Shopp-y creates it with the barcode, Open Food Facts details and the shop you're in already filled in.
 - **Unplanned buy:** scan it from the List tab and it is added already picked up, with an offer to link the shop you're in.
 - **Find incomplete products** by the red **Missing** line in the Products tab, or search for them.
-- **Moving to a new phone:** install Shopp-y, restore the latest backup with **A file...**, then add your backup destinations again.
+- **Moving to a new phone:** install Shopp-y, restore the latest backup with **A file...**, then tap each backup destination to enter its password or choose its folder.
 - **After a crash:** the next time Shopp-y starts, it shows what went wrong. Tap **Copy** and send the details along, so the problem can be fixed. Nothing is sent by itself.
