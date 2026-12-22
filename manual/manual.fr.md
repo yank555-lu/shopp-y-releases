@@ -279,7 +279,7 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Mises à jour et infos | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
 | Mises à jour et infos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
 
-Tous les réglages sont sauvegardés, y compris les destinations de sauvegarde, sans leurs mots de passe.
+Tous les réglages sont sauvegardés, y compris les destinations de sauvegarde, mais leurs mots de passe seulement si vous chiffrez les sauvegardes.
 
 ## Sauvegardes et restauration
 
@@ -296,7 +296,15 @@ Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une
 | Partage réseau (SMB) | Nom ou IP du serveur, partage, chemin facultatif (p. ex. `/backups/Shopp-y`), nom d'utilisateur, mot de passe, domaine facultatif |
 | Serveur SFTP | Serveur, port (22), chemin facultatif (p. ex. `/backups/Shopp-y`), nom d'utilisateur, mot de passe. L'empreinte du serveur est acceptée la première fois puis vérifiée |
 
-**Tester la connexion** vérifie une destination avant de compter dessus. Les mots de passe sont chiffrés avec le stockage sécurisé du téléphone et ne font pas partie de la sauvegarde. Le fichier lui-même n'est pas chiffré : qui l'ouvre peut lire l'adresse du serveur et le nom d'utilisateur d'une destination.
+**Tester la connexion** vérifie une destination avant de compter dessus. Les mots de passe sont chiffrés avec le stockage sécurisé du téléphone et ne font partie d'une sauvegarde que si vous la chiffrez (voir ci-dessous). Dans une sauvegarde non chiffrée, qui l'ouvre peut tout de même lire l'adresse du serveur et le nom d'utilisateur d'une destination.
+
+### Chiffrement
+
+Par défaut, toute personne qui obtient un fichier de sauvegarde peut le lire. Activez **Paramètres > Sauvegardes > Chiffrer les sauvegardes** et choisissez un mot de passe (au moins 8 caractères, saisi deux fois) : les nouvelles sauvegardes ne s'ouvrent alors qu'avec lui. Leur nom se termine par `.zip.age`. Les mots de passe de vos destinations y sont alors inclus, et sur un nouveau téléphone celui-ci suffit.
+
+**Notez ce mot de passe en lieu sûr.** Sans lui, personne ne peut ouvrir vos sauvegardes, pas même vous. Si vous le changez, les anciennes sauvegardes gardent le mot de passe avec lequel elles ont été faites. Celles faites avant d'activer le chiffrement restent non chiffrées jusqu'à ce que de plus récentes les remplacent.
+
+Une sauvegarde chiffrée s'ouvre aussi sur un ordinateur, sans Shopp-y, avec l'outil gratuit [age](https://age-encryption.org) : `age -d -o backup.zip shoppy-….zip.age`.
 
 ### Quand les sauvegardes ont lieu
 
@@ -315,7 +323,7 @@ Pour les destinations réseau (Nextcloud, SMB, SFTP), chaque type coché a un ch
 
 ### Restaurer
 
-**Restaurer** liste les sauvegardes trouvées dans une destination, ou permet de choisir **Un fichier...** n'importe où sur le téléphone. La sauvegarde est d'abord vérifiée ; ensuite elle remplace tous les produits, magasins, catégories, unités, photos et réglages actuels. Les destinations déjà configurées sur l'appareil restent telles quelles ; celles qui manquent sont ajoutées, désactivées. Touchez-en une pour saisir son mot de passe (ou choisir à nouveau le dossier) et elle s'active. Sur un deuxième appareil, ne les activez que s'il doit aussi y sauvegarder : des appareils qui partagent un dossier suppriment aussi les anciennes sauvegardes les uns des autres.
+**Restaurer** liste les sauvegardes trouvées dans une destination, ou permet de choisir **Un fichier...** n'importe où sur le téléphone. Pour une sauvegarde chiffrée, l'application utilise votre mot de passe actuel ou demande celui avec lequel elle a été faite. La sauvegarde est d'abord vérifiée ; ensuite elle remplace tous les produits, magasins, catégories, unités, photos et réglages actuels. Les destinations déjà configurées sur l'appareil restent telles quelles ; celles qui manquent sont ajoutées, désactivées. D'une sauvegarde chiffrée, elles reviennent avec leur mot de passe : il suffit de les activer. Sinon, touchez-en une pour saisir son mot de passe ; les dossiers locaux sont toujours à choisir à nouveau. Sur un deuxième appareil, ne les activez que s'il doit aussi y sauvegarder : des appareils qui partagent un dossier suppriment aussi les anciennes sauvegardes les uns des autres.
 
 ## Astuces
 
@@ -324,5 +332,5 @@ Pour les destinations réseau (Nextcloud, SMB, SFTP), chaque type coché a un ch
 - **Nouveau produit en magasin :** scannez-le depuis l'onglet Liste. Shopp-y le crée avec le code-barres, les infos d'Open Food Facts et le magasin où vous êtes.
 - **Achat imprévu :** scannez-le depuis l'onglet Liste ; il est ajouté déjà coché, avec l'offre de le lier au magasin où vous êtes.
 - **Trouver les produits incomplets** grâce à la ligne rouge **Manque** dans l'onglet Produits, ou en les cherchant.
-- **Nouveau téléphone :** installez Shopp-y, restaurez la dernière sauvegarde avec **Un fichier...**, puis touchez chaque destination de sauvegarde pour saisir son mot de passe ou choisir son dossier.
+- **Nouveau téléphone :** installez Shopp-y, restaurez la dernière sauvegarde avec **Un fichier...**, puis réactivez les destinations de sauvegarde (voir la restauration).
 - **Après un plantage :** au démarrage suivant, Shopp-y montre ce qui s'est passé. Touchez **Copier** et envoyez les détails, pour que le problème puisse être corrigé. Rien n'est envoyé tout seul.
