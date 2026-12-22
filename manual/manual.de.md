@@ -279,7 +279,7 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Updates & Info | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
 | Updates & Info | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
 
-Alle Einstellungen werden mitgesichert, auch die Speicherorte der Sicherungen, aber ohne ihre Passwörter.
+Alle Einstellungen werden mitgesichert, auch die Speicherorte der Sicherungen, ihre Passwörter aber nur, wenn du die Sicherungen verschlüsselst.
 
 ## Sicherungen und Wiederherstellen
 
@@ -296,7 +296,15 @@ Füge unter **Einstellungen > Sicherungen > Speicherort hinzufügen** so viele h
 | Netzwerkfreigabe (SMB) | Servername oder IP, Freigabe, optional Pfad (z. B. `/backups/Shopp-y`), Benutzername, Passwort, optional Domäne |
 | SFTP-Server | Server, Port (22), optional Pfad (z. B. `/backups/Shopp-y`), Benutzername, Passwort. Der Fingerabdruck des Servers wird beim ersten Mal übernommen und danach geprüft |
 
-**Verbindung testen** prüft einen Speicherort, bevor du dich darauf verlässt. Passwörter sind mit dem sicheren Speicher des Handys verschlüsselt und nicht Teil der Sicherung. Die Datei selbst ist nicht verschlüsselt: Wer sie öffnet, kann Serveradresse und Benutzernamen eines Speicherorts lesen.
+**Verbindung testen** prüft einen Speicherort, bevor du dich darauf verlässt. Passwörter sind mit dem sicheren Speicher des Handys verschlüsselt und nur Teil einer Sicherung, wenn du sie verschlüsselst (siehe unten). In einer unverschlüsselten kann jeder, der sie öffnet, Serveradresse und Benutzernamen eines Speicherorts lesen.
+
+### Verschlüsselung
+
+Normalerweise kann jeder, der eine Sicherungsdatei bekommt, sie lesen. Schalte **Einstellungen > Sicherungen > Sicherungen verschlüsseln** ein und lege ein Passwort fest (mindestens 8 Zeichen, zweimal eingeben), dann lassen sich neue Sicherungen nur damit öffnen. Ihre Namen enden auf `.zip.age`. Die Passwörter deiner Speicherorte sind dann auch enthalten, sodass du auf einem neuen Handy nur dieses eine brauchst.
+
+**Schreib das Passwort an einem sicheren Ort auf.** Ohne es kann niemand deine Sicherungen öffnen, auch du nicht. Wenn du es änderst, behalten ältere Sicherungen das Passwort, mit dem sie gemacht wurden. Sicherungen von vor dem Einschalten bleiben unverschlüsselt, bis neuere sie verdrängen.
+
+Eine verschlüsselte Sicherung lässt sich auch am Computer öffnen, ohne Shopp-y, mit dem kostenlosen Programm [age](https://age-encryption.org): `age -d -o backup.zip shoppy-….zip.age`.
 
 ### Wann gesichert wird
 
@@ -315,7 +323,7 @@ Bei Netzwerk-Speicherorten (Nextcloud, SMB, SFTP) hat jede angehakte Art eine Au
 
 ### Wiederherstellen
 
-**Wiederherstellen** zeigt die Sicherungen an einem Speicherort oder lässt dich **Einer Datei...** irgendwo auf dem Handy wählen. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle aktuellen Produkte, Geschäfte, Kategorien, Einheiten, Fotos und Einstellungen. Speicherorte, die auf dem Gerät schon eingerichtet sind, bleiben, wie sie sind; fehlende kommen ausgeschaltet dazu. Tippe einen an, um sein Passwort einzugeben (oder den Ordner neu zu wählen), dann schaltet er sich ein. Schalte sie auf einem zweiten Gerät nur ein, wenn es auch dort sichern soll: Geräte mit einem gemeinsamen Ordner löschen auch die älteren Sicherungen der anderen.
+**Wiederherstellen** zeigt die Sicherungen an einem Speicherort oder lässt dich **Einer Datei...** irgendwo auf dem Handy wählen. Bei einer verschlüsselten Sicherung nimmt die App dein aktuelles Passwort oder fragt nach dem, mit dem sie gemacht wurde. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle aktuellen Produkte, Geschäfte, Kategorien, Einheiten, Fotos und Einstellungen. Speicherorte, die auf dem Gerät schon eingerichtet sind, bleiben, wie sie sind; fehlende kommen ausgeschaltet dazu. Aus einer verschlüsselten Sicherung bringen sie ihr Passwort mit, dann schalte sie einfach ein. Sonst tippe einen an, um sein Passwort einzugeben; lokale Ordner müssen immer neu gewählt werden. Schalte sie auf einem zweiten Gerät nur ein, wenn es auch dort sichern soll: Geräte mit einem gemeinsamen Ordner löschen auch die älteren Sicherungen der anderen.
 
 ## Tipps
 
@@ -324,5 +332,5 @@ Bei Netzwerk-Speicherorten (Nextcloud, SMB, SFTP) hat jede angehakte Art eine Au
 - **Neues Produkt im Geschäft:** im Tab Liste scannen. Shopp-y legt es mit Barcode, Angaben von Open Food Facts und dem Geschäft, in dem du bist, an.
 - **Ungeplanter Kauf:** im Tab Liste scannen; es wird schon abgehakt hinzugefügt, mit dem Angebot, das Geschäft zu verknüpfen, in dem du bist.
 - **Unvollständige Produkte finden** an der roten Zeile **Fehlt** im Tab Produkte, oder danach suchen.
-- **Neues Handy:** Shopp-y installieren, die letzte Sicherung mit **Einer Datei...** wiederherstellen, dann jeden Speicherort antippen und sein Passwort eingeben oder den Ordner wählen.
+- **Neues Handy:** Shopp-y installieren, die letzte Sicherung mit **Einer Datei...** wiederherstellen, dann die Speicherorte wieder einschalten (siehe Wiederherstellen).
 - **Nach einem Absturz:** beim nächsten Start zeigt Shopp-y, was schiefgelaufen ist. Tippe auf **Kopieren** und schick die Angaben weiter, damit der Fehler behoben werden kann. Von selbst wird nichts gesendet.
