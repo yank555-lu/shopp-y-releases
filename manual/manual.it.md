@@ -279,11 +279,11 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Aggiornamenti e info | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
 | Aggiornamenti e info | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
 
-Tutte le impostazioni finiscono nel backup, tranne le destinazioni di backup stesse.
+Tutte le impostazioni finiscono nel backup, comprese le destinazioni di backup, senza le loro password.
 
 ## Backup e ripristino
 
-Ogni backup è un file zip chiamato `shoppy-AAAAMMGG-HHMMSS.zip` (`shoppy-auto-AAAAMMGG-HHMMSS.zip` quando è fatto dopo una modifica). Contiene un file YAML leggibile (`shoppy.yaml`) con tutti i prodotti, negozi, categorie, unità, lo stato della lista, gli acquisti automatici e le impostazioni (compresi lingua e controllo aggiornamenti), più una cartella `images/` con tutte le foto.
+Ogni backup è un file zip chiamato `shoppy-AAAAMMGG-HHMMSS.zip` (`shoppy-auto-AAAAMMGG-HHMMSS.zip` quando è fatto dopo una modifica). Contiene un file YAML leggibile (`shoppy.yaml`) con tutti i prodotti, negozi, categorie, unità, lo stato della lista, gli acquisti automatici e le impostazioni (compresi lingua e controllo aggiornamenti) e le destinazioni di backup, più una cartella `images/` con tutte le foto.
 
 ### Destinazioni
 
@@ -296,7 +296,7 @@ Aggiungine quante vuoi in **Impostazioni > Backup > Aggiungi destinazione**; ogn
 | Cartella di rete (SMB) | Nome o IP del server, condivisione, percorso facoltativo (es. `/backups/Shopp-y`), nome utente, password, dominio facoltativo |
 | Server SFTP | Server, porta (22), percorso facoltativo (es. `/backups/Shopp-y`), nome utente, password. L'impronta del server viene accettata la prima volta e poi verificata |
 
-**Prova connessione** controlla una destinazione prima di fidarti. Le password sono cifrate con l'archivio sicuro del telefono e non fanno parte del backup; su un nuovo telefono reimposti le destinazioni.
+**Prova connessione** controlla una destinazione prima di fidarti. Le password sono cifrate con l'archivio sicuro del telefono e non fanno parte del backup. Il file stesso non è cifrato: chi lo apre può leggere l'indirizzo del server e il nome utente di una destinazione.
 
 ### Quando si fanno i backup
 
@@ -315,7 +315,7 @@ Per le destinazioni di rete (Nextcloud, SMB, SFTP), ogni tipo spuntato ha una sc
 
 ### Ripristinare
 
-**Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni di backup restano come sono.
+**Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni già impostate sul dispositivo restano come sono; quelle mancanti vengono aggiunte, disattivate. Toccane una per inserire la password (o scegliere di nuovo la cartella) e si attiva. Su un secondo dispositivo attivale solo se deve fare il backup anche lì: i dispositivi che condividono una cartella eliminano anche i backup più vecchi degli altri.
 
 ## Consigli
 
@@ -324,5 +324,5 @@ Per le destinazioni di rete (Nextcloud, SMB, SFTP), ogni tipo spuntato ha una sc
 - **Nuovo prodotto in negozio:** scansionalo dalla scheda Lista. Shopp-y lo crea con codice a barre, dati di Open Food Facts e il negozio in cui sei.
 - **Acquisto imprevisto:** scansionalo dalla scheda Lista; viene aggiunto già spuntato, con la proposta di collegarlo al negozio in cui sei.
 - **Trova i prodotti incompleti** dalla riga rossa **Manca** nella scheda Prodotti, o cercandoli.
-- **Nuovo telefono:** installa Shopp-y, ripristina l'ultimo backup con **Un file...**, poi reimposta le destinazioni di backup.
+- **Nuovo telefono:** installa Shopp-y, ripristina l'ultimo backup con **Un file...**, poi tocca ogni destinazione di backup per inserire la password o scegliere la cartella.
 - **Dopo un errore:** al prossimo avvio Shopp-y mostra cosa è andato storto. Tocca **Copia** e invia i dettagli, così il problema può essere risolto. Non viene inviato niente da solo.
