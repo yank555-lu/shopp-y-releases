@@ -279,11 +279,11 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Mises à jour et infos | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
 | Mises à jour et infos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
 
-Tous les réglages sont sauvegardés, sauf les destinations de sauvegarde elles-mêmes.
+Tous les réglages sont sauvegardés, y compris les destinations de sauvegarde, sans leurs mots de passe.
 
 ## Sauvegardes et restauration
 
-Chaque sauvegarde est un fichier zip nommé `shoppy-AAAAMMJJ-HHMMSS.zip` (`shoppy-auto-AAAAMMJJ-HHMMSS.zip` quand elle est faite après une modification). Il contient un fichier YAML lisible (`shoppy.yaml`) avec tous les produits, magasins, catégories, unités, l'état de la liste, les achats automatiques et les réglages (y compris la langue et le réglage des mises à jour), plus un dossier `images/` avec toutes les photos.
+Chaque sauvegarde est un fichier zip nommé `shoppy-AAAAMMJJ-HHMMSS.zip` (`shoppy-auto-AAAAMMJJ-HHMMSS.zip` quand elle est faite après une modification). Il contient un fichier YAML lisible (`shoppy.yaml`) avec tous les produits, magasins, catégories, unités, l'état de la liste, les achats automatiques et les réglages (y compris la langue et le réglage des mises à jour) et vos destinations de sauvegarde, plus un dossier `images/` avec toutes les photos.
 
 ### Destinations
 
@@ -296,7 +296,7 @@ Ajoutez-en autant que vous voulez dans **Paramètres > Sauvegardes > Ajouter une
 | Partage réseau (SMB) | Nom ou IP du serveur, partage, chemin facultatif (p. ex. `/backups/Shopp-y`), nom d'utilisateur, mot de passe, domaine facultatif |
 | Serveur SFTP | Serveur, port (22), chemin facultatif (p. ex. `/backups/Shopp-y`), nom d'utilisateur, mot de passe. L'empreinte du serveur est acceptée la première fois puis vérifiée |
 
-**Tester la connexion** vérifie une destination avant de compter dessus. Les mots de passe sont chiffrés avec le stockage sécurisé du téléphone et ne font pas partie de la sauvegarde ; sur un nouveau téléphone, vous recréez les destinations.
+**Tester la connexion** vérifie une destination avant de compter dessus. Les mots de passe sont chiffrés avec le stockage sécurisé du téléphone et ne font pas partie de la sauvegarde. Le fichier lui-même n'est pas chiffré : qui l'ouvre peut lire l'adresse du serveur et le nom d'utilisateur d'une destination.
 
 ### Quand les sauvegardes ont lieu
 
@@ -315,7 +315,7 @@ Pour les destinations réseau (Nextcloud, SMB, SFTP), chaque type coché a un ch
 
 ### Restaurer
 
-**Restaurer** liste les sauvegardes trouvées dans une destination, ou permet de choisir **Un fichier...** n'importe où sur le téléphone. La sauvegarde est d'abord vérifiée ; ensuite elle remplace tous les produits, magasins, catégories, unités, photos et réglages actuels. Les destinations de sauvegarde restent telles quelles.
+**Restaurer** liste les sauvegardes trouvées dans une destination, ou permet de choisir **Un fichier...** n'importe où sur le téléphone. La sauvegarde est d'abord vérifiée ; ensuite elle remplace tous les produits, magasins, catégories, unités, photos et réglages actuels. Les destinations déjà configurées sur l'appareil restent telles quelles ; celles qui manquent sont ajoutées, désactivées. Touchez-en une pour saisir son mot de passe (ou choisir à nouveau le dossier) et elle s'active. Sur un deuxième appareil, ne les activez que s'il doit aussi y sauvegarder : des appareils qui partagent un dossier suppriment aussi les anciennes sauvegardes les uns des autres.
 
 ## Astuces
 
@@ -324,5 +324,5 @@ Pour les destinations réseau (Nextcloud, SMB, SFTP), chaque type coché a un ch
 - **Nouveau produit en magasin :** scannez-le depuis l'onglet Liste. Shopp-y le crée avec le code-barres, les infos d'Open Food Facts et le magasin où vous êtes.
 - **Achat imprévu :** scannez-le depuis l'onglet Liste ; il est ajouté déjà coché, avec l'offre de le lier au magasin où vous êtes.
 - **Trouver les produits incomplets** grâce à la ligne rouge **Manque** dans l'onglet Produits, ou en les cherchant.
-- **Nouveau téléphone :** installez Shopp-y, restaurez la dernière sauvegarde avec **Un fichier...**, puis recréez vos destinations de sauvegarde.
+- **Nouveau téléphone :** installez Shopp-y, restaurez la dernière sauvegarde avec **Un fichier...**, puis touchez chaque destination de sauvegarde pour saisir son mot de passe ou choisir son dossier.
 - **Après un plantage :** au démarrage suivant, Shopp-y montre ce qui s'est passé. Touchez **Copier** et envoyez les détails, pour que le problème puisse être corrigé. Rien n'est envoyé tout seul.
