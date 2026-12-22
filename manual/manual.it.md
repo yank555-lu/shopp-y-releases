@@ -279,7 +279,7 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Aggiornamenti e info | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
 | Aggiornamenti e info | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
 
-Tutte le impostazioni finiscono nel backup, comprese le destinazioni di backup, senza le loro password.
+Tutte le impostazioni finiscono nel backup, comprese le destinazioni di backup, ma le loro password solo se cripti i backup.
 
 ## Backup e ripristino
 
@@ -296,7 +296,15 @@ Aggiungine quante vuoi in **Impostazioni > Backup > Aggiungi destinazione**; ogn
 | Cartella di rete (SMB) | Nome o IP del server, condivisione, percorso facoltativo (es. `/backups/Shopp-y`), nome utente, password, dominio facoltativo |
 | Server SFTP | Server, porta (22), percorso facoltativo (es. `/backups/Shopp-y`), nome utente, password. L'impronta del server viene accettata la prima volta e poi verificata |
 
-**Prova connessione** controlla una destinazione prima di fidarti. Le password sono cifrate con l'archivio sicuro del telefono e non fanno parte del backup. Il file stesso non è cifrato: chi lo apre può leggere l'indirizzo del server e il nome utente di una destinazione.
+**Prova connessione** controlla una destinazione prima di fidarti. Le password sono cifrate con l'archivio sicuro del telefono e fanno parte di un backup solo se lo cripti (vedi sotto). In un backup non criptato, chi lo apre può comunque leggere l'indirizzo del server e il nome utente di una destinazione.
+
+### Crittografia
+
+Di norma chiunque abbia un file di backup può leggerlo. Attiva **Impostazioni > Backup > Cripta i backup** e scegli una password (almeno 8 caratteri, digitata due volte): i nuovi backup si aprono solo con quella. I loro nomi finiscono con `.zip.age`. Le password delle tue destinazioni sono allora incluse, quindi su un nuovo telefono basta questa.
+
+**Scrivi la password in un posto sicuro.** Senza, nessuno può aprire i tuoi backup, nemmeno tu. Se la cambi, i backup più vecchi mantengono la password con cui sono stati creati. Quelli fatti prima di attivare la crittografia restano non criptati finché i più recenti non li sostituiscono.
+
+Un backup criptato si apre anche su un computer, senza Shopp-y, con lo strumento gratuito [age](https://age-encryption.org): `age -d -o backup.zip shoppy-….zip.age`.
 
 ### Quando si fanno i backup
 
@@ -315,7 +323,7 @@ Per le destinazioni di rete (Nextcloud, SMB, SFTP), ogni tipo spuntato ha una sc
 
 ### Ripristinare
 
-**Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni già impostate sul dispositivo restano come sono; quelle mancanti vengono aggiunte, disattivate. Toccane una per inserire la password (o scegliere di nuovo la cartella) e si attiva. Su un secondo dispositivo attivale solo se deve fare il backup anche lì: i dispositivi che condividono una cartella eliminano anche i backup più vecchi degli altri.
+**Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Per un backup criptato l'app usa la tua password attuale o chiede quella con cui è stato creato. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni già impostate sul dispositivo restano come sono; quelle mancanti vengono aggiunte, disattivate. Da un backup criptato tornano con la loro password: basta attivarle. Altrimenti toccane una per inserire la password; le cartelle locali vanno sempre scelte di nuovo. Su un secondo dispositivo attivale solo se deve fare il backup anche lì: i dispositivi che condividono una cartella eliminano anche i backup più vecchi degli altri.
 
 ## Consigli
 
@@ -324,5 +332,5 @@ Per le destinazioni di rete (Nextcloud, SMB, SFTP), ogni tipo spuntato ha una sc
 - **Nuovo prodotto in negozio:** scansionalo dalla scheda Lista. Shopp-y lo crea con codice a barre, dati di Open Food Facts e il negozio in cui sei.
 - **Acquisto imprevisto:** scansionalo dalla scheda Lista; viene aggiunto già spuntato, con la proposta di collegarlo al negozio in cui sei.
 - **Trova i prodotti incompleti** dalla riga rossa **Manca** nella scheda Prodotti, o cercandoli.
-- **Nuovo telefono:** installa Shopp-y, ripristina l'ultimo backup con **Un file...**, poi tocca ogni destinazione di backup per inserire la password o scegliere la cartella.
+- **Nuovo telefono:** installa Shopp-y, ripristina l'ultimo backup con **Un file...**, poi riattiva le destinazioni di backup (vedi il ripristino).
 - **Dopo un errore:** al prossimo avvio Shopp-y mostra cosa è andato storto. Tocca **Copia** e invia i dettagli, così il problema può essere risolto. Non viene inviato niente da solo.
