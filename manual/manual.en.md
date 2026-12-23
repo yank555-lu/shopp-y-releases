@@ -26,7 +26,7 @@ If your backups only go to a server, first copy the newest file to the phone, or
 
 ### First start
 
-A short guided tour (9 pages) explains the main ideas: shops, products, the list, auto-buy, health watch, alerts, settings and backups. You can rerun it any time from **Settings > Updates & about > Show the guided tour**. This manual opens from **Settings > Updates & about > User manual**.
+A short guided tour (9 pages) explains the main ideas: shops, products, the list, auto-buy, health watch, alerts, settings and backups. The alerts page has two buttons to allow location all the time and notifications. You can rerun it any time from **Settings > Updates & about > Show the guided tour**. This manual opens from **Settings > Updates & about > User manual**.
 
 ### The four tabs
 
@@ -179,7 +179,7 @@ If the shop has a loyalty card, the page shows it with its barcode and number (t
 
 When you enter a shop's zone and that shop sells something on your list, Shopp-y shows "x items to buy" for it. Tapping the alert opens the list on that shop.
 
-- Alerts need location **all the time** and notifications allowed. **Settings > Shopping** shows both and takes you to the right Android screen.
+- Alerts need location **all the time** and notifications allowed. **Settings > Shopping** shows both and takes you to the right Android screen. If something is missing, that page's summary in Settings says **Shop alerts don't work**, and the List shows a line about it: tap it to fix it, or close it if you don't want alerts. The same happens if location is switched off on the phone.
 - Each shop has its own notification channel, so you can set its sound and importance in Android (**Settings > Shopping > Shop alerts > Sound and importance per shop**).
 - A shop with **Notify** switched off never alerts.
 - **Show alert only while in the zone** (on by default) removes the alert when you leave, or when nothing is left to buy there. Off: the alert stays until you swipe it away.
@@ -325,7 +325,7 @@ For network destinations (Nextcloud, SMB, SFTP), each ticked kind has a **Connec
 
 ### Restoring
 
-**Restore** lists the backups found in a destination, or lets you pick **A file...** anywhere on the phone. For an encrypted backup, the app uses your current password or asks for the one it was made with. The backup is checked first; then all current products, shops, categories, units, photos and settings are replaced by it. Backup destinations already set up on the device stay as they are; the ones missing are added, switched off. From an encrypted backup they come with their password, so just switch them on. Otherwise tap one to enter its password; local folders always have to be chosen again. On a second device, only switch them on if you want it to back up there too: devices sharing one folder also delete each other's older backups.
+**Restore** lists the backups found in a destination, or lets you pick **A file...** anywhere on the phone. For an encrypted backup, the app uses your current password or asks for the one it was made with. The backup is checked first; then all current products, shops, categories, units, photos and settings are replaced by it. Backup destinations already set up on the device stay as they are; the ones missing are added, switched off. From an encrypted backup they come with their password, so just switch them on. Otherwise tap one to enter its password; local folders always have to be chosen again. On a second device, only switch them on if you want it to back up there too: devices sharing one folder also delete each other's older backups. Android's permissions aren't in a backup: if your shops use alerts and something is missing on this device, Shopp-y says so after the restore and takes you to the right page.
 
 ## Tips
 
