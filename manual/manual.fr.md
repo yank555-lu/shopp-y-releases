@@ -313,6 +313,8 @@ Une sauvegarde chiffrée s'ouvre aussi sur un ordinateur, sans Shopp-y, avec l'o
 - **Sauvegarder maintenant** à tout moment.
 - **Sauvegardes quotidiennes à conserver** (10 par défaut) et **Sauvegardes après modifications à conserver** (5 par défaut) : chaque type est compté à part, donc une journée avec beaucoup de changements n'efface jamais vos sauvegardes quotidiennes. Les plus anciennes sont supprimées dans chaque destination. « Sauvegarder maintenant » compte comme une sauvegarde quotidienne.
 
+Quand un serveur est injoignable, l'application réessaie 3 fois en 2 heures environ. Si une sauvegarde automatique échoue toujours, une notification dit où et pourquoi ; touchez-la pour ouvrir les sauvegardes. Le résumé des Paramètres affiche alors « Échec » avec la destination, jusqu'à ce qu'une sauvegarde y réussisse à nouveau.
+
 Dans la liste de restauration, les sauvegardes faites après une modification sont marquées « (après une modification) ».
 
 Après chaque sauvegarde, l'appli récupère le fichier dans chaque destination et le vérifie comme le ferait une restauration, sans rien changer : tout ce qui est dans l'appli doit être dans la sauvegarde, rien de plus, et chaque produit, magasin, réglage et photo doit être identique. Si c'est le cas, la destination affiche « vérifié ✓ » à côté de l'heure (aussi dans le résumé des Paramètres). Sinon, la sauvegarde compte comme échouée et dit ce qui diffère, p. ex. « Vérification échouée : Produits : 2 manquant(s) ».
