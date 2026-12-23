@@ -313,6 +313,8 @@ Un backup criptato si apre anche su un computer, senza Shopp-y, con lo strumento
 - **Esegui backup ora** quando vuoi.
 - **Backup giornalieri da conservare** (predefinito 10) e **Backup dopo le modifiche da conservare** (predefinito 5): ogni tipo è contato a parte, quindi una giornata con molte modifiche non cancella mai i backup giornalieri. I più vecchi vengono eliminati in ogni destinazione. "Esegui backup ora" conta come backup giornaliero.
 
+Se un server non è raggiungibile, l'app riprova 3 volte in circa 2 ore. Se un backup automatico non riesce comunque, una notifica dice dove e perché; toccala per aprire i backup. Il riepilogo delle Impostazioni mostra allora "Non riuscito" con la destinazione, finché un backup lì non riesce di nuovo.
+
 Nell'elenco di ripristino, i backup fatti dopo una modifica sono segnati "(dopo una modifica)".
 
 Dopo ogni backup, l'app riprende il file da ogni destinazione e lo verifica come farebbe un ripristino, senza cambiare nulla: tutto ciò che è nell'app deve essere nel backup, niente di più, e ogni prodotto, negozio, impostazione e foto deve essere identico. Se è così, la destinazione mostra "verificato ✓" accanto all'ora (anche nel riepilogo delle Impostazioni). Altrimenti il backup conta come fallito e dice cosa è diverso, es. "Verifica fallita: Prodotti: 2 mancanti".
