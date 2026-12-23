@@ -26,7 +26,7 @@ Se i tuoi backup vanno solo su un server, copia prima il file più recente sul t
 
 ### Primo avvio
 
-Una breve visita guidata (9 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, controllo salute, avvisi, impostazioni e backup. Puoi rivederla quando vuoi da **Impostazioni > Aggiornamenti e info > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Aggiornamenti e info > Manuale d'uso**.
+Una breve visita guidata (9 pagine) spiega l'essenziale: negozi, prodotti, lista, acquisto automatico, controllo salute, avvisi, impostazioni e backup. La pagina degli avvisi ha due pulsanti per consentire sempre la posizione e le notifiche. Puoi rivederla quando vuoi da **Impostazioni > Aggiornamenti e info > Mostra la visita guidata**. Questo manuale si apre da **Impostazioni > Aggiornamenti e info > Manuale d'uso**.
 
 ### Le quattro schede
 
@@ -179,7 +179,7 @@ Se il negozio ha una carta fedeltà, la pagina la mostra con codice a barre e nu
 
 Quando entri nella zona di un negozio che vende qualcosa della tua lista, Shopp-y mostra "x articoli da comprare". Toccando l'avviso si apre la lista su quel negozio.
 
-- Gli avvisi richiedono la posizione **sempre** e le notifiche permesse. **Impostazioni > Spesa** mostra entrambe e porta alla schermata giusta di Android.
+- Gli avvisi richiedono la posizione **sempre** e le notifiche permesse. **Impostazioni > Spesa** mostra entrambe e porta alla schermata giusta di Android. Se manca qualcosa, nelle Impostazioni sotto **Spesa** compare "Gli avvisi dei negozi non funzionano", e la Lista mostra una riga: toccala per rimediare, o chiudila se non vuoi avvisi. Lo stesso succede se la posizione del telefono è disattivata.
 - Ogni negozio ha il suo canale di notifica, così puoi impostarne suono e importanza in Android (**Impostazioni > Spesa > Avvisi dei negozi > Suono e importanza per negozio**).
 - Un negozio con le **Notifiche** disattivate non avvisa mai.
 - **Avviso solo nella zona** (attivo di default) toglie l'avviso quando esci, o quando lì non c'è più niente da comprare. Disattivato: l'avviso resta finché non lo scorri via.
@@ -325,7 +325,7 @@ Per le destinazioni di rete (Nextcloud, SMB, SFTP), ogni tipo spuntato ha una sc
 
 ### Ripristinare
 
-**Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Per un backup criptato l'app usa la tua password attuale o chiede quella con cui è stato creato. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni già impostate sul dispositivo restano come sono; quelle mancanti vengono aggiunte, disattivate. Da un backup criptato tornano con la loro password: basta attivarle. Altrimenti toccane una per inserire la password; le cartelle locali vanno sempre scelte di nuovo. Su un secondo dispositivo attivale solo se deve fare il backup anche lì: i dispositivi che condividono una cartella eliminano anche i backup più vecchi degli altri.
+**Ripristina** elenca i backup trovati in una destinazione, o ti fa scegliere **Un file...** ovunque sul telefono. Per un backup criptato l'app usa la tua password attuale o chiede quella con cui è stato creato. Il backup viene prima controllato; poi sostituisce tutti i prodotti, negozi, categorie, unità, foto e impostazioni attuali. Le destinazioni già impostate sul dispositivo restano come sono; quelle mancanti vengono aggiunte, disattivate. Da un backup criptato tornano con la loro password: basta attivarle. Altrimenti toccane una per inserire la password; le cartelle locali vanno sempre scelte di nuovo. Su un secondo dispositivo attivale solo se deve fare il backup anche lì: i dispositivi che condividono una cartella eliminano anche i backup più vecchi degli altri. I permessi di Android non sono nel backup: se i tuoi negozi usano avvisi e su questo dispositivo manca qualcosa, Shopp-y lo dice dopo il ripristino e ti porta alla pagina giusta.
 
 ## Consigli
 
