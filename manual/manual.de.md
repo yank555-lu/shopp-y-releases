@@ -313,6 +313,8 @@ Eine verschlüsselte Sicherung lässt sich auch am Computer öffnen, ohne Shopp-
 - **Jetzt sichern** jederzeit.
 - **Tägliche Sicherungen behalten** (Standard 10) und **Sicherungen nach Änderungen behalten** (Standard 5): jede Art wird für sich gezählt, ein Tag mit vielen Änderungen verdrängt also nie deine täglichen Sicherungen. Ältere werden an jedem Speicherort gelöscht. „Jetzt sichern" zählt als tägliche Sicherung.
 
+Ist ein Server nicht erreichbar, versucht es die App noch 3-mal über etwa 2 Stunden. Klappt eine automatische Sicherung dann immer noch nicht, sagt dir eine Benachrichtigung, wo und warum; tippe darauf, um die Sicherungen zu öffnen. Die Übersicht der Einstellungen zeigt dann „Fehlgeschlagen" mit dem Speicherort, bis dort wieder eine Sicherung klappt.
+
 In der Liste zum Wiederherstellen sind Sicherungen nach einer Änderung mit „(nach einer Änderung)" markiert.
 
 Nach jeder Sicherung holt die App die Datei aus jedem Ziel zurück und prüft sie wie beim Wiederherstellen, ohne etwas zu ändern: Alles in der App muss in der Sicherung sein, nicht mehr, und jedes Produkt, Geschäft, jede Einstellung und jedes Foto muss gleich sein. Dann zeigt das Ziel „geprüft ✓" neben der Uhrzeit (auch in der Übersicht der Einstellungen). Sonst gilt die Sicherung als fehlgeschlagen und nennt den Unterschied, z. B. „Prüfung fehlgeschlagen: Produkte: 2 fehlen".
