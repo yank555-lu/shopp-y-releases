@@ -26,7 +26,7 @@ Gehen deine Sicherungen nur auf einen Server, dann kopiere zuerst die neueste Da
 
 ### Erster Start
 
-Ein kurzer Rundgang (9 Seiten) erklärt das Wichtigste: Geschäfte, Produkte, die Liste, automatisches Kaufen, Gesundheits-Check, Benachrichtigungen, Einstellungen und Sicherungen. Du kannst ihn jederzeit über **Einstellungen > Updates & Info > Rundgang anzeigen** wiederholen. Diese Anleitung öffnet sich über **Einstellungen > Updates & Info > Bedienungsanleitung**.
+Ein kurzer Rundgang (9 Seiten) erklärt das Wichtigste: Geschäfte, Produkte, die Liste, automatisches Kaufen, Gesundheits-Check, Benachrichtigungen, Einstellungen und Sicherungen. Auf der Seite über Benachrichtigungen sind zwei Knöpfe, um den Standort immer und Benachrichtigungen zu erlauben. Du kannst ihn jederzeit über **Einstellungen > Updates & Info > Rundgang anzeigen** wiederholen. Diese Anleitung öffnet sich über **Einstellungen > Updates & Info > Bedienungsanleitung**.
 
 ### Die vier Tabs
 
@@ -179,7 +179,7 @@ Hat das Geschäft eine Kundenkarte, zeigt die Seite sie mit Barcode und Nummer (
 
 Betrittst du den Bereich eines Geschäfts, das etwas von deiner Liste führt, zeigt Shopp-y „x Artikel zu kaufen". Ein Tipp darauf öffnet die Liste für dieses Geschäft.
 
-- Benachrichtigungen brauchen Standort **immer** und erlaubte Benachrichtigungen. **Einstellungen > Einkaufen** zeigt beides und führt zur passenden Android-Seite.
+- Benachrichtigungen brauchen Standort **immer** und erlaubte Benachrichtigungen. **Einstellungen > Einkaufen** zeigt beides und führt zur passenden Android-Seite. Fehlt etwas, steht in den Einstellungen unter **Einkaufen** „Geschäfts-Benachrichtigungen funktionieren nicht“, und die Liste zeigt eine Zeile: Tippe darauf, um es zu beheben, oder schließe sie, wenn du keine Benachrichtigungen willst. Dasselbe passiert, wenn der Standort am Handy ausgeschaltet ist.
 - Jedes Geschäft hat einen eigenen Benachrichtigungskanal, so kannst du Ton und Wichtigkeit in Android einstellen (**Einstellungen > Einkaufen > Geschäfts-Benachrichtigungen > Ton und Wichtigkeit pro Geschäft**).
 - Ein Geschäft mit ausgeschalteten **Benachrichtigungen** meldet sich nie.
 - **Hinweis nur im Bereich anzeigen** (standardmäßig an) entfernt die Benachrichtigung, wenn du gehst oder dort nichts mehr zu kaufen ist. Aus: Sie bleibt, bis du sie wegwischst.
@@ -325,7 +325,7 @@ Bei Netzwerk-Speicherorten (Nextcloud, SMB, SFTP) hat jede angehakte Art eine Au
 
 ### Wiederherstellen
 
-**Wiederherstellen** zeigt die Sicherungen an einem Speicherort oder lässt dich **Einer Datei...** irgendwo auf dem Handy wählen. Bei einer verschlüsselten Sicherung nimmt die App dein aktuelles Passwort oder fragt nach dem, mit dem sie gemacht wurde. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle aktuellen Produkte, Geschäfte, Kategorien, Einheiten, Fotos und Einstellungen. Speicherorte, die auf dem Gerät schon eingerichtet sind, bleiben, wie sie sind; fehlende kommen ausgeschaltet dazu. Aus einer verschlüsselten Sicherung bringen sie ihr Passwort mit, dann schalte sie einfach ein. Sonst tippe einen an, um sein Passwort einzugeben; lokale Ordner müssen immer neu gewählt werden. Schalte sie auf einem zweiten Gerät nur ein, wenn es auch dort sichern soll: Geräte mit einem gemeinsamen Ordner löschen auch die älteren Sicherungen der anderen.
+**Wiederherstellen** zeigt die Sicherungen an einem Speicherort oder lässt dich **Einer Datei...** irgendwo auf dem Handy wählen. Bei einer verschlüsselten Sicherung nimmt die App dein aktuelles Passwort oder fragt nach dem, mit dem sie gemacht wurde. Die Sicherung wird zuerst geprüft; dann ersetzt sie alle aktuellen Produkte, Geschäfte, Kategorien, Einheiten, Fotos und Einstellungen. Speicherorte, die auf dem Gerät schon eingerichtet sind, bleiben, wie sie sind; fehlende kommen ausgeschaltet dazu. Aus einer verschlüsselten Sicherung bringen sie ihr Passwort mit, dann schalte sie einfach ein. Sonst tippe einen an, um sein Passwort einzugeben; lokale Ordner müssen immer neu gewählt werden. Schalte sie auf einem zweiten Gerät nur ein, wenn es auch dort sichern soll: Geräte mit einem gemeinsamen Ordner löschen auch die älteren Sicherungen der anderen. Die Berechtigungen von Android sind nicht in der Sicherung: Nutzen deine Geschäfte Benachrichtigungen und fehlt auf diesem Gerät etwas, sagt Shopp-y das nach dem Wiederherstellen und führt dich zur richtigen Seite.
 
 ## Tipps
 
