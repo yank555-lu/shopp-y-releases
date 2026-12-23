@@ -313,6 +313,8 @@ E verschlësselte Backup geet och um Computer op, ouni Shopp-y, mam gratis Progr
 - **Elo sécheren** wéini's de wëlls.
 - **Wéivill deeglech Backupen halen** (Standard 10) a **Wéivill Backupen no Ännerungen halen** (Standard 5): all Zort gëtt fir sech gezielt, sou dass en Dag mat vill Ännerungen ni deng deeglech Backupen verdränkt. Déi méi al gi op all Späicherplaz geläscht. „Elo sécheren" zielt als deeglechen Backup.
 
+Wann e Server net z'erreechen ass, probéiert d'App et nach 3 mol, iwwer ongeféier 2 Stonnen. Klappt en automatesche Backup dann ëmmer nach net, kriss de eng Benoriichtegung, déi seet wou a firwat; dréck drop, fir d'Backupen opzemaachen. An der Iwwersiicht vun den Astellungen steet dann „Net geklappt" mat der Späicherplaz, bis do erëm e Backup klappt.
+
 An der Lëscht fir zeréckzesetzen sinn d'Backupen no enger Ännerung mat „(no enger Ännerung)" markéiert.
 
 No all Backup hëlt d'App de Fichier aus all Zil zeréck a kontrolléiert en, wéi beim Zerécksetzen, ouni eppes z'änneren: Alles an der App muss am Backup sinn, net méi, an all Artikel, Buttek, Astellung a Foto muss gläich sinn. Wann dat stëmmt, weist d'Zil „kontrolléiert ✓" nieft der Zäit (och an der Iwwersiicht vun den Astellungen). Wann net, gëllt de Backup als feelgeschloen a seet, wat anescht ass, z. B. „Kontroll feelgeschloen: Artikelen: 2 feelen".
