@@ -264,6 +264,7 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Display | Orientation: auto-rotate, portrait, landscape 90°, landscape 270° | Auto-rotate |
 | Display | Date format: automatic (by language; Luxembourgish uses DD/MM/YYYY), DD/MM/YYYY, DD.MM.YYYY, YYYY-MM-DD, MM/DD/YYYY | Automatic |
 | Display | Colors from wallpaper (Android 12+) | Off |
+| Display | Accent colour: a ready-made colour or **Custom…** (hidden while colors from wallpaper is on) | Orange |
 | Display | English, French, German, Luxembourgish, Italian, or follow system | Follow system |
 | Display | Starting sort of the List, Products and Shops tabs; grouped views start expanded or collapsed | Category, Grouped (expanded), Distance |
 | Health watch | What to be warned about, and how often product data is refreshed (see Health watch) | All off, refresh weekly |
