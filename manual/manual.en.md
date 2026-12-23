@@ -313,6 +313,8 @@ An encrypted backup also opens on a computer, without Shopp-y, with the free too
 - **Back up now** any time.
 - **Daily backups to keep** (default 10) and **Backups after changes to keep** (default 5): each kind is counted on its own, so a day with many changes never pushes out your daily backups. Older ones are deleted in each destination. "Back up now" counts as a daily backup.
 
+When a server can't be reached, the app tries again 3 times over about 2 hours. If an automatic backup still fails, you get a notification that says where and why; tap it to open the backups. The Settings summary then shows "Failed" with the destination, until a backup there works again.
+
 In the restore list, backups made after a change are marked "(after a change)".
 
 After every backup, the app fetches the file back from each destination and checks it like a restore would, without changing anything: everything in the app must be in the backup, nothing more, and every product, shop, setting and photo must be identical. If so, the destination shows "checked ✓" next to the time (also in the Settings summary). If not, the backup counts as failed and says what differs, e.g. "Check failed: Products: 2 missing".
