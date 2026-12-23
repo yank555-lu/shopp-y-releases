@@ -26,7 +26,7 @@ Si vos sauvegardes vont seulement sur un serveur, copiez d'abord le fichier le p
 
 ### Premier démarrage
 
-Une courte visite guidée (9 pages) présente l'essentiel : magasins, produits, liste, achat automatique, veille santé, alertes, paramètres et sauvegardes. Vous pouvez la revoir à tout moment via **Paramètres > Mises à jour et infos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > Mises à jour et infos > Mode d'emploi**.
+Une courte visite guidée (9 pages) présente l'essentiel : magasins, produits, liste, achat automatique, veille santé, alertes, paramètres et sauvegardes. La page des alertes a deux boutons pour toujours autoriser la localisation et autoriser les notifications. Vous pouvez la revoir à tout moment via **Paramètres > Mises à jour et infos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > Mises à jour et infos > Mode d'emploi**.
 
 ### Les quatre onglets
 
@@ -179,7 +179,7 @@ Si le magasin a une carte de fidélité, la page l'affiche avec son code-barres 
 
 Quand vous entrez dans la zone d'un magasin qui vend quelque chose de votre liste, Shopp-y affiche « x articles à acheter ». Toucher l'alerte ouvre la liste sur ce magasin.
 
-- Les alertes demandent la localisation **en permanence** et les notifications autorisées. **Paramètres > Courses** montre les deux et mène au bon écran d'Android.
+- Les alertes demandent la localisation **en permanence** et les notifications autorisées. **Paramètres > Courses** montre les deux et mène au bon écran d'Android. S'il manque quelque chose, le résumé de **Courses** dans les Paramètres indique « Les alertes de magasin ne fonctionnent pas », et la Liste affiche une ligne : touchez-la pour corriger, ou fermez-la si vous ne voulez pas d'alertes. Il en va de même si la localisation du téléphone est désactivée.
 - Chaque magasin a son propre canal de notification : réglez son son et son importance dans Android (**Paramètres > Courses > Alertes de magasin > Son et importance par magasin**).
 - Un magasin dont les **Notifications** sont désactivées n'alerte jamais.
 - **Alerte seulement dans la zone** (actif par défaut) retire l'alerte quand vous partez, ou quand il n'y a plus rien à acheter là. Désactivé : l'alerte reste jusqu'à ce que vous la balayiez.
@@ -325,7 +325,7 @@ Pour les destinations réseau (Nextcloud, SMB, SFTP), chaque type coché a un ch
 
 ### Restaurer
 
-**Restaurer** liste les sauvegardes trouvées dans une destination, ou permet de choisir **Un fichier...** n'importe où sur le téléphone. Pour une sauvegarde chiffrée, l'application utilise votre mot de passe actuel ou demande celui avec lequel elle a été faite. La sauvegarde est d'abord vérifiée ; ensuite elle remplace tous les produits, magasins, catégories, unités, photos et réglages actuels. Les destinations déjà configurées sur l'appareil restent telles quelles ; celles qui manquent sont ajoutées, désactivées. D'une sauvegarde chiffrée, elles reviennent avec leur mot de passe : il suffit de les activer. Sinon, touchez-en une pour saisir son mot de passe ; les dossiers locaux sont toujours à choisir à nouveau. Sur un deuxième appareil, ne les activez que s'il doit aussi y sauvegarder : des appareils qui partagent un dossier suppriment aussi les anciennes sauvegardes les uns des autres.
+**Restaurer** liste les sauvegardes trouvées dans une destination, ou permet de choisir **Un fichier...** n'importe où sur le téléphone. Pour une sauvegarde chiffrée, l'application utilise votre mot de passe actuel ou demande celui avec lequel elle a été faite. La sauvegarde est d'abord vérifiée ; ensuite elle remplace tous les produits, magasins, catégories, unités, photos et réglages actuels. Les destinations déjà configurées sur l'appareil restent telles quelles ; celles qui manquent sont ajoutées, désactivées. D'une sauvegarde chiffrée, elles reviennent avec leur mot de passe : il suffit de les activer. Sinon, touchez-en une pour saisir son mot de passe ; les dossiers locaux sont toujours à choisir à nouveau. Sur un deuxième appareil, ne les activez que s'il doit aussi y sauvegarder : des appareils qui partagent un dossier suppriment aussi les anciennes sauvegardes les uns des autres. Les autorisations d'Android ne sont pas dans la sauvegarde : si vos magasins utilisent des alertes et qu'il manque quelque chose sur cet appareil, Shopp-y le dit après la restauration et vous mène à la bonne page.
 
 ## Astuces
 
