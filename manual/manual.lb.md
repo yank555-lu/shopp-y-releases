@@ -26,7 +26,7 @@ Wann deng Backupen just op e Server ginn, da kopéier fir d'éischt déi neist D
 
 ### Den éischte Start
 
-E kuerze Rondgang (9 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'Lëscht, automatesch kaafen, Gesondheet, Benoriichtegungen, Astellungen a Backupen. Du kanns en ëmmer erëm iwwer **Astellungen > Updates & Info > Rondgang nacheemol uweisen** kucken. Dëst Handbuch geet iwwer **Astellungen > Updates & Info > Benotzerhandbuch** op.
+E kuerze Rondgang (9 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'Lëscht, automatesch kaafen, Gesondheet, Benoriichtegungen, Astellungen a Backupen. Op der Säit iwwer d'Benoriichtegunge sinn zwee Knäppercher, fir de Standuert ëmmer an d'Benoriichtegungen z'erlaben. Du kanns en ëmmer erëm iwwer **Astellungen > Updates & Info > Rondgang nacheemol uweisen** kucken. Dëst Handbuch geet iwwer **Astellungen > Updates & Info > Benotzerhandbuch** op.
 
 ### Déi véier Tabs
 
@@ -179,7 +179,7 @@ Wann de Buttek eng Fideliteitskaart huet, weist d'Säit se mam Barcode an der Nu
 
 Wann's de an de Beräich vun engem Buttek kënns, wou et eppes vun denger Lëscht gëtt, weist Shopp-y „x Saachen ze kafen". Wann's de drop tipps, geet d'Lëscht fir dee Buttek op.
 
-- D'Benoriichtegunge brauchen de Standuert **ëmmer** an erlaabt Benoriichtegungen. **Astellungen > Akafen** weist allebéid a bréngt dech op déi richteg Android-Säit.
+- D'Benoriichtegunge brauchen de Standuert **ëmmer** an erlaabt Benoriichtegungen. **Astellungen > Akafen** weist allebéid a bréngt dech op déi richteg Android-Säit. Feelt eppes, steet an den Astellungen ënner **Akafen** „Butteks-Benoriichtegunge ginn net“, an op der Lëscht erschéngt eng Zeil: Tipp drop, fir et ze flécken, oder maach se zou, wann's de keng Benoriichtegunge wëlls. Datselwecht geschitt, wann de Standuert um Handy ausgeschalt ass.
 - All Buttek huet säin eegene Benoriichtegungskanal, sou kanns de Toun a Wichtegkeet am Android astellen (**Astellungen > Akafen > Butteks-Benoriichtegungen > Toun a Wichtegkeet pro Buttek**).
 - E Buttek mat ausgeschalte **Benoriichtegungen** mellt sech ni.
 - **Benoriichtegung just am Beräich weisen** (standardméisseg un) hëlt d'Benoriichtegung ewech, wann's de gees, oder wann do näischt méi ze kafen ass. Aus: Se bleift, bis du se ewechwëschs.
@@ -325,7 +325,7 @@ Bei Späicherplazen am Netz (Nextcloud, SMB, SFTP) huet all ugehaakten Typ eng A
 
 ### Zerécksetzen
 
-**Zerécksetzen** weist d'Backupen op enger Späicherplaz, oder léisst dech **Enger Datei...** iergendwou um Handy eraussichen. Bei engem verschlësselte Backup hëlt d'App däin aktuellt Passwuert oder freet no deem, mat deem e gemaach gouf. De Backup gëtt fir d'éischt gepréift; dann ersetzt en all déi aktuell Artikelen, Butteker, Kategorien, Eenheeten, Fotoen an Astellungen. Späicherplazen, déi um Apparat schonn ageriicht sinn, bleiwen, wéi se sinn; déi, déi feelen, kommen ausgeschalt dobäi. Aus engem verschlësselte Backup bréngen se hiert Passwuert mat, da schalt se einfach an. Soss dréck op eng, fir hiert Passwuert anzeginn; lokal Dossiere musse ëmmer nei gewielt ginn. Schalt se op engem zweeten Apparat just an, wann deen och do säi Backup maache soll: Apparater, déi sech een Dossier deelen, läschen och déi eeler Backupe vun deenen aneren.
+**Zerécksetzen** weist d'Backupen op enger Späicherplaz, oder léisst dech **Enger Datei...** iergendwou um Handy eraussichen. Bei engem verschlësselte Backup hëlt d'App däin aktuellt Passwuert oder freet no deem, mat deem e gemaach gouf. De Backup gëtt fir d'éischt gepréift; dann ersetzt en all déi aktuell Artikelen, Butteker, Kategorien, Eenheeten, Fotoen an Astellungen. Späicherplazen, déi um Apparat schonn ageriicht sinn, bleiwen, wéi se sinn; déi, déi feelen, kommen ausgeschalt dobäi. Aus engem verschlësselte Backup bréngen se hiert Passwuert mat, da schalt se einfach an. Soss dréck op eng, fir hiert Passwuert anzeginn; lokal Dossiere musse ëmmer nei gewielt ginn. Schalt se op engem zweeten Apparat just an, wann deen och do säi Backup maache soll: Apparater, déi sech een Dossier deelen, läschen och déi eeler Backupe vun deenen aneren. D'Erlaabnesser vun Android sinn net am Backup: Wann deng Butteker Benoriichtegunge benotzen an op dësem Apparat eppes feelt, seet Shopp-y dat nom Zerécksetzen a bréngt dech op déi richteg Säit.
 
 ## Tipps
 
