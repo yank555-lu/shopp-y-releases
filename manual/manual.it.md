@@ -264,6 +264,7 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Visualizzazione | Orientamento: rotazione automatica, verticale, orizzontale 90°, orizzontale 270° | Rotazione automatica |
 | Visualizzazione | Formato data: automatico (secondo la lingua; il lussemburghese usa GG/MM/AAAA), GG/MM/AAAA, GG.MM.AAAA, AAAA-MM-GG, MM/GG/AAAA | Automatico |
 | Visualizzazione | Colori dallo sfondo (Android 12+) | Disattivato |
+| Visualizzazione | Colore principale: un colore pronto o **Personalizzato…** (nascosto se i colori dallo sfondo sono attivi) | Arancione |
 | Visualizzazione | Inglese, francese, tedesco, lussemburghese, italiano o segui il sistema | Segui il sistema |
 | Visualizzazione | Ordinamento iniziale delle schede Lista, Prodotti e Negozi; le viste raggruppate partono aperte o chiuse | Categoria, Raggruppato (aperto), Distanza |
 | Controllo salute | Per cosa ricevere avvisi, e ogni quanto aggiornare i dati dei prodotti (vedi Controllo salute) | Tutto spento, aggiornamento settimanale |
