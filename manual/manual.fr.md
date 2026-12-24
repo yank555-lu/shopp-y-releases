@@ -276,11 +276,16 @@ L'onglet Paramètres est un menu court. Chaque entrée montre ce qui est réglé
 | Courses | Alerte seulement dans la zone | Actif |
 | Courses | Remettre l'alerte / la carte de fidélité si balayée | Actif |
 | Courses | Zone de carte par défaut : où les cartes s'ouvrent quand votre position est inconnue (déplacez et zoomez, puis Enregistrer) | Non définie (monde entier) |
+| Verrouillage de l'app | Demander votre doigt, votre visage ou le code du téléphone, et quand reverrouiller (voir Verrouillage de l'app) | Désactivé |
 | Sauvegardes | Destinations, horaire, restauration (voir Sauvegardes) | |
 | Mises à jour et infos | Rechercher les mises à jour chaque jour, Vérifier, Installer | Actif |
 | Mises à jour et infos | Revoir la visite guidée, Mode d'emploi, À propos de Shopp-y | |
 
 Tous les réglages sont sauvegardés, y compris les destinations de sauvegarde, mais leurs mots de passe seulement si vous chiffrez les sauvegardes.
+
+### Verrouillage de l'app
+
+Avec **Verrouiller l'app**, Shopp-y ne s'ouvre qu'avec votre doigt, votre visage ou le code du téléphone, demandés par Android. Quand vous quittez l'app, elle se reverrouille après le temps choisi, 1 minute au départ. Ce que vous étiez en train de saisir est toujours là après le déverrouillage. La liste des apps récentes n'en montre pas d'image non plus (avant Android 13, les captures d'écran sont alors impossibles aussi). Le téléphone doit avoir son propre verrouillage d'écran. Les alertes de magasin et les notifications de carte de fidélité continuent de fonctionner sans déverrouiller, code-barres de la carte compris. En toucher une ouvre l'app, qui demande d'abord.
 
 ## Sauvegardes et restauration
 
