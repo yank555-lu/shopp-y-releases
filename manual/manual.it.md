@@ -276,11 +276,16 @@ La scheda Impostazioni è un menu breve. Ogni voce mostra cosa è impostato e ap
 | Spesa | Avviso solo nella zona | Attivo |
 | Spesa | Riporta l'avviso / la carta fedeltà se scartati | Attivo |
 | Spesa | Zona predefinita della mappa: dove si aprono le mappe quando la tua posizione non è nota (sposta e ingrandisci, poi Salva) | Non impostata (mondo intero) |
+| Blocco dell'app | Chiedere il dito, il viso o il PIN del telefono, e quando bloccare di nuovo (vedi Blocco dell'app) | Disattivato |
 | Backup | Destinazioni, orari, ripristino (vedi Backup) | |
 | Aggiornamenti e info | Cerca aggiornamenti ogni giorno, Controlla ora, Installa | Attivo |
 | Aggiornamenti e info | Mostra la visita guidata, Manuale d'uso, Informazioni su Shopp-y | |
 
 Tutte le impostazioni finiscono nel backup, comprese le destinazioni di backup, ma le loro password solo se cripti i backup.
+
+### Blocco dell'app
+
+Con **Blocca l'app**, Shopp-y si apre solo con il tuo dito, il tuo viso o il PIN del telefono, chiesti da Android. Quando esci dall'app, si blocca di nuovo dopo il tempo scelto, all'inizio 1 minuto. Ciò che stavi scrivendo è ancora lì dopo lo sblocco. Anche l'elenco delle app recenti non ne mostra l'immagine (prima di Android 13, allora non sono possibili nemmeno gli screenshot). Il telefono deve avere un proprio blocco schermo. Gli avvisi dei negozi e le notifiche delle carte fedeltà continuano a funzionare senza sbloccare, codice a barre della carta compreso. Toccandone una si apre l'app, che prima chiede.
 
 ## Backup e ripristino
 
