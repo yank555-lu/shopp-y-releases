@@ -318,7 +318,7 @@ When a server can't be reached, the app tries again 3 times over about 2 hours. 
 
 In the restore list, backups made after a change are marked "(after a change)".
 
-After every backup, the app fetches the file back from each destination and checks it like a restore would, without changing anything: everything in the app must be in the backup, nothing more, and every product, shop, setting and photo must be identical. If so, the destination shows "checked ✓" next to the time (also in the Settings summary). If not, the backup counts as failed and says what differs, e.g. "Check failed: Products: 2 missing".
+Every backup is checked like a restore would, without changing anything: everything in the app must be in the backup, nothing more, and every product, shop, setting and photo must be identical. Then the app fetches the file back from each destination: it has to be exactly the same. If so, the destination shows "checked ✓" next to the time (also in the Settings summary). If not, the backup counts as failed and says what differs, e.g. "Check failed: Products: 2 missing".
 
 The **Destination** field at the top of a destination shows the full path where its backups go. Each destination shows when its last daily backup and its last backup after changes worked, or why the last one failed. In a destination you can tick which automatic backups go there: **Daily backup** and/or **Back up after changes** (both on by default), for example only nightly backups for a home server that is out of reach during the day. **Back up now** goes where daily backups go (to every active destination if none has Daily backup ticked).
 
