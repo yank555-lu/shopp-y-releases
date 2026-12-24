@@ -276,11 +276,16 @@ The Settings tab is a short menu. Each entry shows what is set and opens its own
 | Shopping | Show alert only while in the zone | On |
 | Shopping | Bring back the alert / the loyalty card if swiped away | On |
 | Shopping | Default map area: where maps open when your position isn't known (move and zoom, then Save) | Not set (whole world) |
+| App lock | Ask for your finger, face or the phone's PIN, and how soon to lock again (see App lock) | Off |
 | Backups | Destinations, schedule, restore (see Backups) | |
 | Updates & about | Check for updates daily, Check now, Install | On |
 | Updates & about | Show the guided tour, User manual, About Shopp-y | |
 
 All settings are saved in backups, and so are the backup destinations, but their passwords only if you encrypt the backups.
+
+### App lock
+
+With **Lock the app**, Shopp-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. Shop alerts and loyalty card notifications keep working without unlocking, the card's barcode included. Tapping one opens the app, so that asks first.
 
 ## Backups and restore
 
