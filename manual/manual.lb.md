@@ -276,11 +276,16 @@ Den Tab Astellungen ass e kuerze Menü. All Agang weist, wat agestallt ass, a m�
 | Akafen | Benoriichtegung just am Beräich weisen | Un |
 | Akafen | Benoriichtegung / Fideliteitskaart zréckbréngen | Un |
 | Akafen | Standard-Kaartenausschnëtt: wou d'Kaarten opginn, wann däi Standuert net bekannt ass (rëckel an vergréisser, dann Speicheren) | Net festgeluecht (ganz Welt) |
+| App-Spär | No dengem Fanger, dengem Gesiicht oder dem PIN vum Handy froen, a wéi séier nees gespaart gëtt (kuck App-Spär) | Aus |
 | Backupen | Späicherplazen, Zäitplang, Zerécksetzen (kuck Backupen) | |
 | Updates & Info | All Dag no Updaten kucken, Elo kucken, Installéieren | Un |
 | Updates & Info | Rondgang nacheemol uweisen, Benotzerhandbuch, Iwwer Shopp-y | |
 
 All d'Astellunge kommen an de Backup, och d'Späicherplaze vun de Backupen, hir Passwierder awer nëmmen, wann's de d'Backupe verschlëssels.
+
+### App-Spär
+
+Mat **App spären** geet Shopp-y just mat dengem Fanger, dengem Gesiicht oder dem PIN vum Handy op, esou wéi Android dono freet. Wann's de d'App verléiss, späert se sech no der gewielter Zäit nees, am Ufank 1 Minutt. Wat's de grad agetippt hues, ass nom Entspären nach do. Och d'Lëscht vun de leschten Appe weist kee Bild dovun (virun Android 13 sinn dann och keng Screenshots méiglech). Den Handy brauch dofir eng eegen Ecranspär. Butteks-Benoriichtegungen an d'Fideliteitskaart an de Benoriichtegunge funktionéiere weider, ouni ze entspären, och de Barcode vun der Kaart. Wann's de drop tipps, geet d'App op a freet fir d'éischt.
 
 ## Backupen an zerécksetzen
 
