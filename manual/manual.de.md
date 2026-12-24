@@ -276,11 +276,16 @@ Der Tab Einstellungen ist ein kurzes Menü. Jeder Eintrag zeigt, was eingestellt
 | Einkaufen | Hinweis nur im Bereich anzeigen | An |
 | Einkaufen | Benachrichtigung / Kundenkarte zurückholen, wenn weggewischt | An |
 | Einkaufen | Standard-Kartenbereich: wo Karten öffnen, wenn deine Position unbekannt ist (verschieben und zoomen, dann Speichern) | Nicht festgelegt (ganze Welt) |
+| App-Sperre | Nach Finger, Gesicht oder der PIN des Handys fragen, und wie schnell wieder gesperrt wird (siehe App-Sperre) | Aus |
 | Sicherungen | Speicherorte, Zeitplan, Wiederherstellen (siehe Sicherungen) | |
 | Updates & Info | Täglich nach Updates suchen, Jetzt suchen, Installieren | An |
 | Updates & Info | Rundgang anzeigen, Bedienungsanleitung, Über Shopp-y | |
 
 Alle Einstellungen werden mitgesichert, auch die Speicherorte der Sicherungen, ihre Passwörter aber nur, wenn du die Sicherungen verschlüsselst.
+
+### App-Sperre
+
+Mit **App sperren** öffnet sich Shopp-y nur mit deinem Finger, deinem Gesicht oder der PIN des Handys, so wie Android danach fragt. Wenn du die App verlässt, sperrt sie sich nach der gewählten Zeit wieder, am Anfang 1 Minute. Was du gerade eingegeben hast, ist nach dem Entsperren noch da. Auch die Liste der letzten Apps zeigt kein Bild davon (vor Android 13 sind dann auch keine Screenshots möglich). Das Handy braucht dafür eine eigene Bildschirmsperre. Geschäfts-Benachrichtigungen und die Kundenkarte in den Benachrichtigungen funktionieren weiter, ohne zu entsperren, auch der Barcode der Karte. Ein Tipp darauf öffnet die App, die dann zuerst fragt.
 
 ## Sicherungen und Wiederherstellen
 
