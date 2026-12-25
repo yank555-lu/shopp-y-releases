@@ -12,18 +12,6 @@ Shopp-y n'est pas sur le Play Store. Installez l'APK de la dernière version dep
 
 Ensuite, l'application se met à jour elle-même. Elle cherche une nouvelle version à l'ouverture (au plus toutes les 3 heures) et une fois par jour. Une notification apparaît une fois par nouvelle version ; la toucher ouvre **Paramètres > Mises à jour et infos**, où vous la téléchargez et l'installez. Vous pouvez aussi y vérifier vous-même, ou désactiver la recherche.
 
-### Passer de l'ancien Shopp-y au nouveau
-
-Shopp-y a reçu un nouveau nom interne ; pour Android, c'est donc une autre application. Un ancien Shopp-y ne peut pas se mettre à jour vers le nouveau : sa mise à jour se termine par une erreur. À faire une fois sur chaque appareil :
-
-1. Dans l'ancien Shopp-y, faites une sauvegarde (**Paramètres > Sauvegardes > Sauvegarder maintenant**) et vérifiez qu'elle indique « vérifié ✓ ».
-2. Installez le nouveau depuis la [page des versions](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Les deux applications sont alors sur le téléphone ; la nouvelle démarre vide.
-3. Dans la nouvelle, restaurez cette sauvegarde avec **Un fichier...** et vérifiez que tout est là.
-4. Désinstallez l'ancien Shopp-y. D'ici là, les deux envoient des alertes de magasin.
-5. Dans la nouvelle, recréez vos destinations de sauvegarde avec leurs mots de passe, et autorisez la position et les notifications.
-
-Si vos sauvegardes vont seulement sur un serveur, copiez d'abord le fichier le plus récent sur le téléphone, ou ajoutez cette destination dans la nouvelle application et restaurez depuis là.
-
 ### Premier démarrage
 
 Une courte visite guidée (9 pages) présente l'essentiel : magasins, produits, liste, achat automatique, veille santé, alertes, paramètres et sauvegardes. La page des alertes a deux boutons pour toujours autoriser la localisation et autoriser les notifications. Vous pouvez la revoir à tout moment via **Paramètres > Mises à jour et infos > Revoir la visite guidée**. Ce mode d'emploi s'ouvre via **Paramètres > Mises à jour et infos > Mode d'emploi**.
