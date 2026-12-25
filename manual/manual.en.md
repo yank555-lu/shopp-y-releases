@@ -12,18 +12,6 @@ Shopp-y is not on the Play Store. Install the APK from the latest release on the
 
 After that, the app updates itself. It looks for a new version when you open it (at most every 3 hours) and once a day. A notification appears once per new version; tapping it opens **Settings > Updates & about**, where you download and install it. You can also check by hand there, or switch the check off.
 
-### Moving from the old Shopp-y
-
-Shopp-y got a new internal name, so Android sees it as a different app. An old Shopp-y can't update itself to the new one: its update ends with an error. Move over once on each device:
-
-1. In the old Shopp-y, make a backup (**Settings > Backups > Back up now**) and check that it says "checked ✓".
-2. Install the new one from the [releases page](https://github.com/yank555-lu/shopp-y-releases/releases/latest). Both apps are now on the phone; the new one starts empty.
-3. In the new one, restore that backup with **A file...** and check that everything is there.
-4. Uninstall the old Shopp-y. Until then, both send shop alerts.
-5. In the new one, add your backup destinations and their passwords again, and allow location and notifications.
-
-If your backups only go to a server, first copy the newest file to the phone, or add that destination in the new app and restore from there.
-
 ### First start
 
 A short guided tour (9 pages) explains the main ideas: shops, products, the list, auto-buy, health watch, alerts, settings and backups. The alerts page has two buttons to allow location all the time and notifications. You can rerun it any time from **Settings > Updates & about > Show the guided tour**. This manual opens from **Settings > Updates & about > User manual**.
