@@ -12,18 +12,6 @@ Shopp-y ass net am Play Store. Installéier d'APK vun der leschter Versioun vun 
 
 Duerno updatet d'App sech eleng. Se kuckt no enger neier Versioun, wann's de se opmaachs (héchstens all 3 Stonnen), an eemol am Dag. Fir all nei Versioun kënnt eemol eng Benoriichtegung; wann's de drop tipps, geet **Astellungen > Updates & Info** op, wou's de se eroflueds an installéiers. Do kanns de och selwer kucken oder d'Sich ausschalten.
 
-### Vum ale Shopp-y op dat neit wiesselen
-
-Shopp-y huet en neien internen Numm kritt an ass dofir fir Android eng aner App. En aalt Shopp-y kann sech net op dat neit updaten: den Update hält mat engem Feeler op. De Wiessel muss eemol op all Apparat gemaach ginn:
-
-1. Am ale Shopp-y e Backup maachen (**Astellungen > Backupen > Elo sécheren**) a kucken, datt do „kontrolléiert ✓" steet.
-2. Dat neit vun der [Release-Säit](https://github.com/yank555-lu/shopp-y-releases/releases/latest) installéieren. Elo sinn déi zwou Appen um Handy; déi nei ass am Ufank eidel.
-3. An der neier dëse Backup mat **Enger Datei...** zerécksetzen a kucken, ob alles do ass.
-4. Dat aalt Shopp-y desinstalléieren. Bis dohin schécken déi zwou Benoriichtegunge fir d'Butteker.
-5. An der neier d'Späicherplaze mat hire Passwierder nei ariichten, an de Standuert an d'Benoriichtegungen erlaben.
-
-Wann deng Backupen just op e Server ginn, da kopéier fir d'éischt déi neist Datei op den Handy, oder riicht dës Späicherplaz an der neier App an a setz vun do aus zeréck.
-
 ### Den éischte Start
 
 E kuerze Rondgang (9 Säiten) erkläert dat Wichtegst: Butteker, Artikelen, d'Lëscht, automatesch kaafen, Gesondheet, Benoriichtegungen, Astellungen a Backupen. Op der Säit iwwer d'Benoriichtegunge sinn zwee Knäppercher, fir de Standuert ëmmer an d'Benoriichtegungen z'erlaben. Du kanns en ëmmer erëm iwwer **Astellungen > Updates & Info > Rondgang nacheemol uweisen** kucken. Dëst Handbuch geet iwwer **Astellungen > Updates & Info > Benotzerhandbuch** op.
