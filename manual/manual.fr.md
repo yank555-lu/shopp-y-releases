@@ -302,7 +302,7 @@ Une sauvegarde chiffrée s'ouvre aussi sur un ordinateur, sans Shopp-y, avec l'o
 
 ### Quand les sauvegardes ont lieu
 
-- **Sauvegarde quotidienne** à l'heure choisie (03:00 par défaut).
+- **Sauvegarde quotidienne** à l'heure choisie (03:00 par défaut). Elle démarre à l'heure, même quand le téléphone est en veille. Si votre serveur est arrêté à un moment de la nuit, choisissez une heure bien avant.
 - **Sauvegarder après les modifications** : quelques minutes après un changement (actif par défaut).
 - **Sauvegarder maintenant** à tout moment.
 - **Sauvegardes quotidiennes à conserver** (10 par défaut) et **Sauvegardes après modifications à conserver** (5 par défaut) : chaque type est compté à part, donc une journée avec beaucoup de changements n'efface jamais vos sauvegardes quotidiennes. Les plus anciennes sont supprimées dans chaque destination. « Sauvegarder maintenant » compte comme une sauvegarde quotidienne.
