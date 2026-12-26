@@ -302,7 +302,7 @@ An encrypted backup also opens on a computer, without Shopp-y, with the free too
 
 ### When backups run
 
-- **Daily backup** at a time you pick (default 03:00).
+- **Daily backup** at a time you pick (default 03:00). It starts on time, even while the phone sleeps. If your server is switched off at some time of the night, pick a time well before that.
 - **Back up after changes**: a few minutes after you change something (default on).
 - **Back up now** any time.
 - **Daily backups to keep** (default 10) and **Backups after changes to keep** (default 5): each kind is counted on its own, so a day with many changes never pushes out your daily backups. Older ones are deleted in each destination. "Back up now" counts as a daily backup.
