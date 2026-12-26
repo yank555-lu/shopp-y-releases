@@ -302,7 +302,7 @@ Un backup criptato si apre anche su un computer, senza Shopp-y, con lo strumento
 
 ### Quando si fanno i backup
 
-- **Backup giornaliero** all'ora scelta (predefinito 03:00).
+- **Backup giornaliero** all'ora scelta (predefinito 03:00). Parte in orario, anche quando il telefono è in standby. Se di notte il tuo server resta spento per un po', scegli un'ora ben prima.
 - **Backup dopo le modifiche**: qualche minuto dopo un cambiamento (attivo di default).
 - **Esegui backup ora** quando vuoi.
 - **Backup giornalieri da conservare** (predefinito 10) e **Backup dopo le modifiche da conservare** (predefinito 5): ogni tipo è contato a parte, quindi una giornata con molte modifiche non cancella mai i backup giornalieri. I più vecchi vengono eliminati in ogni destinazione. "Esegui backup ora" conta come backup giornaliero.
