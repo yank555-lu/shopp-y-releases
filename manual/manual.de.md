@@ -302,7 +302,7 @@ Eine verschlüsselte Sicherung lässt sich auch am Computer öffnen, ohne Shopp-
 
 ### Wann gesichert wird
 
-- **Tägliche Sicherung** zu einer Zeit deiner Wahl (Standard 03:00).
+- **Tägliche Sicherung** zu einer Zeit deiner Wahl (Standard 03:00). Sie startet pünktlich, auch wenn das Handy schläft. Ist dein Server nachts eine Zeit lang aus, wähle eine Zeit deutlich davor.
 - **Nach Änderungen sichern**: ein paar Minuten nachdem du etwas änderst (standardmäßig an).
 - **Jetzt sichern** jederzeit.
 - **Tägliche Sicherungen behalten** (Standard 10) und **Sicherungen nach Änderungen behalten** (Standard 5): jede Art wird für sich gezählt, ein Tag mit vielen Änderungen verdrängt also nie deine täglichen Sicherungen. Ältere werden an jedem Speicherort gelöscht. „Jetzt sichern" zählt als tägliche Sicherung.
