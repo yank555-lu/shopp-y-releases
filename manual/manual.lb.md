@@ -302,7 +302,7 @@ E verschlësselte Backup geet och um Computer op, ouni Shopp-y, mam gratis Progr
 
 ### Wéini e Backup gemaach gëtt
 
-- **All Dag e Backup** zu enger Zäit, déi's de wiels (Standard 03:00).
+- **All Dag e Backup** zu enger Zäit, déi's de wiels (Standard 03:00). E fänkt pénktlech un, och wann den Handy schléift. Wann däi Server nuets eng Zäit laang aus ass, wiel eng Auerzäit gutt virdrun.
 - **No Ännerungen sécheren**: e puer Minutten nodeems's de eppes geännert hues (standardméisseg un).
 - **Elo sécheren** wéini's de wëlls.
 - **Wéivill deeglech Backupen halen** (Standard 10) a **Wéivill Backupen no Ännerungen halen** (Standard 5): all Zort gëtt fir sech gezielt, sou dass en Dag mat vill Ännerungen ni deng deeglech Backupen verdränkt. Déi méi al gi op all Späicherplaz geläscht. „Elo sécheren" zielt als deeglechen Backup.
