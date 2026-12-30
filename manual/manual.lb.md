@@ -273,7 +273,7 @@ All d'Astellunge kommen an de Backup, och d'Späicherplaze vun de Backupen, hir 
 
 ### App-Spär
 
-Mat **App spären** geet Shopp-y just mat dengem Fanger, dengem Gesiicht oder dem PIN vum Handy op, esou wéi Android dono freet. Wann's de d'App verléiss, späert se sech no der gewielter Zäit nees, am Ufank 1 Minutt. Wat's de grad agetippt hues, ass nom Entspären nach do. Och d'Lëscht vun de leschten Appe weist kee Bild dovun (virun Android 13 sinn dann och keng Screenshots méiglech). Den Handy brauch dofir eng eegen Ecranspär. Butteks-Benoriichtegungen an d'Fideliteitskaart an de Benoriichtegunge funktionéiere weider, ouni ze entspären, och de Barcode vun der Kaart. Wann's de drop tipps, geet d'App op a freet fir d'éischt.
+Mat **App spären** geet Shopp-y just mat dengem Fanger, dengem Gesiicht oder dem PIN vum Handy op, esou wéi Android dono freet. Wann's de d'App verléiss, späert se sech no der gewielter Zäit nees, am Ufank 1 Minutt. Wat's de grad agetippt hues, ass nom Entspären nach do. Och d'Lëscht vun de leschten Appe weist kee Bild dovun (virun Android 13 sinn dann och keng Screenshots méiglech). Den Handy brauch dofir eng eegen Ecranspär. Beim Aschalte gëss de eemol gefrot, a beim Ausschalten och. Butteks-Benoriichtegungen an d'Fideliteitskaart an de Benoriichtegunge funktionéiere weider, ouni ze entspären, och de Barcode vun der Kaart. Wann's de drop tipps, geet d'App op a freet fir d'éischt.
 
 ## Backupen an zerécksetzen
 
