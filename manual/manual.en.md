@@ -273,7 +273,7 @@ All settings are saved in backups, and so are the backup destinations, but their
 
 ### App lock
 
-With **Lock the app**, Shopp-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. Shop alerts and loyalty card notifications keep working without unlocking, the card's barcode included. Tapping one opens the app, so that asks first.
+With **Lock the app**, Shopp-y only opens with your finger, your face or the phone's PIN, as Android asks for them. When you leave the app, it locks again after the time you choose, 1 minute at first. What you were typing is still there after unlocking. The list of recent apps shows no picture of it either (before Android 13, that also means no screenshots). The phone needs a screen lock of its own for this. You're asked once to turn it on, and once to turn it off. Shop alerts and loyalty card notifications keep working without unlocking, the card's barcode included. Tapping one opens the app, so that asks first.
 
 ## Backups and restore
 
