@@ -273,7 +273,7 @@ Tous les réglages sont sauvegardés, y compris les destinations de sauvegarde, 
 
 ### Verrouillage de l'app
 
-Avec **Verrouiller l'app**, Shopp-y ne s'ouvre qu'avec votre doigt, votre visage ou le code du téléphone, demandés par Android. Quand vous quittez l'app, elle se reverrouille après le temps choisi, 1 minute au départ. Ce que vous étiez en train de saisir est toujours là après le déverrouillage. La liste des apps récentes n'en montre pas d'image non plus (avant Android 13, les captures d'écran sont alors impossibles aussi). Le téléphone doit avoir son propre verrouillage d'écran. Les alertes de magasin et les notifications de carte de fidélité continuent de fonctionner sans déverrouiller, code-barres de la carte compris. En toucher une ouvre l'app, qui demande d'abord.
+Avec **Verrouiller l'app**, Shopp-y ne s'ouvre qu'avec votre doigt, votre visage ou le code du téléphone, demandés par Android. Quand vous quittez l'app, elle se reverrouille après le temps choisi, 1 minute au départ. Ce que vous étiez en train de saisir est toujours là après le déverrouillage. La liste des apps récentes n'en montre pas d'image non plus (avant Android 13, les captures d'écran sont alors impossibles aussi). Le téléphone doit avoir son propre verrouillage d'écran. Cela vous est demandé une fois pour l'activer, et une fois pour le désactiver. Les alertes de magasin et les notifications de carte de fidélité continuent de fonctionner sans déverrouiller, code-barres de la carte compris. En toucher une ouvre l'app, qui demande d'abord.
 
 ## Sauvegardes et restauration
 
