@@ -273,7 +273,7 @@ Tutte le impostazioni finiscono nel backup, comprese le destinazioni di backup, 
 
 ### Blocco dell'app
 
-Con **Blocca l'app**, Shopp-y si apre solo con il tuo dito, il tuo viso o il PIN del telefono, chiesti da Android. Quando esci dall'app, si blocca di nuovo dopo il tempo scelto, all'inizio 1 minuto. Ciò che stavi scrivendo è ancora lì dopo lo sblocco. Anche l'elenco delle app recenti non ne mostra l'immagine (prima di Android 13, allora non sono possibili nemmeno gli screenshot). Il telefono deve avere un proprio blocco schermo. Gli avvisi dei negozi e le notifiche delle carte fedeltà continuano a funzionare senza sbloccare, codice a barre della carta compreso. Toccandone una si apre l'app, che prima chiede.
+Con **Blocca l'app**, Shopp-y si apre solo con il tuo dito, il tuo viso o il PIN del telefono, chiesti da Android. Quando esci dall'app, si blocca di nuovo dopo il tempo scelto, all'inizio 1 minuto. Ciò che stavi scrivendo è ancora lì dopo lo sblocco. Anche l'elenco delle app recenti non ne mostra l'immagine (prima di Android 13, allora non sono possibili nemmeno gli screenshot). Il telefono deve avere un proprio blocco schermo. Ti viene chiesto una volta per attivarlo e una volta per disattivarlo. Gli avvisi dei negozi e le notifiche delle carte fedeltà continuano a funzionare senza sbloccare, codice a barre della carta compreso. Toccandone una si apre l'app, che prima chiede.
 
 ## Backup e ripristino
 
