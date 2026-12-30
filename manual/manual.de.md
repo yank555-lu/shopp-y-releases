@@ -273,7 +273,7 @@ Alle Einstellungen werden mitgesichert, auch die Speicherorte der Sicherungen, i
 
 ### App-Sperre
 
-Mit **App sperren** öffnet sich Shopp-y nur mit deinem Finger, deinem Gesicht oder der PIN des Handys, so wie Android danach fragt. Wenn du die App verlässt, sperrt sie sich nach der gewählten Zeit wieder, am Anfang 1 Minute. Was du gerade eingegeben hast, ist nach dem Entsperren noch da. Auch die Liste der letzten Apps zeigt kein Bild davon (vor Android 13 sind dann auch keine Screenshots möglich). Das Handy braucht dafür eine eigene Bildschirmsperre. Geschäfts-Benachrichtigungen und die Kundenkarte in den Benachrichtigungen funktionieren weiter, ohne zu entsperren, auch der Barcode der Karte. Ein Tipp darauf öffnet die App, die dann zuerst fragt.
+Mit **App sperren** öffnet sich Shopp-y nur mit deinem Finger, deinem Gesicht oder der PIN des Handys, so wie Android danach fragt. Wenn du die App verlässt, sperrt sie sich nach der gewählten Zeit wieder, am Anfang 1 Minute. Was du gerade eingegeben hast, ist nach dem Entsperren noch da. Auch die Liste der letzten Apps zeigt kein Bild davon (vor Android 13 sind dann auch keine Screenshots möglich). Das Handy braucht dafür eine eigene Bildschirmsperre. Beim Einschalten wirst du einmal gefragt, und beim Ausschalten auch. Geschäfts-Benachrichtigungen und die Kundenkarte in den Benachrichtigungen funktionieren weiter, ohne zu entsperren, auch der Barcode der Karte. Ein Tipp darauf öffnet die App, die dann zuerst fragt.
 
 ## Sicherungen und Wiederherstellen
 
