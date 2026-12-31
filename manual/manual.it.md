@@ -54,7 +54,7 @@ All'apertura la lista sceglie il negozio nella cui zona ti trovi. Altrimenti sce
 
 ### Spuntare
 
-- **Tocca** un articolo per segnarlo come preso. Se ne restano più di uno, Shopp-y chiede quanti ne hai presi, con la casella "Lascia gli altri nella lista" (attiva di default).
+- **Tocca** un articolo per segnarlo come preso. Shopp-y chiede prima conferma, così un tocco involontario non spunta nulla. Se ne restano più di uno, chiede quanti ne hai presi, con la casella "Lascia gli altri nella lista" (attiva di default).
 - **Tocca un articolo preso** per rimetterlo tra quelli da comprare. Shopp-y chiede prima, così un tocco per sbaglio non annulla nulla; se ne hai presi più di uno, scegli anche quanti rimettere.
 - **Tieni premuto** un articolo per aprire il prodotto.
 - Un prodotto preso in un negozio è preso ovunque.
@@ -66,7 +66,7 @@ Il pulsante di scansione (in basso a destra) legge un codice a barre con la foto
 
 | Scansioni | Cosa succede |
 | --- | --- |
-| Un prodotto nella lista | Spuntato, come toccandolo |
+| Un prodotto nella lista | Spuntato subito. Se ne restano più di uno, Shopp-y chiede quanti ne hai presi |
 | Un prodotto già preso | Un breve messaggio lo dice |
 | Un prodotto che hai, non nella lista | Una finestra chiede quanti ne hai presi e lo aggiunge già spuntato. Se sei nella zona di un negozio che non lo vende ancora, viene proposto "Venduto anche da (negozio)" (spuntato) |
 | Un codice a barre sconosciuto | Propone di creare un nuovo prodotto con il codice già inserito, cercato su Open Food Facts, e il negozio in cui sei già spuntato |
