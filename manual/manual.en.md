@@ -54,7 +54,7 @@ When the list opens, it picks the shop whose zone you are standing in. Otherwise
 
 ### Ticking things off
 
-- **Tap** an item to mark it picked up. If more than one is left, Shopp-y asks how many you took, with a "keep the rest on the list" box (on by default).
+- **Tap** an item to mark it picked up. Shopp-y asks first, so a stray tap doesn't tick anything off. If more than one is left, it asks how many you took, with a "keep the rest on the list" box (on by default).
 - **Tap a picked-up item** to put it back on the to-buy part. Shopp-y asks first, so a stray tap doesn't undo it; if you picked up more than one, you also choose how many go back.
 - **Long-press** an item to open the product.
 - A product picked up in one shop is picked up everywhere.
@@ -66,7 +66,7 @@ The scan button (bottom right) reads a barcode with the camera. It searches the 
 
 | You scan | What happens |
 | --- | --- |
-| A product on the list | Ticked off, same as tapping it |
+| A product on the list | Ticked off right away. If more than one is left, Shopp-y asks how many you took |
 | A product already picked up | A short message says so |
 | A product you have, not on the list | A popup asks how many you took and adds it already picked up. If you are in a shop's zone that doesn't sell it yet, "Also sold at (shop)" is offered (checked) |
 | An unknown barcode | Offers to create a new product with the barcode filled in, looked up in Open Food Facts, and the shop you are in already ticked |
