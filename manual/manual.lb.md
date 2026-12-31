@@ -54,7 +54,7 @@ Wann d'Lëscht opgeet, hëlt se de Buttek, an deem sengem Beräich's de grad bas
 
 ### Ofhaken
 
-- **Tipp** op eng Saach, fir se als geholl ze markéieren. Wann der nach méi do sinn, freet Shopp-y, wéi vill's de geholl hues, mat dem Käschtchen „Déi aner op der Lëscht loossen" (standardméisseg un).
+- **Tipp** op eng Saach, fir se als geholl ze markéieren. Shopp-y freet fir d'éischt no, fir datt en Tipp aus Versinn näischt ofhaakt. Wann der nach méi do sinn, freet et, wéi vill's de geholl hues, mat dem Käschtchen „Déi aner op der Lëscht loossen" (standardméisseg un).
 - **Tipp op eng geholl Saach**, fir se erëm op „ze kafen" ze setzen. Shopp-y freet virdrun, sou datt en Tipp aus Versinn näischt réckgängeg mécht; hues de der e puer geholl, wiels de och, wéivill zréckginn.
 - **Laang drécken** mécht den Artikel op.
 - En Artikel, deen's de an engem Buttek hëls, ass iwwerall geholl.
@@ -66,7 +66,7 @@ De Scan-Knäppchen (ënnen riets) liest e Barcode mat der Kamera. E sicht an der
 
 | Du scanns | Wat geschitt |
 | --- | --- |
-| En Artikel op der Lëscht | Ofgehaakt, wéi wann's de drop tipps |
+| En Artikel op der Lëscht | Direkt ofgehaakt. Wann der nach méi do sinn, freet Shopp-y, wéi vill's de geholl hues |
 | En Artikel, deen schonn geholl ass | E kuerze Message seet et |
 | En Artikel, deen's de hues, deen awer net op der Lëscht ass | Eng Fënster freet, wéi vill's de geholl hues, a setzt en schonn ofgehaakt derbäi. Wann's de am Beräich vun engem Buttek bass, deen en nach net huet, gëtt „Och ze kréien am (Buttek)" ugebueden (ugehaakt) |
 | En onbekannte Barcode | Bitt un, en neien Artikel unzeleeën: Barcode schonn agedroen, an Open Food Facts nogekuckt an de Buttek, an deem's de bass, schonn ugehaakt |
