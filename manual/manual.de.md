@@ -54,7 +54,7 @@ Beim Öffnen wählt die Liste das Geschäft, in dessen Bereich du gerade bist. S
 
 ### Abhaken
 
-- **Tippe** auf einen Artikel, um ihn als genommen zu markieren. Sind noch mehrere übrig, fragt Shopp-y, wie viele du genommen hast, mit dem Kästchen „Die restlichen auf der Liste lassen" (standardmäßig an).
+- **Tippe** auf einen Artikel, um ihn als genommen zu markieren. Shopp-y fragt vorher nach, damit ein versehentliches Tippen nichts abhakt. Sind noch mehrere übrig, fragt es, wie viele du genommen hast, mit dem Kästchen „Die restlichen auf der Liste lassen" (standardmäßig an).
 - **Tippe auf einen genommenen Artikel**, um ihn wieder auf „zu kaufen" zu setzen. Shopp-y fragt vorher nach, damit ein versehentliches Tippen nichts rückgängig macht; hast du mehrere genommen, wählst du auch, wie viele zurückgehen.
 - **Lange drücken** öffnet das Produkt.
 - Ein Produkt, das du in einem Geschäft nimmst, ist überall genommen.
@@ -66,7 +66,7 @@ Der Scan-Knopf (unten rechts) liest einen Barcode mit der Kamera. Er durchsucht 
 
 | Du scannst | Was passiert |
 | --- | --- |
-| Ein Produkt auf der Liste | Abgehakt, wie beim Antippen |
+| Ein Produkt auf der Liste | Sofort abgehakt. Sind noch mehrere übrig, fragt Shopp-y, wie viele du genommen hast |
 | Ein schon genommenes Produkt | Ein kurzer Hinweis sagt es |
 | Ein bekanntes Produkt, nicht auf der Liste | Ein Fenster fragt, wie viele du genommen hast, und fügt es schon abgehakt hinzu. Bist du im Bereich eines Geschäfts, das es noch nicht führt, wird „Auch erhältlich bei (Geschäft)" angeboten (angehakt) |
 | Ein unbekannter Barcode | Bietet an, ein neues Produkt anzulegen: Barcode eingetragen, in Open Food Facts nachgeschlagen und das Geschäft, in dem du bist, schon angehakt |
