@@ -54,7 +54,7 @@ Le champ **Magasin** en haut filtre la liste :
 
 ### Cocher
 
-- **Touchez** un article pour le marquer comme pris. S'il en reste plusieurs, Shopp-y demande combien vous en avez pris, avec la case « Garder les restants sur la liste » (cochée par défaut).
+- **Touchez** un article pour le marquer comme pris. Shopp-y demande d'abord confirmation, pour qu'un appui involontaire ne coche rien. S'il en reste plusieurs, il demande combien vous en avez pris, avec la case « Garder les restants sur la liste » (cochée par défaut).
 - **Touchez un article pris** pour le remettre dans ce qu'il reste à acheter. Shopp-y demande d'abord, pour qu'un toucher par erreur n'annule rien ; si vous en avez pris plusieurs, vous choisissez aussi combien remettre.
 - **Un appui long** ouvre le produit.
 - Un produit pris dans un magasin est pris partout.
@@ -66,7 +66,7 @@ Le bouton de scan (en bas à droite) lit un code-barres avec l'appareil photo. I
 
 | Vous scannez | Ce qui se passe |
 | --- | --- |
-| Un produit de la liste | Coché, comme en le touchant |
+| Un produit de la liste | Coché tout de suite. S'il en reste plusieurs, Shopp-y demande combien vous en avez pris |
 | Un produit déjà pris | Un court message le dit |
 | Un produit connu, absent de la liste | Une fenêtre demande combien vous en avez pris et l'ajoute déjà coché. Si vous êtes dans la zone d'un magasin qui ne le vend pas encore, « Aussi vendu chez (magasin) » est proposé (coché) |
 | Un code-barres inconnu | Propose de créer un nouveau produit : code-barres rempli, recherché dans Open Food Facts, et le magasin où vous êtes déjà coché |
